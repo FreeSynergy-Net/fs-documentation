@@ -305,10 +305,10 @@ Status: **entschieden** (Entscheid Strategie 23.11., Nutzer informiert) · ände
 - **Versionen in `provides`** (z. B. `{ contract = "people.persons", version = "0.1.0" }`) sind dreiteilig.
 - **Erzeuger (fs-blueprint):** Bereiche schreibt er außerhalb von Listen voll als `name@>=a.b.c, <d.e.f` nach Cargo-Caret, in Listen je Eintrag ein Vergleich (`name@^x.y.z`, für `0.0.x` `name@~0.0.N`; ADR 0045, Nachtrag 2026-11-23, Nr. 5). Für `0.0.x`-Verträge ist die Voreinstellung `>=0.0.N, <0.1.0` (Entscheid 9f, 23.11.2026; ADR 0045, Nachtrag, Nr. 4). Sie ist einstellbar und wird mit dem ersten `0.1.0` des Vertrags auf Caret umgestellt.
 
-## Addendum 2026-11-30 (1): no minimal `main` per program
+## Addendum 2026-11-30 (1): intermediate step dropped
 
-No. 15 (generated minimal `main` per program) is dropped by ADR 0105 consequence (a), now accepted. No. 11 (`release.yml` with Windows targets) and the rest stay valid.
+In the addendum of 2026-11-18, no. 15 (generated minimal `main` per program) loses its intermediate step through ADR 0105 consequence (a), now accepted; its aim, one common starter, stays (0105, consequence (a)). No. 11 (`release.yml` with Windows targets) and the rest stay valid.
 
 ## Addendum 2026-11-30 (2): names
 
-Role 2 `fs-scaffold` and all repo names in this ADR follow the naming addendum of ADR 0087 (scheme of 2026-11-30).
+Role 2 `fs-scaffold` and all repo names in this ADR follow the naming addendum of ADR 0087 (scheme agreed on 2026-11-30).

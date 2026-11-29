@@ -133,6 +133,6 @@ Status: **Entwurf** (Nutzerentscheid 23.11.2026) · **bestätigt und schärft** 
 - **Hierarchie in beide Richtungen ist gleich wichtig (Nutzerentscheid 23.11.2026):** von unten (Helfa-Netzwerk, `BottomUp`) und von oben (Vereine, Unternehmen, `TopDown`); eine Kante im Modus `Single` ist nur Ordnung und wird nicht nach Kanidm gespiegelt. Die Conformance prüft beide Richtungen mit je einem Beispielbaum (Zusatz GR2c).
 - **Keine Versionen im Namen (Nutzerentscheid 23.11.2026):** gilt die Regel aus ADR 0045, Nachtrag 23.11.2026. Für groups heißt das: ein Vertrag `groups`.
 
-## Addendum 2026-11-30: discovery
+## Addendum 2026-11-30: discovery and owners
 
-The discovery through `fs-hub` ("the hub knows all") follows the addendum of ADR 0019: modules are found through `fs-kernel-rpc`, not through a hub with a copy of the objects. The Kanidm connection and the AI rule are unchanged.
+The discovery through `fs-hub` ("the hub knows all") follows the addendum of ADR 0019: modules are found through `fs-kernel-rpc`, not through a hub with a copy of the objects. Owners of people and groups are the modules `person` and `group` (addendum of ADR 0050). The Kanidm connection and the AI rule are unchanged.

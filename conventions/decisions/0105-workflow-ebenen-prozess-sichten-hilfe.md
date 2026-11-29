@@ -370,6 +370,6 @@ Gerüst-Entscheide, von der Strategie am 2026-11-20 als Nutzerentscheide übermi
 - fs-components-timeline DESIGN.md:47: Absicht „nur lesen“ auf „Ansicht, dann Bearbeiten über den Host“ anpassen (beim Bau-Auftrag).
 - fs-release `workflows/README.md`: neue Felder (nach Annahme).
 
-## Addendum 2026-11-30: Consequence (a) accepted
+## Addendum 2026-11-30: consequence (a) accepted
 
-Consequence (a) of this ADR (`fs-starter` is the one executable host, started with the path to the program's data package; no generated hook binary, no program calls `fs-starter`) is accepted by the founder's direction of 2026-11-30 and is the current state. It replaces the process-per-frontend model of ADR 0094, ADR 0097 decision 1 paragraph 12 and ADR 0099 no. 15 (see their addenda). The rest of this ADR stays a draft: only the head, headings and key lines were re-read for this addendum, not the full reasoning.
+Consequence (a) of this ADR (`fs-starter` is the one executable host, started with the path to the program's data package; no generated hook binary, no program calls `fs-starter`) is accepted by a strategy decision of 2026-11-30, agreed with the user, and is the current state. It replaces the process-per-frontend model of ADR 0094, ADR 0097 decision 1 paragraph 12 and ADR 0099 no. 15 (see their addenda). The rest of this ADR stays a draft: only the head, headings and key lines were re-read for this addendum, not the full reasoning.

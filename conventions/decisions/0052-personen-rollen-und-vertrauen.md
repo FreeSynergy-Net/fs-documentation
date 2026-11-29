@@ -21,4 +21,4 @@ Zeile 9 („Das geht über Web of Trust“) und Zeile 17 („Vertrauen als eigen
 
 ## Addendum 2026-11-30: the owner is the module
 
-"`fs-people` manages all people" now reads: the module `person` manages them (see the addendum of ADR 0050). One person per real account, several roles: unchanged.
+"`fs-people` manages all people" now reads: the module `person` manages them (see the addendum of ADR 0050). One entry per person with several roles: unchanged.

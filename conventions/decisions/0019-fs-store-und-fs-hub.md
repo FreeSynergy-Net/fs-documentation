@@ -47,6 +47,6 @@ PM wird mit einem Kontakt aus Contacts angeglichen, weil beide standardisiert si
   Objektänderung. Turso-CDC (Early Preview, Zeilen-IDs) höchstens als Prüfhilfe.
 - Programme übergeben Objekte über IPC an den Hub; der Hub öffnet nie Programm-Dateien.
 
-## Addendum 2026-11-30: replaced by ADR 0104
+## Addendum 2026-11-30: points 1 to 3 replaced by ADR 0104
 
-Points 1 to 3 (one database per program, `fs-hub` per device collecting the objects of all programs in its own database, objects handed to the hub over IPC) are replaced by ADR 0104: the module owns its data, programs reach data only through the module's commands, no second copy and no intermediate module. Decision of 2026-11-30: `fs-registry` (formerly `fs-hub`) is dissolved without a replacement repo; finding a module belongs to `fs-kernel-rpc`; the useful parts are copied out first.
+Point 1 (`fs-store` in every program), point 2 (one database per program), point 3 (`fs-hub` per device collecting the objects of all programs in its own database) and the last line of the consequences (objects handed to the hub over IPC) are replaced by ADR 0104: the module owns its data, programs reach data only through the module's commands, no second copy and no intermediate module. Decision of the strategy of 2026-11-30: `fs-registry` (formerly `fs-hub`) is dissolved without a replacement repo; finding a module belongs to `fs-kernel-rpc`; the useful parts are copied out first. Points 4 and 5 and the discovery section: see the addendum of ADR 0082; synchronisation between devices per module is still open.

@@ -114,6 +114,6 @@ Status: **Entwurf** (Nutzerentscheide 7 und 8 vom 23.11.2026) · **ändert** die
 - Gruppen verwalten sich selbst (Selbstverwaltung, ADR 0095).
 - **Entschieden (Nutzer 23.11.2026, Frage 14 = ja):** Modul-Repos heißen `fs-modules-<Datentyp, Einzahl>`. **Offen:** Wann `fs-modules-group` angelegt wird.
 
-## Addendum 2026-11-30: owner column and names
+## Addendum 2026-11-30: kind column and names
 
-The column "kind: program ... owner" in section 3 is replaced by module plus data package (ADR 0104 decision 8 and the addendum of 2026-11-23). The names `fs-modules-<singular>` of that addendum are working names; the final scheme is below (naming addendum of ADR 0087).
+In the table of section 3 the column "Art" (value "Programm" for repos that hold data) is replaced by module plus data package (ADR 0104 decision 8 and the addendum of 2026-11-23). The decision of 2026-11-23 (question 14, `fs-modules-<singular>`) is replaced by the naming scheme agreed on 2026-11-30 (see the naming addendum of ADR 0087).
