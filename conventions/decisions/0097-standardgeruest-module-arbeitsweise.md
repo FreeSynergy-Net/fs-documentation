@@ -109,3 +109,7 @@ Status: **Entwurf** (Richtigstellung; Strategie, 23.11.2026, ENTSCHEID-schnitt, 
 Status: **entschieden** (Entscheid Strategie 23.11., Nutzer informiert; Grundlage ENTSCHEID-Schnitt Schreibweg, Grundentscheid 4, siehe ADR 0077 Nachtrag 2026-11-23 (3)).
 
 Der Host (fs-starter) transportiert Befehle nur, die Übersetzung von Kanälen in Argumente geschieht einmal in fs-forms-run, und die Fachlogik bleibt im Modul.
+
+## Addendum 2026-11-30: the host is shared
+
+The remark in decision 1 paragraph 12 (the generated `-bin` of each program connects `fs-starter` and `fs-update`) is replaced by ADR 0105 consequence (a), now accepted: one host `fs-starter`, started with the path to the data package.

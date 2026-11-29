@@ -124,3 +124,7 @@ Status: **entschieden** (Entscheid Strategie 23.11., Nutzer informiert) · ände
 - **`fs:contract`** nennt die Version, gegen die gebaut wurde: `name@x.y.z`.
 - **Handshake:** „Hauptstufe ungleich oder Nebenstufe des Servers zu alt“ wird „die Vertragsversion des Servers liegt nicht im Bereich des Frontends“. Für `0.0.x`-Verträge ist der Bereich nach der Voreinstellung des Erzeugers `>=0.0.N, <0.1.0`, und `0.0.x` darf brechen. Deshalb muss ein Bruch als **sichtbare Meldung** ankommen. Fallback und „nie still“ bleiben unverändert.
 - `<id version="X.Y.Z" compare="ge">` in `<requires>` ist AppStream und bleibt, wie es ist.
+
+## Addendum 2026-11-30: loading is done by the host
+
+Superseded in part by ADR 0105 consequence (a): a frontend is no own process and does not draw itself; `fs-starter` loads the frontend description and `fs-forms` fills it (program = data package). `fs-<prog>` is no starter. Still valid: the manifest as AppStream, `extends`/`requires`, the location of the package.
