@@ -30,3 +30,7 @@ Zeile 15 („**Web of Trust** als Vertrauensstufen“) und Zeile 17 („je mehr 
 
 ## Nachtrag 2026-11-23 (ADR 0108, Entwurf): immer verschlüsselt
 Zeile 6 („**wahlweise verschlüsselt**“) gilt nicht mehr: die lokale Datenbankdatei ist **immer** verschlüsselt (ADR 0067 Z. 25; ADR 0108 E2, Widerspruch W1). Wählbar ist nur, **wo der Schlüssel liegt**: Voreinstellung Schlüsselbund des Betriebssystems, sonst Passwort oder Hardware-Schlüssel. Der Rest dieses ADR bleibt unverändert.
+
+## Addendum 2026-11-30: hub
+
+Everything about "hub" in this ADR follows the addendum of ADR 0019: there is no hub that collects objects. Local storage, encryption, key vault and SCIM/OAuth per program are unchanged.
