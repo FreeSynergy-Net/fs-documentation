@@ -308,3 +308,7 @@ Status: **entschieden** (Entscheid Strategie 23.11., Nutzer informiert) · ände
 ## Addendum 2026-11-30 (1): no minimal `main` per program
 
 No. 15 (generated minimal `main` per program) is dropped by ADR 0105 consequence (a), now accepted. No. 11 (`release.yml` with Windows targets) and the rest stay valid.
+
+## Addendum 2026-11-30 (2): names
+
+Role 2 `fs-scaffold` and all repo names in this ADR follow the naming addendum of ADR 0087 (scheme of 2026-11-30).

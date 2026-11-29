@@ -46,3 +46,7 @@ Status: **Entwurf** (Strategie-Entscheid 23.11.2026; Nutzerentscheid Frage 12 = 
 - **Ersetzen statt umbauen** (Strategie-Entscheid 23.11.2026): Der alte Kalender (rund 24 000 Zeilen) wird nicht umgebaut; bis zum ersten neuen Bild gibt es keinen lauffähigen Kalender.
 - **Zone (Entscheid 23.11.2026):** Der Aufrufer bzw. das Modul rechnet die Zeitzone um, der Block nie.
 - **Entscheid 23.11.2026: `calendar-workbench` (`fs-components-workbenches/calendar`) wird gestrichen.** Das Streichen ist ein eigener Auftrag im Zweig 5d und nicht Teil dieser Doku-Änderung.
+
+## Addendum 2026-11-30: the owner is the module
+
+"One program per standard is the point of truth" is shifted by ADR 0104 decision 8: the **module** owns the data of its standard; the program is only a description (data package) that uses the module's commands. Unchanged: one standard, one owner, one interface. Example: `fs-people` does not own the person data; the module `person` does.

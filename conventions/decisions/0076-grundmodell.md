@@ -113,3 +113,7 @@ Status: **Entwurf** (Nutzerentscheide 7 und 8 vom 23.11.2026) · **ändert** die
 - **Zusätze per Komposition:** Eine Gruppe trägt beliebig viele Zusätze (je ein IRI, einmal je Gruppe). **Eine juristische Person (Verein, Firma) ist eine Gruppe plus der Zusatz „Organisation“** (`org:FormalOrganization`), mit denselben Regeln für Mitglieder, Eigentümer und Vererbung. Das gilt als Angleichung an die Art `PersonArt::Organization` in `PersonRef` und an den Haupttext (AS2 `Organization`, „Gruppentyp juristische Person ergänzen“): Eine Organisation ist eine Gruppe mit dem Zusatz (Nutzerentscheid 8). **Offen (Frage):** Wie `PersonArt::Organization` dann abgebildet wird (Alias für „Gruppe mit Zusatz“ oder entfällt), ist nicht entschieden. Weitere Zusätze kommen später (Entscheid 8).
 - Gruppen verwalten sich selbst (Selbstverwaltung, ADR 0095).
 - **Entschieden (Nutzer 23.11.2026, Frage 14 = ja):** Modul-Repos heißen `fs-modules-<Datentyp, Einzahl>`. **Offen:** Wann `fs-modules-group` angelegt wird.
+
+## Addendum 2026-11-30: owner column and names
+
+The column "kind: program ... owner" in section 3 is replaced by module plus data package (ADR 0104 decision 8 and the addendum of 2026-11-23). The names `fs-modules-<singular>` of that addendum are working names; the final scheme is below (naming addendum of ADR 0087).

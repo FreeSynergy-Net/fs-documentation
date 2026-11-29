@@ -18,3 +18,7 @@ Status: akzeptiert (2026-11-06) · ergänzt ADR 0047, 0050, 0052 · öffentlich:
 - `docs/en/interfaces/roles.md` nennt bisher den Identitäts-Wrapper als Besitzer der Rolle User. Punkt 3 sagt: `fs-people` konfiguriert die User. Wie sich das zum Wrapper verhält, ist offen.
 - S3 und andere Speicher: Gilt Punkt 1 auch dort? Bis zur Klärung: lokal sprechend, S3 unverändert.
 - Wie Änderungen von außen im lokalen Ordner erkannt werden, ist offen (`files/design.md`).
+
+## Addendum 2026-11-30: the owner is the module
+
+"`fs-groups` is the source of truth" now reads: the module `group` is (ADR 0076 addendum 2026-11-23, ADR 0104 decision 8). Naming rules 1, 2 and 4 are unchanged.
