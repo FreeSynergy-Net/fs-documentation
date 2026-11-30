@@ -382,12 +382,12 @@ Pattern: Strategy – the runner is the strategy a frontend manifest chooses, se
 
 ## Addendum 2026-11-30 (3): description plus runner, in general
 
-Status: **draft** (the pattern is how the modules of 2026-11-30 are cut; the compute job is a user decision, card 32); the rest of this ADR stays a draft · the text above stays unchanged.
+Status: **draft** (the pattern is how the modules of 2026-11-30 are cut; the compute job is a strategy decision of 2026-11-30); the rest of this ADR stays a draft · the text above stays unchanged.
 
 Pattern: Strategy (as in addendum (2)) – generalised from drawing runners to every runner.
 
 - Addendum (2) treats only runners that draw frontends. The pattern of 2026-11-30 is wider: **description + runner + name list + capability statement** for everything that runs: media graph, game rules, workflows, device adapters, calculators.
-- **Every runner runs as its own process behind a contract** (`fs-interfaces`), reports its capabilities and is given only what it can do. A runner never loads foreign code into a module service (ADR 0104 E9.2); this also holds for WASM rule blocks, which run inside a runner process.
-- Besides the immediate call the contract knows a **compute job**: long running, with progress and cancel, result later, possibly on another machine (user decision, card 32, next to `store.Job`).
+- **Every further runner (all except `fs-forms-run`, which runs in-process as today) runs as its own process behind a contract** (`fs-interfaces`), reports its capabilities and is given only what it can do. A runner never loads foreign code into a module service (ADR 0104 E9.2); this also holds for WASM rule blocks, which run inside a runner process.
+- Besides the immediate call the contract knows a **compute job**: long running, with progress and cancel, result later, possibly on another machine (strategy decision of 2026-11-30, next to `store.Job`).
 - E4 "network plan: calculation core inside the module" is today the calculator `plan::schedule`; the word changed, the content did not.
 - Whether this pattern gets an ADR of its own ("description plus runner") is not decided; until then it is recorded here.

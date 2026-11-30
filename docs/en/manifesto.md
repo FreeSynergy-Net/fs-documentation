@@ -18,7 +18,7 @@ Data and communication must not depend on money. FreeSynergy is free forever and
 
 ## It stays free
 
-Everything we publish stays under a free licence. We do not ask contributors to hand over their rights in a way that would let anyone close the project later, and we will not close it ourselves. Foreign code is taken over or translated only from freely licensed sources; otherwise we write it anew from the specification. To be honest about the limit: permissive licences allow others to make closed versions of our work. The original stays free all the same.
+Everything we publish stays under a free licence. We do not ask contributors to hand over their rights in a way that would let anyone close the project later, and we will not close it ourselves. Foreign code is taken over or translated only from permissively licensed sources; otherwise we write it anew from the specification. To be honest about the limit: permissive licences allow others to make closed versions of our work. The original stays free all the same.
 
 ## Why now
 

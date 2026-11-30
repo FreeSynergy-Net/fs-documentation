@@ -96,7 +96,7 @@ Status: **Entwurf** · **ändert** Punkt 5(a) („Projekt, Server“ wird getren
 
 ## Addendum 2026-11-30: two stores, three forms
 
-Status: accepted (user decision of 2026-11-30, card 29 = yes) · the text above stays unchanged.
+Status: accepted (decided 2026-11-30, card 29 = yes) · the text above stays unchanged.
 
 Pattern: Composite with Decorator – a group carries optional additions; one tree holds all of them.
 

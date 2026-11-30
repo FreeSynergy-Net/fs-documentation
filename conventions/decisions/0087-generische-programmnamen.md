@@ -326,7 +326,7 @@ Main decision 1 and rule 1 of the addendum of 2026-11-16 (a program name says th
 
 ## Addendum 2026-11-30 (2): points of this ADR that no longer apply
 
-Status: accepted as current state (user decisions of 2026-11-30, cards 28 and 29) · the text above stays unchanged. The naming scheme of the addendum above stands; `decisions` stands in substance (all questions in decisions, no AI in an electorate, same threshold for support).
+Status: accepted as current state (decided 2026-11-30, cards 28 and 29) · the text above stays unchanged. The naming scheme of the addendum above stands; `decisions` stands in substance (all questions in decisions, no AI in an electorate, same threshold for support).
 
 - **Marketplace.** "A marketplace is a catalogue" and "marketplace as a facet" give way to ADR 0075, addendum 2026-11-30: the marketplace is a program over resources; the directory over servers is only technique.
 - **Point 11 `fs-checkin`.** It no longer owns quotas, seats or tickets and no place in `fs-maps`. A ticket is a reservation in resources at a place in places; `fs-checkin` is a program without data of its own.

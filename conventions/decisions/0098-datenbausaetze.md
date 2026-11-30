@@ -59,7 +59,7 @@ Status: **akzeptiert** (Grundsatz Nutzer, ADR 0087 Nachtrag (2) Punkt 3; Freigab
 
 ## Addendum 2026-11-30: quantity with unit; place versus places
 
-Status: accepted (user decision of 2026-11-30, card 32: `decimal` and `quantity` as base types now) · the text above stays unchanged.
+Status: accepted (decided 2026-11-30, card 32: `decimal` and `quantity` as base types now) · the text above stays unchanged.
 
 - **Quantity with unit** (metre, newton, volt; ValueFlows quantities) is a data kit, built like "money": a value (`quantity`, next to `decimal`) in `fs-types`, appended without changing existing numbers. It is required as a base type by the resources module and by project management. The unit standard is chosen when it is built (UCUM and QUDT are candidates, not yet checked).
 - **"Place / point"** in the table above is a **geometry value**. A **named** place is a reference to the module places.
