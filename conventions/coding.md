@@ -122,11 +122,13 @@ Status: decided (strategy decision 23.11.; user will be informed, short template
 
 
 ### Addendum 2026-11-30: versions instead of rev pins (ADR 0093 / 0064 / 0092, addenda 2026-11-30)
-Status: decided (technical decision 8e of 2026-11-30) · supersedes the first bullet of §8 and the addendum 2026-11-23 for all our own libraries; the Blinc fork in the registry and the ruleset on `main` of `fs-crates` are proposed/open.
-- **Between our own crates: never `git` or `rev`.** All our libraries come from the registry `freesynergy`, with the caret: `fs-objects = { version = "0.1", registry = "freesynergy" }`. Raise the lower bound only when you use what the new version adds. Registry crates have no git dependency, build-dependencies included.
+Pattern: Published Language (Versioned Interface) – libraries are consumed by a version requirement from one registry (ADR 0093, addendum 2026-11-30 (2)).
+
+Status: decided (technical decision 8e of 2026-11-30) · for our own libraries this **supersedes only**: the first bullet of §8 (git + tag), the second bullet of §8 ("dependents bump the tag in the same step": dependents do nothing now), and in the addendum 2026-11-23 the first bullet (three crates, `~0.0.N`), the bullet "After a new version" (`cargo update -p`, libraries have no lock) and the bullet "Working on one machine" (patch file, see below). All other bullets of the addendum 2026-11-23 (semver gate, `#[non_exhaustive]`, write rule for `fs-crates`, initial phase, vendor values) stay in force, read with `0.N.x` instead of `0.0.x`. The Blinc fork in the registry and the ruleset on `main` of `fs-crates` are proposed/open.
+- **Between our own crates: never `git` or `rev`**, except the crates above the Blinc fork (fs-components UI crates, fs-forms), which keep their git source until the Blinc point is decided (ADR 0093, addendum 2026-11-30 (2) item 3). All other libraries come from the registry `freesynergy`, with the caret: `fs-objects = { version = "0.1", registry = "freesynergy" }`. Raise the lower bound only when you use what the new version adds. Registry crates have no git dependency, build-dependencies included.
 - **Numbers `0.N.x`** for all library crates (append = `x`, break = `N`), version = tag (ADR 0064, addendum 2026-11-30). Before a crate's first 0.1.0 bundle `#[non_exhaustive]` onto growing enums and structs.
 - **`Cargo.lock` only in end products** (ADR 0092, addendum 2026-11-30). Libraries commit none; end products run `cargo update` before their release.
-- **Developing against unpublished neighbours:** a patch file **outside** the repo, used as `cargo --config <file> check -p <crate>`; never commit `[patch]`, `[replace]` or `path =` on neighbour repos (a gate turns red on it). This replaces the `--config` example in the first bullets of §8.
+- **Developing against unpublished neighbours:** a patch file **outside** the repo, used as `cargo --config <file> check -p <crate>`; never commit `[patch]`, `[replace]` or `path =` on neighbour repos (a gate in fs-release is planned, step 1, and **not built yet**: until then there is no protection). This replaces the `--config` example in the first bullets of §8.
 
 ## 9. Trait folders (locked interfaces) — binding (b7, 2026-11-16)
 - The folder `<trait>_v<n>/` lives in the **program repo, in the crate that carries the trait as its public API**
