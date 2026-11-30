@@ -31,3 +31,16 @@ Status: **entschieden** (Entscheid Strategie 23.11., Nutzer wird informiert, Kur
 4. **„Eine Version je Crate im Abhängigkeitsgraphen“ bleibt.** Liegen zwei 0.0.x-Versionen aus dem Registry im Lock, ist das ein Verstoß (ADR 0092, Nachtrag 2026-11-23).
 5. Kein Sprung auf 0.1.x: Nr. 2 gilt auch für fs-types. Mit dem ersten 0.1.0 gilt das normale Caret (ADR 0045, Nachtrag Nr. 4).
 - Die Kopfzeile („coding.md §8 bleibt: Abhängigkeiten über Git-Tags“) gilt mit dieser Ausnahme, siehe `conventions/coding.md` §8, Nachtrag 2026-11-23.
+
+## Nachtrag 2026-11-30: number scheme 0.N.x for libraries (versions instead of rev pins)
+
+Status: decided (technical decision 8e of 2026-11-30; the scheme itself was decided on 2026-11-24, 9f/user, and is written down here for the first time) · the text above stays unchanged · reason: ADR 0093, addendum 2026-11-30 (2).
+
+Pattern: Published Language (Versioned Interface) – the number tells consumers whether an update is compatible.
+
+1. **Libraries count 0.N.x**: appending (new function, field, variant behind `#[non_exhaustive]`) raises `x`, a break raises `N`. This holds for all library crates, **including library crates inside module repos**. It **replaces** for libraries: Nr. 1 ("all repos count 0.0.N"), the range `~0.0.N` of the addendum 2026-11-23 (and ADR 0093 addendum 2026-11-23, item 2), and **Nr. 5 of the addendum 2026-11-23** ("no jump to 0.1.x, also for fs-types"). Reason: under 0.0.x every version is its own compatibility bucket and `~0.0.N` does not protect; under 0.N.x all `x` of one `N` are one bucket, Cargo keeps one version of them in the graph, and "whoever does not need the new thing changes nothing" holds without hand-kept pins.
+2. **Consumers use the caret** (`version = "0.1"`, ADR 0093 addendum 2026-11-30 (2) item 2).
+3. **Version = tag stays** (addendum 2026-11-23, Nr. 2): the version in `Cargo.toml` equals the tag, a gate in the release CI checks it.
+4. **What 0.1.0 means here.** For libraries (and modules that ship a library crate) the number says "interface"; it is not the signal "usable by people" of Nr. 2 above. That signal is carried by the programs (starter, calendar) and by the note "work in progress". Nr. 2 and Nr. 3 stay as they are for programs. This part is a **proposal marked open** for modules (question 1 of the internal basis paper "versions instead of pins", recommendation YES); for libraries 8e decided it.
+5. **Before the first 0.1.0 of a crate**, `#[non_exhaustive]` is bundled onto all growing enums and structs of that crate (setting it later is itself a break). Risk R2 of the basis paper: a Rust break without a wire break (generated `Which` enums, new required fields) is caught only by the semver gate, so the gate runs on every registry crate from its first version.
+6. Programs and other end products keep their own numbering; this addendum does not change it.
