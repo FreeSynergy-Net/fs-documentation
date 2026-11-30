@@ -211,3 +211,9 @@ Status: **entschieden** (Entscheid Strategie 23.11., Nutzer informiert) · **erg
 - Ob ein Kommentar-Modul `FormSource` bedienen wird (der Knopf „Notiz“ hängt daran).
 - Ob fs-notification vor dem Schreibweg-Erfolgsweg da ist (ADR 0106 ist Entwurf; die Meldung braucht den Meldeweg).
 - Ob `fs-tasks-core` eine Abfrage „darf X Befehl Y“ ohne Schreiben anbietet; sonst wird `may` aus der Rolle abgeleitet.
+
+## Addendum 2026-11-30: kinds for resource packages
+
+Status: accepted as current state (naming scheme of ADR 0087, addendum 2026-11-30) · the text above stays unchanged.
+
+The list of kinds knows no models or figure parts and no name lists (motions, icon names, commands). Kinds for **resource packages** are added by the package keywords of the naming scheme: `theme`, `icons`, `font`, `models`, `frontend`, `workflow`. The exact kind values and their entries are fixed when the first such package is built; nothing in this addendum renames an existing kind.

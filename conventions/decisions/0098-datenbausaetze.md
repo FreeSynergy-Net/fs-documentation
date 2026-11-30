@@ -56,3 +56,11 @@ Status: **akzeptiert** (Grundsatz Nutzer, ADR 0087 Nachtrag (2) Punkt 3; Freigab
 1. Registrierung eigener Medientypen (`vnd.freesynergy.*`) bei der IANA: ob und wann. [offen]
 2. Freigabe je Einzelfeld für jeden: später, „wenn die Workflows fertig sind“ (Nutzer, Antwort 130). [offen]
 3. Gemeinsame Wörter eines Bausatzes (z. B. `AddressKind`) als Code-Liste in fs-types, jede Domain legt sie in ihre Wort-Tabelle (ADR 0086 Offen 4); für Bausätze bestätigen. [offen]
+
+## Addendum 2026-11-30: quantity with unit; place versus places
+
+Status: accepted (user decision of 2026-11-30, card 32: `decimal` and `quantity` as base types now) · the text above stays unchanged.
+
+- **Quantity with unit** (metre, newton, volt; ValueFlows quantities) is a data kit, built like "money": a value (`quantity`, next to `decimal`) in `fs-types`, appended without changing existing numbers. It is required as a base type by the resources module and by project management. The unit standard is chosen when it is built (UCUM and QUDT are candidates, not yet checked).
+- **"Place / point"** in the table above is a **geometry value**. A **named** place is a reference to the module places.
+- **"Person"** (a person belongs to `fs-people`) reads today: to the module person (ADR 0050, addendum 2026-11-30).
