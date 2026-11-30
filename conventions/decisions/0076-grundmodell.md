@@ -116,4 +116,19 @@ Status: **Entwurf** (Nutzerentscheide 7 und 8 vom 23.11.2026) · **ändert** die
 
 ## Addendum 2026-11-30: kind column and names
 
-In the table of section 3 the column "Art" (value "Programm" for repos that hold data) is replaced by module plus data package (ADR 0104 decision 8 and the addendum of 2026-11-23). The decision of 2026-11-23 (question 14, `fs-modules-<singular>`) is replaced by the naming scheme agreed on 2026-11-30 (see the naming addendum of ADR 0087).
+In the table of section 3 the column "Art" (value "Programm" for repos that hold data) is replaced by module plus data package (ADR 0104 E8 and the addendum of 2026-11-23). The decision of 2026-11-23 (question 14, `fs-modules-<singular>`) is replaced by the naming scheme agreed on 2026-11-30 (see the naming addendum of ADR 0087).
+
+## Addendum 2026-11-30 (2): table of section 1 aligned with the modules of 2026-11-30
+
+Status: accepted as current state (user decision of 2026-11-30, cards 28 and 29, plus the module cut agreed the same day) · the text of section 1 above stays unchanged; this addendum says where four of its rows no longer apply.
+
+Pattern: Information Expert – each kind of data lives in the one module that owns its standard.
+
+- **Event book (row "Ereignis" → fs-history, rule 6):** the append-only event book (time, cost, handover, donation; ValueFlows `EconomicEvent`) belongs to **resources**. It stays append-only. `fs-activities` (formerly `fs-history`) is the activity log of what people did; it keeps no economic content and is no business ledger.
+- **Place (row "Ort" → fs-maps):** a place is owned by the module **places** (composite). `fs-maps` is geometry only. A named place is a reference to places; a bare coordinate is a geometry value.
+- **Offer, request and commitment (rows "Angebot/Gesuch" → fs-marketplace and "Zusage" → fs-tasks):** resources owns offer, request, `Commitment` and `EconomicEvent` (see ADR 0087, addendum of 2026-11-16 on resources after ValueFlows). A program such as the marketplace or the task board is a view over this data, not its owner.
+- **Vote (row "Abstimmung" → fs-surveys):** a binding or advisory vote is owned by **decisions** (ADR 0087, sections on decisions). Surveys are not a module of their own.
+- **Organisation (card 29, user decision):** unchanged in substance and now confirmed. There are two stores, groups and Kanidm (mirror, one direction, only with `mirror = true`, never `sensitive`), and three forms in the language of the frontend: group, organisation (= group plus the addition "organisation", `org:FormalOrganization`) and access group (Kanidm only, never in groups). A third data type "organisation" next to groups is not introduced, because one IRI must survive the whole life of a circle (circle, initiative, association, company). `PersonArt::Organization` stays as an alias for "group with addition".
+- **A supplier that is only written down** is first a profile (JSContact `kind: org`, ADR 0058). It becomes a group with the addition "organisation" (zero members is allowed) as soon as it acts with us: as provider in the market, owner of resources or party of an agreement. The profile is attached to the group, as for a person.
+- **Consequences to watch:** "0 members" must not look like an error where the addition exists; procedures that need members (electorate, threshold) must visibly refuse a group without members; legal life (founding, dissolution, identifiers such as VAT id and LEI) belongs into the addition; salary and contracts never belong into groups but into the agreements module (ADR 0029).
+- **Also:** the "at least four frontends" of section 4 is read as in ADR 0066 (several working frontends as a real test).

@@ -54,3 +54,16 @@ Jede Datei, die über einen Marktplatz kommt, bekommt in ihrer AS2-Aktivität (A
 
 ## Nachtrag (Nutzer, 2026-11-18): Signatur ohne Web of Trust
 In Zeile 27 („signiert (ADR 0068, Web of Trust)“) meint die Signatur des Besitzers eine **technische Schlüsselbestätigung**, kein Web of Trust und keine Vertrauensstufe; **Web of Trust entfällt** (ADR 0102, Entscheid 46). Es bleiben die Bestätigung, dass der Schlüssel zum Besitzer gehört (a), Paket-Signaturstufen in `fs-packages` (b) und sachliche Vorgangsdaten ohne Personen-Zahl (c). Der Altext bleibt unverändert.
+
+## Addendum 2026-11-30: the marketplace is a program over resources
+
+Status: accepted (user decision of 2026-11-30, card 28 = yes) · the text above stays unchanged; this addendum corrects who owns the data and what is meant by "marketplace".
+
+Pattern: Facade – the marketplace program shows data that other modules own.
+
+- **Owner of offers.** The table above says that `fs-marketplace` "owns" offers, requests, catalogues, commitments and handovers. That no longer applies: **resources** owns offer (with price or condition), request, `Commitment` and `EconomicEvent` (ADR 0087, addendum of 2026-11-16 on resources after ValueFlows; ADR 0076, addendum 2026-11-30 (2)). Under ADR 0104 E8 a program without a module of its own is a frontend plus a data package.
+- **What stays.** There is a **program** "marketplace" for people (search, offer, buy, lend, give away), a data package with frontends modelled on classified-ads and shop sites, over resources, groups, places, decisions and messages. Showing money but never handling it, "the offer stays with the provider", the shop service for stock and moderation that never changes content stay as written.
+- **The directory over many servers is only technique.** It holds references plus a display copy with a time stamp. The display copy is a cache and never a source (ADR 0104 E1). A purchase is a reservation at the one source, the one place of the resource.
+- **Instead of stars** the outcome of a case is shown together with its ticket (for example "48 cases, 2 open"). For a group or a shop this is allowed; for a private person only for those involved or with consent (ADR 0102, addendum 2026-11-30).
+- **Git.** "The marketplace lies in a Git repository" holds at most for the software catalogue, never for classified ads (saving is the database, ADR 0042).
+- **Ticket and admission (user decision, card 28).** A ticket is a **reservation in resources at a place in places**. Admission (check-in) keeps no data of its own; it is a program over those two modules.

@@ -29,3 +29,9 @@ brauchen wir es? „Viel wichtiger als: was kann es.“ Software für Menschen, 
 - `programs/apps/kanban/` → `programs/apps/tasks/`. Weitere Umzüge (etwa `projectmanagement` unter `suites/`) folgen.
 - Reihenfolge steht in der Roadmap und ist ein Vorschlag, dem der Nutzer im Grundsatz zugestimmt hat; `fs-groups` kam danach
   dazu und steht vor `fs-files`.
+
+## Addendum 2026-11-30: test questions replaced
+
+Status: accepted as current state (ADR 0104 E8) · the text above stays unchanged.
+
+The four questions "own data → program …" are replaced by three questions: is it a **module** (owns data of one standard and offers a service), a **calculator** (a pure function that stores nothing; it starts private inside a module and becomes a crate of its own when at least two users need it) or a **view** (a frontend over modules)? A program is a data package started by `fs-starter`, not a unit with its own data.
