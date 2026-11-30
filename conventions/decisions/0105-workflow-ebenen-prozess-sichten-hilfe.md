@@ -373,3 +373,9 @@ Gerüst-Entscheide, von der Strategie am 2026-11-20 als Nutzerentscheide übermi
 ## Addendum 2026-11-30: consequence (a) accepted
 
 Consequence (a) of this ADR (`fs-starter` is the one executable host, started with the path to the program's data package; no generated hook binary, no program calls `fs-starter`) is accepted by a strategy decision of 2026-11-30, agreed with the user, and is the current state. It replaces the process-per-frontend model of ADR 0094, ADR 0097 decision 1 paragraph 12 and ADR 0099 no. 15 (see their addenda). The rest of this ADR stays a draft: only the head, headings and key lines were re-read for this addendum, not the full reasoning.
+
+## Addendum 2026-11-30 (2): one starter, several runners
+
+Pattern: Strategy – the runner is the strategy a frontend manifest chooses, selected through the existing `Launcher` port of `fs-starter`.
+
+`fs-starter` stays the one starter and the one place of start logic, but it is not tied to one drawing engine: the frontend manifest's `fs:exec` names a runner, where `fs-forms-run` is run in-process as today and any other runner (e.g. a Bevy runtime with its own event loop) is started as its own process through the existing `Launcher` port. Such a runner talks to the modules only through the Cap'n Proto contracts of `fs-interfaces` (ADR 0045 addendum item 2) and never adds toolkit types to contracts, descriptions or block tables. ADR 0094 addendum 2026-11-30 is narrowed accordingly: the resolution of `fs:exec` stays, as runner selection, not as a process per forms frontend. Decision of the strategy of 2026-11-30, agreed with the user: a game runs in its own window first; embedding a game in the forms window and a second full surface (egui) are not planned.

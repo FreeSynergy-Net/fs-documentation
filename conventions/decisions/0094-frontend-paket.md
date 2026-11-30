@@ -127,4 +127,4 @@ Status: **entschieden** (Entscheid Strategie 23.11., Nutzer informiert) · ände
 
 ## Addendum 2026-11-30: loading is done by the host
 
-Superseded in part by ADR 0105 consequence (a): a frontend is no own process and does not draw itself; `fs-starter` loads the frontend description and `fs-forms` fills it (program = data package). `fs-<prog>` is no starter, and the resolution of `fs:exec` to an executable frontend file (point 3) falls away. Still valid: the manifest as AppStream, `extends`/`requires`, the manifest locations of point 3.
+Superseded in part by ADR 0105 consequence (a): a frontend is no own process and does not draw itself; `fs-starter` loads the frontend description and `fs-forms` fills it (program = data package). `fs-<prog>` is no starter. The resolution of `fs:exec` (point 3) stays, as runner selection (see the addendum of ADR 0105 on runners), not as an own process per forms frontend. Still valid: the manifest as AppStream, `extends`/`requires`, the manifest locations of point 3.
