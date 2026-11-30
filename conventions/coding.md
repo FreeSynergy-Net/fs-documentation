@@ -70,6 +70,16 @@ Translation itself comes later (ADR 0053), but text must be translatable from no
 - Shared code moves into a shared crate instead of being copied between repos.
 - **Versions (ADR 0045, addendum 2026-11-23):** read versions and ranges only with the crate `semver`, package versions only with `rpm-version` (RPM EVR), name + version only with `fs_types::interface::{InterfaceVersion, InterfaceReq}`; no repo writes its own version reader (gate V-9 in fs-release).
 
+## 4a. Translating foreign code into Rust (license rule)
+
+Translating code does not change its license. A Rust port of GPL code is still GPL code (a derivative work), also when an AI translates it.
+
+- **Before every "we port X":** record the license of the source (SPDX id and where it was read).
+- **Permissive source** (MIT, BSD, Apache-2.0, Zlib, ISC, 0BSD …): it may be read, used as a template and ported. Keep the copyright notice and the license text; publish the result as its own crate under `MIT OR Apache-2.0` where the source allows it; state AI help openly.
+- **GPL, AGPL, LGPL, unknown or no license:** never use it as a template, never let an agent read its code for a port. Instead: find a permissive implementation, or write from the published specification. Until then a tool under such a license may only run as a separate program (own process, own package), never linked.
+- **Specifications and standards** are the normal source for a new implementation; cite the section you implement.
+- Reviewers check the recorded license for every port. No record, no merge.
+
 ## 5. Refactoring is part of the work
 - Every change leaves the code at least as clean as before. When a file passes the limit or a
   second implementation of an idea appears → refactor now, not later.

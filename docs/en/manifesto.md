@@ -16,6 +16,10 @@ And we want to be human. Small things matter. An animation that makes someone sm
 
 Data and communication must not depend on money. FreeSynergy is free forever and open to everyone. It does **not discriminate against the poor**: someone with nothing gets exactly what a company gets. There will never be a paywall. There is no enterprise edition for those who can pay, and no advertising as the price for everyone else. Whoever gets the lesser version because they have less money is made a second-class person. That is discrimination against the poor, even when it is called a business model. Spending time and energy on keeping people away from code makes no sense to us.
 
+## It stays free
+
+Everything we publish stays under a free licence. We do not ask contributors to hand over their rights in a way that would let anyone close the project later, and we will not close it ourselves. Foreign code is taken over or translated only from freely licensed sources; otherwise we write it anew from the specification. To be honest about the limit: permissive licences allow others to make closed versions of our work. The original stays free all the same.
+
 ## Why now
 
 Communication must be free. Right now the room for it is shrinking: in the EU, there has been a dispute for years over chat control, that is, over having private messages scanned automatically, and in many countries police and intelligence services gain more powers step by step. We think that is the wrong way. We are building tools with which people can talk to each other freely. We cannot protect anyone from everything. But we want to help people recognise dangers and react more consciously when they come.
