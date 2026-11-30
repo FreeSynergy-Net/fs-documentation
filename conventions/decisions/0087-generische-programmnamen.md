@@ -323,3 +323,14 @@ Status: **Entwurf** (Nutzerentscheid 23.11.2026, siehe die Punkte; Auslegung der
 ## Addendum 2026-11-30: final naming scheme
 
 Main decision 1 and rule 1 of the addendum of 2026-11-16 (a program name says the capability or the data; `fs-<name>`, plural) stay. Rules 4 and 5 of the addendum of 2026-11-16 (data repos `Catalog`/`Repository`; libraries keep their names), the names `fs-scaffold` (point 10 of the addendum of 2026-11-17, user decision, question 116) and `fs-modules-<name>` (ADR 0076 addendum, user decision of 2026-11-23, question 14) are replaced by the scheme agreed with the user on 2026-11-30: programs bare `fs-<name>`; everything else with a keyword: `fs-module-*` (service, one standard, source of truth), `fs-lib-*`, `fs-kernel-*` (starter, rpc, types, interfaces, forms, components), `fs-tool-*`, `fs-theme-*`, `fs-icons-*`, `fs-font-*`, `fs-models-*`, `fs-frontend-*`, `fs-workflow-<program>-<group>` (package; one repo per program). `settings`, `maps` and `capture` are module and program. `fs-scaffold` collides with the kernel name scaffold; its new name follows in the rename wave (workflow `umbenennen`). Nothing is renamed by this addendum.
+
+## Addendum 2026-11-30 (2): points of this ADR that no longer apply
+
+Status: accepted as current state (user decisions of 2026-11-30, cards 28 and 29) · the text above stays unchanged. The naming scheme of the addendum above stands; `decisions` stands in substance (all questions in decisions, no AI in an electorate, same threshold for support).
+
+- **Marketplace.** "A marketplace is a catalogue" and "marketplace as a facet" give way to ADR 0075, addendum 2026-11-30: the marketplace is a program over resources; the directory over servers is only technique.
+- **Point 11 `fs-checkin`.** It no longer owns quotas, seats or tickets and no place in `fs-maps`. A ticket is a reservation in resources at a place in places; `fs-checkin` is a program without data of its own.
+- **`fs-pivot`.** It is no module but a calculator crate (`fs-lib-pivot`) that stores nothing. Calculators carry the keyword `lib` and are called by modules.
+- **`fs-devices`, `fs-3d`** (list of planned programs): the working names today are things and models; the final names follow the naming scheme of this ADR.
+- **`proxy`** (transfer of a vote, workflow of decisions) must not be confused with `fs-delegate` (mandate of an AI).
+- **`fs-admission`** is named several times above, but no such repository exists (see the decisions plan); it is not a module name to build against.

@@ -17,3 +17,9 @@ Keine eigene Datei je Rolle (`fs-store-cli`, `fs-store-app`, `fs-tasks-server`).
 
 ## Folgen
 - Gilt für neue Arbeit sofort und für den Laden zuerst. Bestehende Programme werden umgestellt, wenn sie ohnehin angefasst werden; Pakete (rpm/deb) und Menüeinträge nur noch auf `fs-<programm>`.
+
+## Addendum 2026-11-30: one executable per program is replaced
+
+Status: accepted as current state (strategy decision of 2026-11-30, ADR 0105 addendum "consequence (a) accepted") · the text above stays unchanged.
+
+The sentence "every program has **one** executable" no longer applies: `fs-starter` is the one executable host and starts a program from its data package. The command set (the former subcommands) is offered by `fs-starter` and the scaffold, for the command line and for the other front doors; no program ships a binary of its own. "All in Rust, no shell script as switch" stays.
