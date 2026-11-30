@@ -13,7 +13,7 @@ Status: akzeptiert (2026-11-06) · öffentlich: `docs/en/programs/platform/relea
   iOS nur Build.
 - Releases nur als **Entwürfe**; öffentlich nur, „wenn es etwas bringt“.
 - Dazu SPDX-SBOM (ISO/IEC 5962:2021), SLSA-Herkunftsnachweis, SemVer, reproduzierbare Builds.
-- SignPath (kostenlose Windows-Signatur für OSS): **Nutzer am 2026-11-13 erneut fragen.**
+- SignPath (kostenlose Windows-Signatur für OSS): Ja am 2026-11-13; Entscheid am 2026-11-29: **der Nutzer stellt den Antrag.**
 - Die erste Blinc-App auf Android und iOS testet zugleich Blincs Mobil-Schicht; Korrekturen gehen als PR an den Autor.
 
 ## Folgen
@@ -39,7 +39,7 @@ Status: **Entwurf** (2026-11-30, Workflow `doku-mitziehen`); mit KI-Mitarbeit ge
 
 5. **Smoke-Install per PowerShell.** Die MSI wird mit `Start-Process msiexec … -Wait -PassThru` installiert, der ExitCode wird geprüft; nicht aus git-bash, dort hing `msiexec`. Für `module` und `data` prüft der Smoke-Test Datei am Anker, die fehlende Schreibberechtigung der Benutzer per `Get-Acl` und die Deinstallation. Für `app` prüft er Datei unter Program Files, `--version` und die Deinstallation; die Rechte werden bei `app` nicht geprüft. Ein `module` wird nicht gestartet, weil der Dienst den Host braucht.
 
-6. **cli und daemon bleiben beim alten Weg.** Nur `app` nimmt die Vorlage. `cli` und `daemon` nutzen weiter `cargo wix init`. Sie landen in `\<Produkt>\bin` und bekommen bei jedem Lauf einen neuen `UpgradeCode`, solange das Repo keine eigene `wix/main.wxs` einchecken. Ein Update per MSI ist für sie daher nicht gegeben. Eine eingecheckte `wix/main.wxs` hat Vorrang, auch bei `app`.
+6. **cli und daemon bleiben beim alten Weg.** Nur `app` nimmt die Vorlage. `cli` und `daemon` nutzen weiter `cargo wix init`. Sie landen in `\<Produkt>\bin` und bekommen bei jedem Lauf einen neuen `UpgradeCode`, solange das Repo keine eigene `wix/main.wxs` eincheckt. Ein Update per MSI ist für sie daher nicht gegeben. Eine eingecheckte `wix/main.wxs` hat Vorrang, auch bei `app`.
 
 7. **Nicht belegt (ausdrücklich offen).**
    - Die Tabellen der MSI (`Directory`, `File`, `Component`, `Upgrade`) wurden nicht mit `msiinfo` gelesen. Belegt sind die generierte `.wxs`, der Vergleich der `UpgradeCode`-Werte im String-Pool und der echte Install.
@@ -49,6 +49,6 @@ Status: **Entwurf** (2026-11-30, Workflow `doku-mitziehen`); mit KI-Mitarbeit ge
    - cli und daemon: Der Update-Weg fehlt (Nr. 6).
    - Ein echter Release-Lauf für `kind` `module` und `data` über `_release-windows.yml` steht aus. Die beiden Pin-Runden sind auf main gelaufen (`8329fd3`, `2d45919`); `_release-windows.yml` nutzt `package-windows@8329fd3`, wo `package_kinds.sh` enthalten ist. Den Beleg liefert der W4-Tag-Lauf.
 
-8. **Signatur: beschlossen (SignPath).** Der Nutzer hat am 13.11.2026 ja gesagt. Am 29.11.2026 ist entschieden: Der Nutzer stellt den Antrag bei SignPath. Die Policy-Seiten (Code-signing-policy und PRIVACY.md) liegen auf fs-starter main `7ac2a28`. Bis zur Freigabe sind die MSI unsigniert; dann zeigt Windows die SmartScreen-Warnung, und die Installationsanleitung muss das ehrlich erklären.
+8. **Signatur: beschlossen (SignPath).** Der Nutzer hat am 13.11.2026 ja gesagt. Am 29.11.2026 ist entschieden: Der Nutzer stellt den Antrag bei SignPath. Die Policy-Seiten (Code-signing-policy und PRIVACY.md) liegen auf fs-starter main `7ac2a28`. Bis die Signatur in der CI läuft, sind die MSI unsigniert; bis dahin zeigt Windows die SmartScreen-Warnung, und die Installationsanleitung muss das ehrlich erklären.
 
 9. **Offen: Adminrechte der ersten Windows-Nutzer (Nutzerfrage 59).** Die MSI installiert je Rechner nach `C:\Program Files\FreeSynergy` und braucht dafür einmal die UAC-Bestätigung. Ohne Adminrechte bräuchte es eine Installation je Person; das wäre ein eigener Entscheid. Empfehlung (Frage 59): je Rechner.
