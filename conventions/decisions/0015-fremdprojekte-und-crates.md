@@ -32,3 +32,9 @@ schneller. Gleichzeitig soll der Stack klein bleiben und 100 % Rust sein.
 
 ## Nachtrag (Nutzer, 2026-11-18): Web of Trust (Zeile 17)
 Die Zeile „Web of Trust (`real-life-org/web-of-trust`) … nutzen“ gilt **nicht für Vertrauen zwischen Menschen**: kein Web of Trust, keine Vertrauensstufen (Entscheid 46). Das Projekt wird dafür **nicht genutzt**; höchstens Teile davon für die **Schlüsselbestätigung** (a), falls sie dazu passen (offen, Einzelfall). **Gestrichen:** Stufen, Prozente und Zahlen über Menschen sowie Web of Trust. **Bleibt (technisch, keine Bewertung):** (a) Bestätigung, dass eine Identität bzw. ein Schlüssel wirklich zu der Person gehört (z. B. Schlüsselvergleich beim Treffen, `fs-messages` vouch/Autocrypt); (b) Paket-Signaturstufen in `fs-packages` (TrustLevel = Vertrauen in **Software**, nicht in Menschen); (c) sachliche Vorgangsdaten (z. B. „Lieferung abgeschlossen“) dürfen sichtbar sein, werden aber **nie zu einer Personen-Zahl verdichtet**. Verweis: ADR 0102 Entscheidung 4.1 und Entscheid 46 (Nutzer, 18.11.2026; Begründung: quantifiziertes Vertrauen nimmt die Möglichkeit, jemanden neu kennenzulernen, macht die Vergangenheit zur Zukunft und hilft Masken).
+
+## Addendum 2026-11-30: foreign toolkit crates only inside a wrapper or runner process
+
+Status: accepted as current state (user decision, question 106: building blocks of ArtCraft are used as crates) · the text above stays unchanged.
+
+"If Blinc exists, no egui/iced is added" (point 4) holds for **our** interface. A foreign crate that pulls egui or wgpu in is used only inside a **wrapper or runner process**, never linked into our interface. ArtCraft crates and Bevy (as a runner) belong to the list of foreign projects; names and marks are never taken over.

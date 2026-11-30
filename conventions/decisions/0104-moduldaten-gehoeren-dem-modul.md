@@ -194,3 +194,9 @@ Status: **Entscheid Strategie 23.11., Nutzer informiert** · ändert in E3 (Z. 5
 - **Offen 6** (Verschlüsselung je Person auf dem Server „beim Thema Vergessen“) ist in der Richtung entschieden: Abschnittsschlüssel je Person bzw. Gruppe für Server-Kopien, Fristablauf vernichtet den Schlüssel und löscht das Chiffrat (ADR 0108 E3, E7).
 - **E6** bekommt einen vierten Konformitätstest je Treiber: **„vergessen vollständig“** (ADR 0108 E9).
 - Auf dem Gerät (Datei je Modul und Person, E7) löscht der tägliche Löschlauf Abgelaufenes, der wöchentliche Schlüssellauf schreibt die Moduldatei mit neuem Schlüssel neu (ADR 0108 E3).
+
+## Addendum 2026-11-30: WASM rule blocks
+
+Status: **draft**, follows ADR 0105 addendum 2026-11-30 (3) · the text above stays unchanged.
+
+E9.2 "loads no foreign code into its own process" also covers WASM rule blocks: they run in a runner process, never in the module service. This matches "wrapper as its own process".
