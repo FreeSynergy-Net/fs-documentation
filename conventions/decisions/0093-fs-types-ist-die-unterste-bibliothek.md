@@ -164,3 +164,14 @@ Status: **entschieden** (Entscheid des Nutzers und der Strategie 23.11.; Nutzer 
 3. **Kein technischer Riegel für den Bot:** Der Workflow ist der übliche Schreibweg; dass der Bot nicht direkt schreibt, ist nur eine Regel, kein Riegel. CODEOWNERS markiert nur Prüfer; ohne Pflicht-Pull-Request auf `main` umgeht ein direkter Schreibzugriff diese Prüfung.
 4. **Ein Admin-Punkt (Klicks 3–5 und 10 bleiben), bei Gelegenheit:** das Ruleset auf `main` (Löschen sperren, Force-Push sperren, Bypass leer). Es schützt vor Löschen und Force-Push, nicht vor einem normalen Schreiben. Die Klicks „Bot auf Read“ (Klick 11a) und „Team `registry-owners` mit Schreibrecht“ (Klick 6 und 6a) entfallen.
 5. **Anfangsphase bleibt:** Bis das Ruleset auf `main` aktiv ist, gilt fs-crates als „Anfangsphase, nicht geschützt“ (Nachtrag 2026-11-23 Nr. 5, Unterpunkt „Bis zum Branch-Schutz“, unverändert). Die Anfangsphase endet, wenn das Ruleset auf `main` aktiv ist (Admin-Punkt, bei Gelegenheit); auch danach ist das Registry nur gegen Versehen geschützt.
+
+## Addendum 2026-11-30: capnpc enums carry `#[non_exhaustive]`
+
+Status: decided (strategy decision of 2026-11-30; review of the fs-types time-zone branch, finding M1) · the text above stays unchanged; this addendum replaces item 4 of the addendum 2026-11-23, point "capnpc-generated enums", and the type filter planned there.
+
+To be honest: the plan of 2026-11-23 said that `BasicType` and `CommandKind` cannot carry `#[non_exhaustive]` and planned `enum_variant_added = warn` plus a filter by type with an allowlist in fs-release. That filter was never built, and the plan is replaced for a reason: setting the standard attribute is the better way, the compiler then forces every consumer to write a catch-all arm, and the gate needs no permanent hole.
+
+- The enums `BasicType` and `CommandKind` carry `#[non_exhaustive]` from now on. `regenerate` inserts the attribute into the source after capnpc and asserts that the enum exists; the repo-gates test makes the same replacement.
+- This is a **one-time 0.x break against baseline 0.0.7**. The shared semver gate (fs-release, not the fs-types repo, decision 3a) gets ONE justified exemption `enum_marked_non_exhaustive` for exactly these two types, with the reason visible in the log. Any other hit of that lint stays red (mutant: another type with this lint must stay red). This closes the open point "form of the deliberate pass" (K-2).
+- After the exemption new variants are additive. The type filter and the allowlist of the plan of 2026-11-23 are dropped.
+- The rule "a `match` outside the generator needs a catch-all arm" stays mandatory (ast-grep check in fs-conformance) and is now also enforced by the compiler. `coding.md` section 8 is corrected accordingly.
