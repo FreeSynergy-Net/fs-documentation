@@ -145,3 +145,9 @@ Status: **Entwurf** (ADR 0100 angenommen) · **ergänzt** Z. 35 (Systemeinstellu
 Status: **Entwurf** (Verweis; Inhalt entscheidet ADR 0096) · **ergänzt** Punkt 6 (Anordnungsdatei)
 
 Die Anordnung eines Frontends ist als Beschreibung **Daten in der Datenbank** des Programms fs-forms; die Datei ist nur noch Austausch. Format, Speicher und Host regelt ADR 0096 „Format, Speicher und Host“. Punkt 6 bleibt als Herkunft des Gedankens stehen.
+
+## Addendum 2026-11-30: theme and resource packages
+
+Status: accepted as current state (naming scheme of ADR 0087) · the text above stays unchanged.
+
+The word **theme** moved: a theme is now only CSS (`fs-theme-*`), icons, fonts, models and sounds are resource packages of their own (`fs-icons-*`, `fs-font-*`, `fs-models-*`). The arrangement file became data in the database (ADR 0096); "frontends are Rust code in the program" is the earlier state.

@@ -84,3 +84,9 @@ Agenten bekommen **nie** SSH oder Shell auf einem Server. Ein Agent darf auf ein
 - Aufbewahrungsdauer des vollen Protokolls und Umgang mit Ausgaben, die Geheimnisse enthalten (Schwärzung reicht ggf. nicht).
 - Umfang von `bestand` (Phase 2): welche Angaben sich zuverlässig auslesen lassen, ist **[nicht belegt]**.
 - Eignung von OpenTofu für Rescue/Platten **[nicht geprüft]**.
+
+## Addendum 2026-11-30: not a program with an engine
+
+Status: accepted as current state (ADR 0105, ADR 0107) · the text above stays unchanged.
+
+"Program with engine, feature gui, command line first" and "seed of the engine in fs-workflows" give way to: a program is a data package, and workflows are a module (ADR 0107). The gates, the log and the security rules stay.

@@ -91,3 +91,9 @@ Status: **Entwurf** (2026-11-18; Nutzer: Entscheid 6e vom 18.11.2026, Nutzer 37 
 ## Nachtrag 2026-11-23 (ADR 0108, Entwurf): Abstreitbarkeit und Vergessen
 - Gespräche: die Signatur (MLS, RFC 9420 §6.1) wird geprüft und **nicht gespeichert**; „Beweis sichern“ auf Wunsch des Empfängers (Opferschutz vor Täterschutz, Nutzer 18.11.); dauerhafte Signaturen nur bei Verträgen, Paketen und öffentlichen Stellen (ADR 0108 E8).
 - E8 („jedes Teilen kann abfotografiert werden“) gilt auch für das Vergessen: es wirkt nur auf eigenen Geräten und Servern, nicht auf Kopien bei anderen (ADR 0108 E11).
+
+## Addendum 2026-11-30: matter-of-fact case data at a shop
+
+Status: accepted (user decision of 2026-11-30, question 109 = yes) · the text above stays unchanged.
+
+Decision 46 (no ratings or numbers about people) is made precise: matter-of-fact case data, for example "48 cases, 2 open" at a group or a shop, is no rating. For a private person such data is shown only to those involved or with consent. No grade, no score.

@@ -24,3 +24,9 @@ Status: akzeptiert (2026-11-05) · Name des Ladens: `fs-store` (ADR 0060; die he
 - Programm/Kategorie für Paketverwaltung planen (Name offen); Format eines Paket-Repositorys
   (Manifest, Signatur — FEP-8b32/ADR 0035 Vertrauen) festlegen.
 - Verhältnis gix ↔ Aktivitätsprotokoll (ADR 0020) bleibt Gesprächspunkt.
+
+## Addendum 2026-11-30: git is a source, not the installer
+
+Status: accepted as current state (installing = updating = packages of the operating system, ADR 0068 section 2, ADR 0078) · the text above stays unchanged.
+
+"Git becomes the package installer" no longer applies. Git stays the **source** of offers and catalogues (ADR 0075) and of resource packages; they are installed as operating system packages.

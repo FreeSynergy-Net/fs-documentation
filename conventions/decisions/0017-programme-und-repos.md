@@ -21,3 +21,9 @@ bilden eine Kategorie ab, nicht ein Vorbild.
 ## Folgen
 - Doku-Kategorien heißen wie die Programme (`programs/apps/messages/` = `fs-messenger`).
 - Unterkategorien sind kein eigenes Programm; siehe ADR 0018 (Messenger inkl. E-Mail).
+
+## Addendum 2026-11-30: superseded in two points
+
+Status: accepted as current state (ADR 0087 addendum 2026-11-30 and ADR 0105 addendum 2026-11-30) · the text above stays unchanged.
+
+The **names** follow the naming scheme of ADR 0087 (programs bare `fs-<name>`, everything else with a keyword). "Every program runs on its own" is replaced: a program is a data package started by `fs-starter` (ADR 0105, consequence (a)).

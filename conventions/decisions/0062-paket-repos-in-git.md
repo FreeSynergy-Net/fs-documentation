@@ -18,3 +18,9 @@ Guix-Kanäle (Git-Repo mit signierten Commits), OSTree/Flatpak (Git-artige Ablag
 ## Folgen
 - Thread S baut Katalog und Paket-Repos nach diesem ADR; `fs-release` legt bei jedem Release den Tag im Paket-Repo an und aktualisiert die TUF-Metadaten.
 - Was im Sprint nicht fertig wird, steht als `Unsupported` in der `DESIGN.md` von `fs-store`.
+
+## Addendum 2026-11-30: git is a source, not the installer
+
+Status: accepted as current state · the text above stays unchanged.
+
+"Loading takes packages from the Git tag" no longer applies to installation: installing and updating use operating system packages (ADR 0078). Git and TUF stay as **source** and mirror of package definitions and catalogues. See the same addendum in ADR 0036.
