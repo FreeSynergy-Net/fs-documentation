@@ -30,3 +30,9 @@ Außerdem stand im Protokoll noch „von oben kopieren“. Das widerspricht dem 
 - `requirements.md` pro Kategorie (ADR 0006 Punkt 4) bleibt der Ort, an dem aus den Frontends
   die Pflichtmenge und die Kür werden.
 - Die Freeze-Regel „3–5 Masken“ entfällt; `temp/apps-plan.md` ist als Abarbeitungsliste überholt.
+
+## Addendum 2026-11-30: crates instead of copies
+
+Status: accepted as current state (user decision, question 106) · the text above stays unchanged.
+
+"No code, not even from open source" is read together with ADR 0015 and ADR 0025: where a foreign project publishes building blocks as crates with a free licence, we **use the crate** (pin plus own adapter) and do not copy. Only an emergency bridge may copy a file, as ADR 0025 describes (whole file, licence, NOTICE, origin and commit recorded). Translating code keeps its licence: `conventions/coding.md` section 4a.

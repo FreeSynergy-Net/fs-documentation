@@ -72,3 +72,9 @@ Blincs Plan „cn → layout promotion“ (c422b97) deckt sich mit unserer Compo
 
 Folge: Die Absicherung „Plan für Barrierefreiheit“ (Punkt 5) ist erfüllt — es gibt einen Plan.
 
+
+## Addendum 2026-11-30: Blinc is the runner of forms
+
+Status: accepted as current state (ADR 0105 addendum 2026-11-30 (2)) · the text above stays unchanged.
+
+Blinc stays the drawing toolkit and is the runner `fs-forms-run`. "No mixing" (above) is read **per process**: another runner (for example a Bevy runtime or a browser runner) may exist, but only as its own process behind a contract, never inside the Blinc process. Nothing may be built that makes this impossible.

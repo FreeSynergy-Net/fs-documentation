@@ -128,3 +128,9 @@ Status: **entschieden** (Entscheid Strategie 23.11., Nutzer informiert) · ände
 ## Addendum 2026-11-30: loading is done by the host
 
 Superseded in part by ADR 0105 consequence (a): a frontend is no own process and does not draw itself; `fs-starter` loads the frontend description and `fs-forms` fills it (program = data package). `fs-<prog>` is no starter. The resolution of `fs:exec` (point 3) stays, as runner selection (see the addendum of ADR 0105 on runners), not as an own process per forms frontend. Still valid: the manifest as AppStream, `extends`/`requires`, the manifest locations of point 3.
+
+## Addendum 2026-11-30 (2): the browser as a runner (draft)
+
+Status: **draft** · the text above stays unchanged.
+
+"WASM now: no host" (line "WASM jetzt") is read as: the browser is **one more runner** behind `fs:exec`; the transport is Cap'n Proto over a WebSocket. This is the proposal of the WASM probe, not yet a decision; the text measurement problem of ADR 0045 is not solved by it.
