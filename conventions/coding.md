@@ -29,6 +29,7 @@ module doc (`//! Pattern: Repository over Store (strategy for the backend)`).
 | RAII / Guard | `Drop` | transactions, subscriptions, locks |
 | Registry | map of kind → behaviour | mark kinds, representation register (ADR 0023) |
 | Factory | fn/trait creating trait objects from config | choose backend/source at runtime |
+| Extension Interface | a root trait plus one extension trait per toolkit or capability (`trait Ext: Root`); the part that needs a foreign type lives in the extension, the root stays neutral | `Mounted` (neutral) and `BlincMounted` (Blinc `Div`) of the components |
 | Value object | small immutable type, compared by value, valid on construction | dates, addresses, rules, plans |
 | Specification | pure predicate over a value, combinable | the "encrypted only" gate, validation rules |
 | Null object | a type that implements the trait and does nothing, on purpose | no-op listener, empty source |
