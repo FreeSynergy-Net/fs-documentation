@@ -121,6 +121,13 @@ Status: decided (strategy decision 23.11.; user will be informed, short template
 - **Vendor values (ADR 0093, addendum 2026-11-23 (2)):** `kind` of names and addresses travels as text; `NameKind`, `AddressKind`, `RelativeTo` are hand-written `#[non_exhaustive]` enums with `Other(String)`; a roundtrip test proves no vendor value is lost, and `Other` never takes a known value. This is a deliberate one-time wire break in the 0.0.7 window (`kind @0` enum becomes text, schema enums `NameKind`/`AddressKind` are removed, against "never remove" in `types.capnp`).
 
 
+### Addendum 2026-11-30: versions instead of rev pins (ADR 0093 / 0064 / 0092, addenda 2026-11-30)
+Status: decided (technical decision 8e of 2026-11-30) · supersedes the first bullet of §8 and the addendum 2026-11-23 for all our own libraries; the Blinc fork in the registry and the ruleset on `main` of `fs-crates` are proposed/open.
+- **Between our own crates: never `git` or `rev`.** All our libraries come from the registry `freesynergy`, with the caret: `fs-objects = { version = "0.1", registry = "freesynergy" }`. Raise the lower bound only when you use what the new version adds. Registry crates have no git dependency, build-dependencies included.
+- **Numbers `0.N.x`** for all library crates (append = `x`, break = `N`), version = tag (ADR 0064, addendum 2026-11-30). Before a crate's first 0.1.0 bundle `#[non_exhaustive]` onto growing enums and structs.
+- **`Cargo.lock` only in end products** (ADR 0092, addendum 2026-11-30). Libraries commit none; end products run `cargo update` before their release.
+- **Developing against unpublished neighbours:** a patch file **outside** the repo, used as `cargo --config <file> check -p <crate>`; never commit `[patch]`, `[replace]` or `path =` on neighbour repos (a gate turns red on it). This replaces the `--config` example in the first bullets of §8.
+
 ## 9. Trait folders (locked interfaces) — binding (b7, 2026-11-16)
 - The folder `<trait>_v<n>/` lives in the **program repo, in the crate that carries the trait as its public API**
   (example: `fs-people-directory/src/person_directory_v1`).
