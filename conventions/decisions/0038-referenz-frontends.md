@@ -18,3 +18,9 @@ wie vielfältig derselbe Kern sein kann:
 - Vorbilder werden aus **Bildern** (Bildschirmfotos) nachgebaut, nicht aus Beschreibungen —
   Funktionen und Aufbau, nichts kopiert (ADR 0013). Bildschirmfotos werden **nicht veröffentlicht**.
 - Mehrere Frontends auf demselben Vertrag zeigen sofort, wenn die Schnittstelle bricht (Grund aus 0022).
+
+## Addendum 2026-11-30: several working frontends
+
+Status: accepted as current state · the text above stays unchanged.
+
+"Up to four" frontends is read as in ADR 0066: several **working** frontends that show different data of the same module are the real test; the number is not fixed.

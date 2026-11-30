@@ -61,3 +61,9 @@ Regeln, die die alten Helfer brauchten oder nicht hatten – sie sitzen jetzt im
 - Der Prüfer ist kein CI-Schritt: er meldet 687 offene Übersetzungen, ein harter Exit wäre
   Lärm. `check_components.py` bleibt der CI-Prüfer für Formstandard.
 - Bekannte Grenze: englische Prosa in `de/` außerhalb von Zitaten wird nicht gemeldet.
+
+## Addendum 2026-11-30: tool state
+
+Status: accepted as current state · the text above stays unchanged.
+
+`scripts/doc_sync.py` may stay until the inventory of Python scripts has been decided (project rule: Rust first). Its work files under `temp/` and `scripts/_archive` are to leave the public repository; whether the script still runs has not been checked.

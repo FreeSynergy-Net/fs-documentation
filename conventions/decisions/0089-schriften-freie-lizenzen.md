@@ -35,3 +35,9 @@ Status: akzeptiert (Nutzer, 2026-11-16) · ergänzt ADR 0077 (Katalogart `kind`)
 - **Rückfrage bei fehlender Schrift** und Verhalten bei Ablehnung (Theme ausgegraut) sind nicht entschieden.
 - **Craft ohne installierte Schrift:** ob die System-Monospace-Schrift ausreicht, ist nicht gemessen. **[nicht belegt]**
 - **Markenfrage** (Namensnutzung „FreeSynergy Schriften“): Rechtsprüfung durch den Eigentümer. **[offen]**
+
+## Addendum 2026-11-30: a font is a resource package
+
+Status: accepted as current state (naming scheme of ADR 0087) · the text above stays unchanged.
+
+The licence rules stay. "Installation through fs-software" becomes: a font is a resource package `fs-font-*`, installed as an operating system package.

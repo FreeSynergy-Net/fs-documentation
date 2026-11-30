@@ -29,3 +29,9 @@ Status: **Entwurf** (ADR 0100 angenommen; Nutzer, Gespräch 4 Z. 16: „Settings
 **Entscheidung**
 1. *Programm › Einstellungen* öffnet die Einstellungen **dieses Programms** (Komponenten aus fs-components, Daten aus `fs-settings`), mit den Knöpfen „für dieses Programm“ und „für alle“ und dem Schloss; von dort führt ein Weg ins Programm **fs-settings** für alle Einstellungen.
 2. Das Admin-Frontend (ADR 0061) bleibt für Admin-Aufgaben; Einstellungen sind keine Admin-Aufgabe mehr.
+
+## Addendum 2026-11-30: the shell delivers data
+
+Status: accepted as current state · the text above stays unchanged.
+
+The standard window shell as a trait in `fs-components` is read as: the scaffold delivers the data (menu, bars, tabs, status, dialogs) and forms fills it; nothing that draws stays in the host.

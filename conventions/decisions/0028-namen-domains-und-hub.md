@@ -25,3 +25,9 @@ Programme und Hub sind ohnehin Server. Sie sollen nicht nur lokal laufen, sonder
 - `freesynergy.net` als Standard-Netz: Unterdomain je Instanz (`<name>.freesynergy.net`), Eintrag
   über den Hub. `freesynergy.net` gehört dem Nutzer und ist dem Projekt gegeben (bestätigt
   2026-11-05); Übergabe an eine Trägerschaft, sobald das Projekt läuft — damit es sicher ist.
+
+## Addendum 2026-11-30: the hub
+
+Status: accepted as current state · the text above stays unchanged.
+
+"The hub manages names and reachability" is read with the hub addendum of ADR 0024 (2026-11-30): the registry is an index of reachability only.

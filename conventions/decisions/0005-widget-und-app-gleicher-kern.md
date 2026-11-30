@@ -47,3 +47,9 @@ Status: **Entwurf** (Strategie-Entscheid 23.11.2026) · **wendet** die Entscheid
 - Der ältere Block `calendar-view` (rund 1 559 Zeilen) ist eine zweite Kalenderdarstellung neben `calendar-grid`. Die Agenda-Ansicht wird als Modus in `calendar-grid` übernommen, danach wird `calendar-view` gestrichen. Betroffene Doku (`components/data/calendar-view/`) wird nachgezogen.
 - Beide Kalender-Components stellen dieselbe Form `bars-in-time@1.0` dar (Details: ADR 0050, Nachtrag 23.11.2026).
 - `calendar-view` wird **direkt nach Übernahme des Agenda-Modus in `calendar-grid` gestrichen** (Beleg = Bild), ohne festes Datum (Strategie-Entscheid 23.11.2026).
+
+## Addendum 2026-11-30: the shell of an app
+
+Status: accepted as current state · the text above stays unchanged.
+
+"One presenting core" stands. The app shell (menu, export, settings) is delivered by the scaffold as data and filled by forms; the folders `programs/apps/` describe the earlier state.

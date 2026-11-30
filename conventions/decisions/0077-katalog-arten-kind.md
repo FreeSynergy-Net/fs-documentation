@@ -214,6 +214,6 @@ Status: **entschieden** (Entscheid Strategie 23.11., Nutzer informiert) · **erg
 
 ## Addendum 2026-11-30: kinds for resource packages
 
-Status: accepted as current state (naming scheme of ADR 0087, addendum 2026-11-30) · the text above stays unchanged.
+Status: **draft**, follows the naming scheme of ADR 0087, addendum 2026-11-30 · the text above stays unchanged.
 
 The list of kinds knows no models or figure parts and no name lists (motions, icon names, commands). Kinds for **resource packages** are added by the package keywords of the naming scheme: `theme`, `icons`, `font`, `models`, `frontend`, `workflow`. The exact kind values and their entries are fixed when the first such package is built; nothing in this addendum renames an existing kind.

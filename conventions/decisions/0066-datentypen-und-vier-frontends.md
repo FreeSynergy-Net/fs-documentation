@@ -59,3 +59,9 @@ Je Kategorie wird das Programm Vorbild, das in **Funktionen, UX und UI** am best
 - Die Analysen der bekannten Programme je Kategorie bleiben Quelle für **Funktionen**; das Aussehen kommt aus den vier Frontends.
 - Die Schnittstellen in `docs/en/interfaces/` werden aus den Typbeschreibungen abgeleitet und als Ziel v1 festgelegt (ADR 0045).
 - Blinc wird am Apple- und Windows-Nachbau gemessen; die Entscheidung über das Toolkit fällt nach diesen Daten.
+
+## Addendum 2026-11-30: frontends as a real test
+
+Status: accepted as current state (ADR 0094 addendum 2026-11-23) · the text above stays unchanged.
+
+"Four frontends per program" is read as: **several working frontends** that show different data of the same module, with gate 1+1. "Apple style" and "Windows style" are themes, not frontends.
