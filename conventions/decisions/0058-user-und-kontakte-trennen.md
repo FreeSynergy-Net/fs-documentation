@@ -24,3 +24,9 @@ Erst: „Wir müssen zwischen der Kartei, wo wir die Leute nur sammeln, und dene
 - ADR 0056 Punkt 8 bleibt gültig: Jeder in Kanidm hat ein Profil in `fs-people`, nicht umgekehrt.
 - `data/profile` nennt bisher nur, was man über sich zeigt; das wird erweitert.
 - **Mehrere Profile (Nutzer, 2026-11-07):** Zu einer Person kann man mehrere Profile speichern und sie zusammenlegen; wie, entscheidet man selbst. Mein selbst geschriebener Kontakt bleibt also neben ihrem Profil.
+
+## Addendum 2026-11-30: a supplier that is only written down
+
+Status: accepted (user decision of 2026-11-30, card 29 = yes) · the text above stays unchanged.
+
+A supplier, a shop or any organisation that someone only notes down is a **profile** (JSContact `kind: org`) and nothing more. It becomes a **group with the addition "organisation"** (zero members allowed) as soon as it acts with us: as provider in the market, owner of resources or party of an agreement; the profile is then attached to the group, as a contact is attached to a person. No separate data type "customers" or "suppliers" exists next to groups and profiles. See ADR 0076, addendum 2026-11-30 (2).
