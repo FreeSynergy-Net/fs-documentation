@@ -53,3 +53,14 @@ Status: **entschieden** (Entscheid Strategie 23.11., Nutzer wird informiert, Kur
    - **K-5 löscht den zweiten `only_from`-Eintrag** (die Git-Quelle) in `scripts/lock-sources.toml`. Danach gibt es genau einen Eintrag, und eine Git-Quelle von fs-types ist rot. Ab K-5 (im selben Commit wie das Löschen; bis dahin zwei Einträge und der Selbsttest heute nicht rot) liest der Selbsttest der Prüfung die **ausgelieferte** Datei und verlangt genau einen Eintrag; ein Rest des Übergangs wird damit rot.
    - Die Prüfung ist heute ein Python-Skript. Die Änderung ist ein Auftrag nach CLAUDE.md §7, kein neues Python. Der Umzug nach Rust folgt der Inventur.
 4. Das Rest-Risiko aus „Folgen“ (jeder `fs-interfaces`-Tag zieht nach) gilt weiter für alle Bibliotheken, die per Git-Tag gepinnt sind.
+
+## Addendum 2026-11-30: `Cargo.lock` only in end products (versions instead of rev pins)
+
+Status: decided (technical decision 8e of 2026-11-30) · the text above stays unchanged · reason: ADR 0093, addendum 2026-11-30 (2) · Rule 2 ("one source per library in the lock") stays for end products.
+
+Pattern: Published Language (Versioned Interface) – libraries state version requirements, only end products fix a resolution.
+
+1. **`Cargo.lock` is committed only in end products** (fs-starter, services, binary crates). **Libraries commit no lock file.** Their CI resolves freshly against the registry `freesynergy` and so tests automatically against the newest versions of their neighbours ("when something new arrives, it works").
+2. **End products catch up with `cargo update` before their release.** This is part of the release, not a commit type of its own. The lock gate (rule 2) stays red on two entries of one library in an end product.
+3. For libraries the old statement "a lock change alone is the fix" (addendum 2026-11-23, item 2) no longer applies: they have no lock.
+4. The lock gate follows the new rule in Rust (no new Python, CLAUDE.md section 7); the order for it is step 1 of the internal basis paper "versions instead of pins", not part of this addendum.
