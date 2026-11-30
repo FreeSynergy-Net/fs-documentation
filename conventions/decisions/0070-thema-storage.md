@@ -211,3 +211,9 @@ Status: **Entwurf** (Strategie-Entscheid 23.11.2026) · **weicht ab** von „Fol
 - **Entschieden (Strategie 23.11.2026):** Das alte Dateien-Programm (rund 14 000 Zeilen plus Dateimanager) wird ersetzt, nicht umgebaut; bis zum ersten neuen Bild gibt es kein lauffähiges Dateien-Programm. **Entschieden (Nutzer 23.11.2026: ja):** Modul-Repos heißen `fs-modules-<Datentyp, Einzahl>`; das Repo `fs-modules-file` wird erst bei Auftrag 5e-3 angelegt.
 - **Neue Schranke für Code (Strategie 23.11.2026):** Aufträge der Reihe SQ 1 bis 4 zuerst, dazu Opus-Review für Rechte und Sockets; die Aufträge 5e-3 bis 5e-5 erst nach gelandetem groups-Vertrag (siehe ADR 0071, Nachtrag).
 - **Offen:** Verhalten beim Löschen einer Datei mit offenem Dokument-Verweis (Papierkorb ja, Purge meldet „wird verwendet“) und ob `cap-std` die atomare Umbenennung ohne Ersetzen unter Windows abdeckt (`unbelegt`).
+
+## Addendum 2026-11-30: a gallery is a form source, not a second storage provider
+
+Status: accepted as current state (files plan of 2026-11-30) · the text above stays unchanged.
+
+Section 5 ("trees of programs behind an own interface", `StorageProvider`) is not extended by one more storage provider per module. A **gallery** of a module is a `FormSource` of that module and is shown by the files program; saving stays the database (ADR 0042). The module name `fs-modules-file` is `fs-module-file` in the naming scheme of ADR 0087.
