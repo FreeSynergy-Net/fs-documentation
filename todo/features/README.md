@@ -36,3 +36,4 @@ Vollständige Listen aller Funktionen der Vorbilder, mit Stufe heute / als Näch
 | activities | [activities.md](activities.md) | 2026-11-17, Entwurf |
 | broadcast | [broadcast.md](broadcast.md) | 2026-11-17, Entwurf |
 | groups (Bedienung) | [groups-bedienung.md](groups-bedienung.md) | 2026-11-17, Entwurf; Spezifikation bleibt [groups.md](groups.md) |
+| vault | [vault.md](vault.md) | 2026-12-01, Entwurf; Stichprobe Opus 2026-12-01 |
