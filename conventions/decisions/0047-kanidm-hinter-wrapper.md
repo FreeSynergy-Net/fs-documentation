@@ -22,3 +22,9 @@ Status: **Entwurf** (Strategie-Entscheid 23.11.2026; Nutzerentscheid: `kanidm_cl
 - **Zwei Richtungen, kein Widerspruch.** ADR 0024: **wir sind SCIM-Anbieter** (jedes Programm über `fs-access`). ADR 0047: **REST v1 gilt nur für uns als Client zu Kanidm**, weil Kanidms SCIM nicht als stabil erklärt ist (Issue kanidm#4638 offen; Maintainer 28.10.2026). Umschalten auf SCIM geschieht nur im Adapter, sobald Kanidm es stabil erklärt.
 - **Client = Crate `kanidm_client`** (1.12.1 laut Entscheid, MPL-2.0, an die Serverversion gebunden) statt Eigenbau. Der heutige eigene Client in `fs-identity-kanidm` (reqwest, „no Kanidm crates“) wird im Transport ersetzt; Adapter, Bericht und Befunde bleiben unsere. **Pin: `kanidm_client` = die mitgelieferte Kanidm-Version; beim Update der mitgelieferten Version wird der Pin im selben Schritt nachgezogen** (Strategie-Entscheid 23.11.2026). Fehlt dem Crate etwas, wird dort mitgearbeitet (Grundsatz Kooperation).
 - **Offen:** Der Tausch ist als Folgeauftrag K2 vorgemerkt, noch nicht ausgeführt.
+
+## Nachtrag 02.12.2026: Domain ist ein setting
+
+Status: Entwurf · der Text oben bleibt unverändert.
+
+Die Domain (und andere Adressen der Kanidm-Anbindung) ist ein deklariertes **setting** im module `fs-module-setting`, nicht Teil eines Server-Programms. Der `tls_key` bleibt im vault. Einstellungen und Server-Tab: ADR 0100, Nachtrag 02.12.2026 (2).

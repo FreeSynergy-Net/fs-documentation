@@ -136,3 +136,9 @@ Status: **Entwurf** (Nutzerentscheid 23.11.2026) · **bestätigt und schärft** 
 ## Addendum 2026-11-30: discovery and owners
 
 The discovery through `fs-hub` ("the hub knows all") follows the addendum of ADR 0019: modules are found through `fs-kernel-rpc`, not through a hub with a copy of the objects. Owners of people and groups are the modules `person` and `group` (addendum of ADR 0050). The Kanidm connection and the AI rule are unchanged.
+
+## Nachtrag 02.12.2026: Zuständigkeit für Einstellungen und Verbindungen
+
+Status: Entwurf · der Text oben bleibt unverändert.
+
+Die Zeilen der Zuständigkeitstabelle „Einstellungen eines Programms: das Programm … Quelle der Wahrheit“ und „Verbindung … gehört `fs-server`“ werden ergänzt und abgelöst: Quelle der Wahrheit für Einstellungen (auch die gewünschten Sollwerte und Adressen) ist das module `fs-module-setting`; die Programme deklarieren nur (`catalog/settings.toml`, leer erlaubt). Die Verbindung Programm ↔ Route/Domain/Dienst bedient das module `fs-module-server` über den Vertrag `server`, nicht ein Programm `fs-server`. Siehe ADR 0100, Nachtrag 02.12.2026 (2).

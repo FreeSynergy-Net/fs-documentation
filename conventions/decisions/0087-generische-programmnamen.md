@@ -337,10 +337,10 @@ Status: accepted as current state (decided 2026-11-30, cards 28 and 29) · the t
 
 ## Nachtrag R1 02.12.2026: wiki und editor sind eigene Programme
 
-Status: Entwurf (Nutzerentscheid 01.12.2026, gilt sofort; dieser Nachtrag ist nur Text) · der Text oben bleibt unverändert · Grundlage: interner Schnitt documents/wikis (§1, §8 Frage 1).
+Status: Entwurf (Nutzerentscheid 01.12.2026, gilt sofort; dieser Nachtrag ist nur Text) · der Text oben bleibt unverändert · Grundlage: Schnitt documents/wikis (Entscheid zu wiki und editor).
 
-- **Programme:** `fs-wikis` und `fs-editors` sind eigene Programme (nackte Namen, Mehrzahl, Addendum 2026-11-30). Das ändert Regel 1 des Nachtrags 2026-11-16 („kein Programmname ‚wiki‘, Wiki = Facette“) nur für diese beiden Namen; die übrige Regel bleibt.
-- **Nur ihre module:** Jedes Programm besteht nur aus Beschreibung (CLAUDE.md §12) und nutzt die module dafür (Wiki: das Dokument-module mit Typ `Page`, siehe Schnitt; editor: die module, die er bedient). Kein eigener Code, keine Kopien.
+- **Programme:** `fs-wikis` und `fs-editors` (nackte Namen, Mehrzahl, Addendum 2026-11-30) sind eigene Programme, neben `fs-documents`; `fs-texts` wird damit drei Programme (`fs-documents`, `fs-wikis`, `fs-editors`). Das ändert **Entscheidung Punkt 1 (Zeile 8: „kein Programmname wiki oder whiteboard; die Ausprägung ist eine Facette“)** nur für wiki und editor; die übrige Regel bleibt. Die Tabellenzeile `fs-wiki → fs-texts` (Zeile 62) gilt insoweit als geändert. Der Name `fs-wiki` aus ADR 0080 F1 bleibt reserviert; `fs-wikis` ist ein anderer Name.
+- **Nur ihre module:** Jedes Programm besteht nur aus Beschreibung (CLAUDE.md §12). documents, editors und wikis nehmen dasselbe module **`fs-module-text`** (Nutzer, bestätigt 01.12.2026; ersetzt den Arbeitsnamen „fs-module-document“): `editors` lädt andere „Sprachen“ (code colour, code completion), `wikis` hat Lese- und Bearbeiten-Modus (Freischalten); Wiki-Seiten sind der Typ `Page`. Kein eigener Code, keine Kopien.
 - **frontends bleiben, mehrere je Programm** (Realtest „mehrere Frontends“): Seitenbaum, Suche, Seite, Verlauf usw. sind frontends (Forms) desselben Programms, keine eigenen Programme.
-- **Offen:** der Name `fs-wikis` ist die Empfehlung des Schnitts (Frage 1; Alternativen `fs-wiki`, `fs-pages`) und braucht die Bestätigung; Zuschnitt und module-Liste von `fs-editors` sind im Schnitt nicht ausgearbeitet; Zeitpunkt von „ersetzt durch“ (Frage 2 des Schnitts).
+- **Offen:** Zuschnitt und module-Liste von `fs-editors` sind noch nicht ausgearbeitet; Zeitpunkt von „ersetzt durch“. Der Name `fs-wikis` ist vom Nutzer bestätigt.
 - Verweis: ADR 0080 Nachtrag F8.

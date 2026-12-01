@@ -90,3 +90,9 @@ Agenten bekommen **nie** SSH oder Shell auf einem Server. Ein Agent darf auf ein
 Status: accepted as current state (ADR 0105, ADR 0107) · the text above stays unchanged.
 
 "Program with engine, feature gui, command line first" and "seed of the engine in fs-workflows" give way to: a program is a data package, and workflows are a module (ADR 0107). The gates, the log and the security rules stay.
+
+## Nachtrag 02.12.2026: kein eigenes Server-Programm
+
+Status: Entwurf · der Text oben bleibt unverändert.
+
+Die Aussagen „`fs-server` ist ein Programm, besitzt Server-Inventar“ (Absatz Programm) und „Programm `fs-server`, Befehl `fs-server`“ (Entscheidung 1) werden **ergänzt und abgelöst**: Es gibt kein eigenes Server-Programm. Server werden als **Server-Tab je module** in den Einstellungen gezeigt (Form `server-tab`) und über den Vertrag `server` und das module `fs-module-server` bedient; Einstellungen und Adressen hält das module `fs-module-setting`. `fs-server` bleibt als Repo der Python-Betreiberwerkzeuge bis zur Inventur (CLAUDE.md §7). Begründung und Zuständigkeiten: ADR 0100, Nachtrag 02.12.2026 (2).

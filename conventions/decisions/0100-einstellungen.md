@@ -139,13 +139,15 @@ bleibt byte-gleich; Sperre scheitert geschlossen; Index der Profile unter Dateis
 - **Ausnahme zu E5 (Schloss):** Die Fristen der **eigenen** Daten einer Person kann kein Instanz-Admin sperren (ADR 0108 E7). Fristen von **Gruppen-Daten** setzt die Gruppe nach ihrer eigenen Entscheidungsregel (ADR 0095).
 
 ## Nachtrag 02.12.2026: Deklaration von Einstellungen – ein Format, ein Ort je Art, Pflicht „leer erlaubt“
-Status: Entwurf (Schnitt E0 = S2a, Entscheide 1–3 von 8e angenommen) · der Text oben bleibt unverändert · Quelle: interner Schnitt E0/S2a (§2–§4).
+Status: Entwurf (Entscheide 1–3 der Strategie vom 01.12.2026 angenommen) · der Text oben bleibt unverändert · Quelle: interner Schnitt zur Deklaration (§2–§4).
+
+**Ändert:** Der Kopf-Hinweis „Programm-Crates fs-settings-bin/-server/-app“ und Nachtrag Frage 18 Nr. 2 („Der Adapter `DbSettingsStore` liegt im Programm fs-settings (`fs-settings-server`)“) gelten nicht mehr: Adapter, Code und Tests liegen im module `fs-module-setting`, das Programm `fs-settings` besteht nur aus Beschreibung (siehe Nachtrag (2) und CLAUDE.md §12). Der Port `SettingsStore` bleibt in der Bibliothek.
 
 **Pattern: Registry + Adapter** – die Paketdatei ist der Adapter auf `Declares`, `Catalog` bleibt die Registry (das vorhandene Pattern von `CatalogFile`; nichts Neues erfunden).
 
 **Ist-Zustand:** Es gibt drei Wege, gelesen wird nur einer: (A) `catalog/settings.toml` im scaffold (fs-starter; `CatalogFile`-TOML), (B) `[[setting]]` in `scaffold.toml` → `packaging/settings.toml` (eigenes Format, kein Leser, kommt nie ins RPM), (C) `catalog/settings.json` in modules (beliebiger Inhalt, kein Leser, kein module hat die Datei).
 
-1. **Ein Format:** `CatalogFile`-TOML `version = "0.1"` (fs-settings, `deny_unknown_fields`, Schema = Teilmenge JSON Schema 2020-12). Je `[[setting]]`: `owner`, `key` (beginnt mit `<owner>.`), `schema` (`type`, `default` Pflicht; je nach Art `enum`, `enum-from`, `format`, `maxLength`, `minimum`/`maximum`), `group`; optional `place` (profile|device) und `human-only`. Weg B und C entfallen (kein zweiter Ort, keine Übersetzung durch einen Emitter).
+1. **Ein Format:** `CatalogFile`-TOML `version = "0.1"` (crate `fs-settings` in fs-components, `deny_unknown_fields`, Schema = Teilmenge JSON Schema 2020-12). Je `[[setting]]`: `owner`, `key` (beginnt mit `<owner>.`), `schema` (`type` = boolean|integer|string und `default` Pflicht; je nach Art `enum`, `enum-from`, `format`, `maxLength`, `minimum`/`maximum`), `group`; optional `place` (profile|device, Vorgabe profile) und `human-only` (Vorgabe false). Die Datei ist eine **Beschreibungsdatei nach Nr. 14 des Nachtrags Frage 18** (vorläufig Datei, später Datenbank, die Datei ist dann Export); das ist kein TOML als Speicher oder Konfiguration im Sinn von Frage 18. Weg B und C entfallen (kein zweiter Ort, keine Übersetzung durch einen Emitter).
 2. **Ein Ort je Art:** überall derselbe relative Pfad `catalog/settings.toml` im Paket.
 
 | Art | owner-Präfix | installiert nach |
@@ -153,34 +155,48 @@ Status: Entwurf (Schnitt E0 = S2a, Entscheide 1–3 von 8e angenommen) · der Te
 | scaffold | `fs.<bereich>` | `/usr/share/freesynergy/scaffold/catalog/settings.toml` |
 | module | `module.<name>` | `/usr/libexec/freesynergy/modules/<name>/catalog/settings.toml` |
 | Programm | `program.<name>` | `/usr/share/freesynergy/programs/<name>/catalog/settings.toml` |
-| theme/frontend/motion/sound | `theme.<n>` usw. | später, dieselbe Regel [offen: Ort je Art] |
+| theme/frontend/motion/sound | `theme.<n>` usw. | Vorschlag: `…/<art>/<name>/catalog/settings.toml`; offen bleibt nur die Wurzel je Art |
 
 3. **Pflicht, leer erlaubt:** Die Datei muss da sein; `version = "0.1"` mit `setting = []` ist gültig.
-4. **Gate in fs-blueprint** (ein Leser: `CatalogFile::parse` aus fs-settings, kein eigener Parser): Datei fehlt → `settings-missing`; owner fremd → `catalog-invalid`; `catalog/settings.json` → `settings-json-refused`; `[[setting]]` in `scaffold.toml` → `setting-moved`; ohne Datei kein RPM; `fs-blueprint new` legt die leere Datei an.
+4. **Gate in fs-blueprint** (ein Leser: `CatalogFile::parse` aus fs-settings, kein eigener Parser): Datei fehlt → `settings-missing`; owner fremd → `catalog-invalid`; `catalog/settings.json` → `settings-json-refused`; `[[setting]]` in `scaffold.toml` → `setting-moved`; Parse-Fehler → der Code von `fs-settings` wird durchgereicht; je key muss ein MF2-Label in en und de vorhanden sein (bei leerer Liste entfällt die Prüfung); der owner eines modules ist `module.<name>`; die `texts/` eines Programms werden nach `catalog/texts/` gepackt; ohne Datei kein RPM; `fs-blueprint new` legt die leere Datei an.
 5. **Wörter** stehen nicht in der Datei, sondern in `texts/<lang>.mf2` (Schlüssel `setting-label-<key>`, `setting-about-<key>`, `setting-choice-<key>-<wahl>`); keine inline-Labels.
-6. **Programm-repo** enthält nur `catalog/settings.toml` + `texts/` (Beschreibung, §12-konform; das §12-Gate muss beides erlauben [offen: Prüfung in E0-2]).
+6. **Programm-repo** enthält nur `catalog/settings.toml` + `texts/` (Beschreibung, §12-konform; das §12-Gate muss beides erlauben [offen: Prüfung]).
 
-**Zuständigkeit:** fs-settings (lib) = Format, Leser, Ortstabelle, owner-Prüfung; fs-blueprint = Gate und Packen; module `setting` = installierte Dateien einsammeln, Katalog des Dienstes; fs-starter = eigene `fs.*`-Deklarationen liefern; fs-forms = zeichnen.
+**Zuständigkeit (CLAUDE.md §12):**
+
+| Teil | EINE Zuständigkeit | gehört NICHT hinein |
+|---|---|---|
+| crate `fs-settings` (fs-components) | Format, Leser, Ortstabelle, owner-Prüfung | Lesen von Platte, Packen, Texte |
+| `fs-blueprint` | Gate und Packen | Bedeutung der keys |
+| module `fs-module-setting` | installierte Dateien einsammeln, Katalog des Dienstes | Zeichnen, Packen |
+| `fs-starter` | eigene `fs.*`-Deklarationen liefern | Deklarationen anderer, Zeichnen |
+| `fs-forms` | zeichnen | Daten halten, Logik |
 
 **Offen:** Ort der Deklarationen für theme/frontend/motion/sound; ob das §12-Gate `catalog/` und `texts/` schon erlaubt.
 
 ## Nachtrag 02.12.2026 (2): Repos `settings` und `server`, Einstellungen in jedem Programm
-Status: Entwurf · Quelle: interner Schnitt settings-server (§7–§10).
+Status: Entwurf · Quelle: interner Schnitt zu settings und server (§7–§10).
+
+**Ersetzt und ergänzt (die Texte oben bleiben stehen):**
+- ADR 0079 Z. 17/20 („`fs-server` ist ein Programm … besitzt Server-Inventar“; „Programm `fs-server`, Befehl `fs-server`“): Es gibt **kein eigenes Server-Programm**; Server-Fähigkeiten sind ein **Server-Tab je module** in den Einstellungen (Form `server-tab`), bedient über den Vertrag `server`. `fs-server` bleibt nur als Repo der Python-Betreiberwerkzeuge. Siehe Nachtrag in ADR 0079.
+- ADR 0082 Z. 20–21 („Einstellungen eines Programms: das Programm ist Quelle der Wahrheit“; „Verbindung … gehört `fs-server`“): Quelle der Wahrheit für Einstellungen und Adressen (instance settings) ist das module `fs-module-setting`; die Verbindung Programm ↔ Dienst/Route/Domain bedient das module `server`. Siehe Nachtrag in ADR 0082.
+- ADR 0047: Die Domain ist ein setting; `tls_key` bleibt im vault. Siehe Nachtrag in ADR 0047.
+- Dieser Nachtrag ändert damit zusätzlich Nachtrag Frage 18 Nr. 2 und den Kopf-Hinweis zu den Programm-Crates (siehe Nachtrag vom 02.12.2026 oben).
 
 **Pattern: Facade + Adapter** (Vertrag `server`) und **Service Locator** (`module_service(name)`) – Abweichung: Die Facade hält eigene Daten nur für Adressen (instance settings); alles andere reicht sie an Adapter und packages durch.
 
-1. **Neue Repos in Einzahl** (neu bauen, rauskopieren, CLAUDE.md §12): `fs-module-setting` (Code und Tests aus `fs-settings` kopiert) und `fs-module-server`. `fs-settings` bleibt nackter Programmname und wird reine Beschreibung; der Code dort wird erst entfernt, wenn das module grün ist. `fs-server` wird nicht umbenannt (nur Python-Betreiberwerkzeuge, bis zur Inventur nach CLAUDE.md §7).
+1. **Neue Repos in Einzahl** (neu bauen, rauskopieren, CLAUDE.md §12): `fs-module-setting` (Code und Tests aus `fs-settings` kopiert) und `fs-module-server`. **Namensausnahme des Nutzers (Kopf, 17.11.2026: „fs-setting mit s bitte!“) bleibt für das PROGRAMM** `fs-settings` bestehen (nackter Programmname, wird reine Beschreibung); sie gilt nicht für die module, deren Namen nach Entscheid der Strategie vom 02.12.2026 in der Einzahl `fs-module-setting` und `fs-module-server` lauten (Namensregel für module). Gilt nicht mehr: „Bibliothek und Programm heißen beide fs-settings“ für den Code im Programm; der Code dort wird erst entfernt, wenn das module grün ist. `fs-server` wird nicht umbenannt (nur Python-Betreiberwerkzeuge, bis zur Inventur nach CLAUDE.md §7).
 2. **Auffinden:** ein module wird über `module_service(name)` gefunden (Service-Locator-Pattern).
-3. **Vertrag `server`** in `fs-interfaces` angemeldet (Befehle `server.describe`, `server.health`, `server.start`, `server.stop`; Records als AS2; Form `server-tab`); jeder fremde Server steckt unverändert hinter einem Adapter `fs-module-server-<name>` (ADR-Regel „fremde Bibliotheken nie umbauen“); Installieren ist ein Befehl an packages (`package.find`/`package.install`), kein Code in settings. `health` misst nur den Server, keine Personen-Felder, keine Zugriffslogs. Start/Stop nur Person + Admin über das Rechte-module.
+3. **Vertrag `server`** wird in `fs-interfaces` angemeldet (Befehle `server.describe`, `server.health`, `server.start`, `server.stop`; Records als AS2; Form `server-tab`); jeder fremde Server steckt unverändert hinter einem Adapter `fs-module-server-<name>` (Regel „fremde Bibliotheken nie umbauen“ aus CLAUDE.md §10; Spiegel: ADR 0068); die Adapter nutzen vorhandene `capabilities.toml` (fs-kanidm, fs-zentinel) statt einer neuen `catalog/server.toml`; eigene Dienste behalten fs-rpc-Herzschlag und `Control.stop`; Installieren ist ein Befehl an packages (`package.find`/`package.install`), kein Code in settings. `health` misst nur den Server, keine Personen-Felder, keine Zugriffslogs. Start/Stop nur Person + Admin über das Rechte-module. `instance.set` aus der GUI und `server.start/stop` sind Rechte-Pfade: vor V1 voller Test und Opus-review (CLAUDE.md §4, Harte Grenze 2).
 4. **Einstellungen in JEDEM Programm:** Das scaffold liefert Deklarationen und Werte als Daten (Antwort auf `app.settings`) und den Menüpunkt; **Forms zeichnet** die Settings-Form; das scaffold zeichnet nie. Programme deklarieren nur (Nachtrag 02.12.2026, Pflicht „leer erlaubt“).
-5. **Eine Quelle:** dieselben Deklarationen erscheinen später im Programm `fs-settings`, Speichern/Prüfen/Wirken liegt allein im module `setting`, keine Kopie.
+5. **Eine Quelle:** dieselben Deklarationen erscheinen später im Programm `fs-settings`, Speichern/Prüfen/Wirken liegt allein im module `fs-module-setting`, keine Kopie.
 
 **Zuständigkeit je module (CLAUDE.md §12):**
 
 | Teil | EINE Zuständigkeit | gehört NICHT hinein |
 |---|---|---|
 | `fs-module-setting` | Einstellungen speichern, deklarierte keys prüfen, Wirkung melden | Server-Betrieb, Installieren, Zeichnen, Rechte-Entscheid, Programm-Verzeichnis |
-| `fs-module-server` | Fassade `server` (describe/health/start/stop), systemd-Zustand, Port-Probe | server-spezifische Konfiguration, Installieren, Rechte-Entscheid, DNS-Verwaltung, Nutzermessung |
+| `fs-module-server` | Facade `server` (describe/health/start/stop), systemd-Zustand, Port-Probe | server-spezifische Konfiguration, Installieren, Rechte-Entscheid, DNS-Verwaltung, Nutzermessung |
 | `fs-module-server-<name>` | EIN Fremdserver: Vorlage rendern, probe, Adressen eintragen | andere Server, Start/Stop-Logik, Rechte |
 | Vertrag `server` (fs-interfaces) | Befehle, Records, Form-Name, Fake, Konformität | Implementierung, Adapter-Code |
 | Rechte-module (polkit) | Entscheid „darf root-Datei schreiben / Dienst starten“ | Dateiinhalt, Server-Wissen |
@@ -188,4 +204,4 @@ Status: Entwurf · Quelle: interner Schnitt settings-server (§7–§10).
 | Form `server-tab` (fs-forms) | Darstellung aus module-Daten | Daten halten, Logik |
 | Programm `fs-settings` | nur Beschreibung (null Code) | jeder Code |
 
-**Offen:** endgültiger Name `fs-module-setting` (Einzahl nach Namensregel, S0 entscheidet); Programmdatei-Name des Dienstes; Wahl des systemd-D-Bus-Crates; `instance set` und hub nehmen heute undeklarierte keys an, Entscheid nach dem Dienst-Katalog; Windows (SCM) später.
+**Offen:** Programmdatei-Name des Dienstes (der Starter-Umbau hängt daran); Wahl des systemd-D-Bus-Crates; `instance set` und hub nehmen heute undeklarierte keys an, Entscheid nach dem Dienst-Katalog; Windows (SCM) später.
