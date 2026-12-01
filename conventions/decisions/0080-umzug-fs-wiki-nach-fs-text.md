@@ -73,3 +73,7 @@ Punkt 5.3 verlangt die Umbenennung „als eigene, geprüfte Schritte, mit Weiter
 
 ## Nachtrag 2026-11-16: `replaces` im Katalog gebaut
 Der Katalogteil von `replaces` ist umgesetzt (fs-catalog, Branch `unreviewed/catalog-replaces`, noch nicht in main): Feld je Paket (nur Schema 2), `<replaces><id>` in `catalog.xml`, Prüfung in `gen_catalog.py` (kein Name zugleich in `replaces` und als eigener Eintrag, eine alte ID hat nur einen neuen Eintrag, keine doppelten IDs; mit `--retired` gegen `retired-names.txt` aus fs-release: ID auf der Liste = Fehler, ersetzter Name nicht auf der Liste = Warnung). Die Prüfung „gleicher Eigner“ aus der Entscheidung (a) ist **nicht** gebaut: der alte Eintrag fehlt im Katalog (Trockenlauf 2026-11-16: 0 Treffer), es gibt nichts zu vergleichen. Store-Erkennung, Datenkopie und Pakete (b, c) bleiben offen.
+
+## Nachtrag F8 02.12.2026: Facetten und eigene Programme
+
+Status: Entwurf · Der Text oben bleibt unverändert; Schritt F8 („keine eigenen Repos für Facetten; sie leben in fs-text“) gilt für **wiki** und **editor** nicht mehr: beide sind eigene Programme `fs-wikis` und `fs-editors` (Nutzerentscheid 01.12.2026), nur mit ihren modulen, frontends mehrere je Programm. Begründung, Namen und offene Punkte: ADR 0087 Nachtrag R1. Für andere Facetten bleibt F8 unverändert.
