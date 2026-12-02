@@ -53,6 +53,65 @@ kind: it says `Constants`. A test file names what it tests; it has no pattern of
 **A small file without behaviour may say so (project owner, 2026-11-07):** `Pattern: none`, for error lists, plain data, constants, a single pure function or a small set of them for one concept, and a thin binary. A
 made-up name is worse than an honest "none". Anything with behaviour still names a pattern and sits behind an interface. "Behaviour" here means state or side effects: a function that only computes its result from its arguments has none. A fixed sequence that reads, writes or calls out names its pattern (usually Facade or Template method), except the thin binary. If nothing fits, report it.
 
+### Objects instead of `if` (project owner, 2026-12-02, explicit, for everyone)
+**Pattern: Strategy / State** ("Replace Conditional with Polymorphism").
+
+**The rule.** If a thing has several variants or decisions, it is NOT written as an `if`/`match` chain over a kind. It is written as several
+objects behind ONE trait. Goal: every variant is replaceable and can be loaded later; a new one is added as a new object, without changing
+existing code. Reviewers say NO to new chains of this kind.
+
+**Reading of the rule** (strategy 8e, still to be confirmed by the project owner): a `match` over a small, closed enumeration is allowed
+when it stands in exactly ONE place. If the same distinction is spread over several places, or if the set can grow (ways, formats, legal
+forms, procedures, price kinds, platforms and so on), they are objects.
+
+Before: a `match` chain; every new kind changes this function and every other place that matches on `PaymentKind`.
+
+```rust
+pub enum PaymentKind { Card, Invoice, Voucher }
+
+pub fn fee_cents(kind: &PaymentKind, amount_cents: u64) -> u64 {
+    match kind {
+        PaymentKind::Card => amount_cents * 2 / 100,
+        PaymentKind::Invoice => 150,
+        PaymentKind::Voucher => 0,
+    }
+}
+```
+
+After: one trait, one object per variant. A new variant is a new type; nothing that exists is touched.
+
+```rust
+/// Pattern: Strategy - one way to pay, replaceable behind this trait.
+pub trait Payment {
+    fn fee_cents(&self, amount_cents: u64) -> u64;
+}
+
+pub struct Card;
+pub struct Invoice;
+pub struct Voucher;
+
+impl Payment for Card {
+    fn fee_cents(&self, amount_cents: u64) -> u64 { amount_cents * 2 / 100 }
+}
+impl Payment for Invoice {
+    fn fee_cents(&self, _amount_cents: u64) -> u64 { 150 }
+}
+impl Payment for Voucher {
+    fn fee_cents(&self, _amount_cents: u64) -> u64 { 0 }
+}
+
+pub fn total_cents(payment: &dyn Payment, amount_cents: u64) -> u64 {
+    amount_cents + payment.fee_cents(amount_cents)
+}
+```
+
+The caller depends on `dyn Payment` only. Which object is used is chosen once (Factory or Registry, see the table), not by a chain at
+every use. A kind that also changes over time (an invitation, a draft) is a State: one object per state, each returning the next.
+
+**Allowed:** the one place that maps a small, closed enum to behaviour, for example `fn parse(kind: Format) -> Box<dyn Reader>` with a single
+`match`, or a closed enum with one `match` as the Strategy row of the table says. **Not allowed:** the same `match` on the kind repeated in
+several functions, or an `if kind == ...` chain in code that must stay open for new kinds.
+
 ## 2a. Text a person reads (ADR 0057)
 Translation itself comes later (ADR 0053), but text must be translatable from now on.
 - No sentence a person reads inline in code. It goes in the program's `words.rs` or a component's `labels.rs`.
