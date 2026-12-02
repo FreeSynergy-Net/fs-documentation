@@ -60,7 +60,7 @@ made-up name is worse than an honest "none". Anything with behaviour still names
 objects behind ONE trait. Goal: every variant is replaceable and can be loaded later; a new one is added as a new object, without changing
 existing code. Reviewers say NO to new chains of this kind.
 
-**Reading of the rule** (strategy 8e, still to be confirmed by the project owner): a `match` over a small, closed enumeration is allowed
+**Reading of the rule** (confirmed by the project owner, 2026-12-02): the `if` itself is not abolished; what is meant are the `match`/`switch` constructs that keep growing instead of a new kind arriving as a new object. A `match` over a small, closed enumeration is allowed
 when it stands in exactly ONE place. If the same distinction is spread over several places, or if the set can grow (ways, formats, legal
 forms, procedures, price kinds, platforms and so on), they are objects.
 
