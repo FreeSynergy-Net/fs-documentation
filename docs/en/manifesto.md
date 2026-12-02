@@ -95,6 +95,14 @@ Here a program is not a closed block. It is made of a core, of components that s
 
 If such standards catch on, beyond our programs and into operating systems, many small parts become something larger than their sum. We do not know whether that will happen. We build it so that it can.
 
+## Open, without advertising
+
+We work with those who are open: open formats, open licences, open services. This is our stance, not a question of what others allow or forbid.
+
+There is no advertising in our programs, anywhere. Advertising is propaganda. It disturbs free thinking, and the fact that it has prevailed economically does not make it right.
+
+We are not yet everywhere we want to be. Helfa uses Telegram today, our code is hosted on GitHub, and our programs also run on Windows. We say this openly, and we are working on becoming independent of them.
+
 ## Honest, always
 
 We say what works today and what does not. A feature that is not built is called not built. That is less exciting than a promise, and it is the only way you can trust the rest.

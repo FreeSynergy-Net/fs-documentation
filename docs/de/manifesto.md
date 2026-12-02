@@ -91,6 +91,14 @@ Bei uns ist ein Programm kein abgeschlossener Block. Es besteht aus einem Kern, 
 
 Wenn solche Standards sich durchsetzen, über unsere Programme hinaus, bis hinein in Betriebssysteme, dann wird aus vielen kleinen Teilen etwas, das größer ist als ihre Summe. Ob es so kommt, wissen wir nicht. Wir bauen es so, dass es möglich ist.
 
+## Offen, ohne Werbung
+
+Wir arbeiten mit denen zusammen, die offen sind: offene Formate, offene Lizenzen, offene Dienste. Das ist unsere Haltung und keine Frage dessen, was andere erlauben oder verbieten.
+
+In unseren Programmen gibt es keine Werbung, nirgends. Werbung ist Propaganda. Sie stört das freie Denken, und dass sie sich wirtschaftlich durchgesetzt hat, macht sie nicht richtig.
+
+Wir sind noch nicht überall dort, wo wir sein wollen. Helfa nutzt heute Telegram, unser Code liegt bei GitHub, und unsere Programme laufen auch unter Windows. Das sagen wir offen, und wir arbeiten daran, davon unabhängig zu werden.
+
 ## Immer ehrlich
 
 Wir sagen, was heute funktioniert und was nicht. Eine Funktion, die nicht gebaut ist, nennen wir nicht gebaut. Das ist weniger aufregend als ein Versprechen, und es ist der einzige Weg, dem Rest zu vertrauen.
