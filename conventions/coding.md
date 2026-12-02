@@ -41,6 +41,8 @@ module doc (`//! Pattern: Repository over Store (strategy for the backend)`).
 | View function | a pure function from state to elements (Model–View–Update) | the views of components and workbenches |
 | Data structure | name it: `Data structure: Fenwick tree` | heights of messages, a keyed forest |
 | Capability object | a type only one place can hand out; holding it is the right | the port of a guard, a local enrolment |
+| Remote Proxy | struct that implements the same trait as the remote object and forwards calls over a transport (socket/RPC) | ports over fs-rpc, e.g. ProposalSource, PersonSource, directories |
+| Pipes and Filters | chain of stages with the same interface (iterator adapters, stream, middleware); each stage knows only its input and output | import pipeline, processing chains, effects on media |
 
 No pattern for its own sake: pick the one that makes the code reusable and testable, and write why.
 
