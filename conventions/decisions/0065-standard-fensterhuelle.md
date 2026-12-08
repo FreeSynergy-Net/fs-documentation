@@ -38,4 +38,4 @@ The standard window shell as a trait in `fs-components` is read as: the scaffold
 
 ## Addendum 2026-12-08: display name
 
-Addendum 08.12.2026 (user, question 23): the display name a person sees is the plain name (`Packages`, `Tasks`). `FreeSynergy.<Name>` stays the identifier. This replaces the display-name sentence above.
+Addendum 08.12.2026 (user, question 23): in lists and in program windows (including catalog and installer) the display name is the plain name (`Packages`, `Tasks`); desktop menu entries and the About box stay as written above. `FreeSynergy.<Name>` stays the identifier.
