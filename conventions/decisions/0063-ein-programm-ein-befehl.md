@@ -23,3 +23,7 @@ Keine eigene Datei je Rolle (`fs-store-cli`, `fs-store-app`, `fs-tasks-server`).
 Status: accepted as current state (strategy decision of 2026-11-30, ADR 0105 addendum "consequence (a) accepted") · the text above stays unchanged.
 
 The sentence "every program has **one** executable" no longer applies: `fs-starter` is the one executable host and starts a program from its data package. The command set (the former subcommands) is offered by `fs-starter` and the scaffold, for the command line and for the other front doors; no program ships a binary of its own. "All in Rust, no shell script as switch" stays.
+
+## Addendum 2026-12-08: display name
+
+Addendum 08.12.2026 (user, question 23): the display name a person sees is the plain name (`Packages`, `Tasks`). `FreeSynergy.<Name>` stays the identifier. This replaces the display-name sentence above.

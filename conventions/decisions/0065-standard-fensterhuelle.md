@@ -35,3 +35,7 @@ Status: **Entwurf** (ADR 0100 angenommen; Nutzer, Gespräch 4 Z. 16: „Settings
 Status: accepted as current state · the text above stays unchanged.
 
 The standard window shell as a trait in `fs-components` is read as: the scaffold delivers the data (menu, bars, tabs, status, dialogs) and forms fills it; nothing that draws stays in the host.
+
+## Addendum 2026-12-08: display name
+
+Addendum 08.12.2026 (user, question 23): the display name a person sees is the plain name (`Packages`, `Tasks`). `FreeSynergy.<Name>` stays the identifier. This replaces the display-name sentence above.
