@@ -79,7 +79,7 @@ MIT OR Apache-2.0, per `README.md` and `Cargo.toml` (`license`). `LICENSE-APACHE
 - [ ] First start: check the real form `me` of fs-module-person 0.6.4 and the in_person stamp of the door against a real service (only fakes are tested).
 - [ ] First start: after the confirm, the OPTIONAL display-name step is a described first-act workflow drawn by the people frontend and opened by the starter; no code here.
 - [ ] First-start window: acceptance by a real launch loop run (person service + window) in run 5; not verified here.
-- [ ] 0.0.28 (advisor K1): the first-start need `person@=<installed version>` is a tautology: take the accepted range from what the host is built against (as data) and refuse an installed person outside it with a named notice.
+- [ ] 0.0.28 (review finding): the first-start need `person@=<installed version>` is a tautology: take the accepted range from what the host is built against (as data) and refuse an installed person outside it with a named notice.
 - [ ] Process-level test of the first act: a fake `person` module as a separate process (form `me`, 0 rows) proves `first_act` end to end; today the positive test uses a fake door with the real records because a linked build births `me` itself.
 - [ ] Remove the duplicate `fs-person-service` (0.5.0 and 0.6.1) from the dev-dependencies.
 - [ ] Prove the first-start window in a real launch loop with the installed (process-model) person module: form drawn, repaint, menus and keys, theme swap, Cancel lets the program window follow, closing the launch window ends the run.

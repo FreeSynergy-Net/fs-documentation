@@ -1,5 +1,6 @@
 ## 2026-12-14
 
+- Decisions added from the notes of the person module owner (names route, facts seat-only, AI actors) and of the workflows program; the actor name of the second pass reworded neutrally.
 - `playbooks/launcher-per-data-program.md` added from `fs-release` commit 8cf115a4 (the mechanism is read at origin).
 - Round 3 (rule 6a): `repos/` now 17 pages (workflow module, workflows, workflow flows, starter, files, document, table, drawing, board, writers, data, draw, document library, files program); `decisions/` 4 pages (drawing and whiteboard, table module, foreign adapters, base kinds); `terms/rename-map-0-7-0.md` (crate names, first 40 of 95 rows). Not verified on origin: the 73 flow files and the demo path (the flows repo is empty), the launcher rule (no source found), the branch for the workflow package kind.
 - `rules/` (17 pointers to CLAUDE.md sections) and `roles/` (6 pages) added; the licence fact of the capture repos resolved from their LICENSE files; capture Repo pages `verified` after a second pass against origin.

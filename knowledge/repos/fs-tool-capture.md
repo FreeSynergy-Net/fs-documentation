@@ -10,7 +10,7 @@ sources:
   - resource: https://github.com/FreeSynergy-Net/fs-tool-capture/blob/unreviewed/tool-capture-001/Cargo.toml
 generated: {by: "process:okf-seed-interim", at: "2026-12-14T17:34:53Z"}
 verified:
-  - {by: "process:c6-second-pass", at: "2026-12-14T18:00:00Z"}
+  - {by: "process:origin-second-pass", at: "2026-12-14T18:00:00Z"}
 ---
 
 # fs-tool-capture
