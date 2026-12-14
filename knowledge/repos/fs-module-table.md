@@ -27,7 +27,13 @@ Not stated: no LICENSE file on origin; GitHub's `licenseInfo` is null.
 
 - Version: not stated.
 - Default branch: none (no branches on origin).
+- Branch `unreviewed/t1-table-kind`, head 9dedbd58 (not landed): first slice T1-a with the record kind, an async port `RecordPort` (names `OneField`, `RecordPage`) and an in-memory store.
 - Last push: 2026-12-14T17:14:18Z.
+
+## Findings of the first slice
+
+- `check_record` and `check_value` take bare strings; they should take typed values (rule on primitives).
+- Measure columns need a registry of dimensions in the basic rules.
 
 ## Open items
 

@@ -8,3 +8,4 @@
 - First seed: root `index.md`, `types.md`, `repos/` with the capture pilot pages (generated from origin). Written with the help of an AI assistant (Claude).
 - Round 5 (rule 6a): `decisions/artcraft-gap-table.md` added (gap table, existing crates checked first).
 - Round 5b (rule 6a): `repos/fs-module-recipe.md` added.
+- Round 5c (rule 6a): table repo page and decision updated with the T1-a branch and its findings.

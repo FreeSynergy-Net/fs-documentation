@@ -17,3 +17,7 @@ sources:
 - Spreadsheet formulas are a later kind; the engine is an existing crate behind our own trait, never our own formula language.
 
 Written by the bundle owner from the notes of the advisors and the strategy of 14.12.2026; the cut files are internal, so the sources above are the repos concerned.
+
+## Finding from the first slice (14.12.2026)
+
+The branch of slice T1-a shows two points to settle before the next slice: the checks `check_record` and `check_value` take bare strings (they should take typed values), and measure columns need a dimensions registry in the basic rules.
