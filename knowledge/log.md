@@ -13,3 +13,4 @@
 - Round 5e (rule 6a): fs-module-drawing page updated with slice D1 (b03a0952).
 - Round 5f (rule 6a): fs-draw page: branch p1-description (2a3ed17).
 - Round 5g (rule 6a): fs-draw page: conditions K1/K2 of the review.
+- Round 6 (rule 6a): pages for table, data, whiteboard, board placement kinds.
