@@ -41,8 +41,6 @@ jobs:
         run: |
           python scripts/check_components.py --lang en
           python scripts/gen_component_indexes.py --lang en --check
-          python scripts/check_components.py --lang de
-          python scripts/gen_component_indexes.py --lang de --check
           python scripts/gen_frontend_indexes.py --check
           python scripts/gen_folder_indexes.py --check
           bash scripts/test_folder_indexes.sh

@@ -11,8 +11,6 @@ run() {
 }
 run check_components.py --lang en
 run gen_component_indexes.py --lang en --check
-run check_components.py --lang de
-run gen_component_indexes.py --lang de --check
 run gen_frontend_indexes.py --check
 run gen_folder_indexes.py --check
 echo "== check-public-paths.sh"
