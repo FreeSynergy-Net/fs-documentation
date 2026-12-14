@@ -10,3 +10,4 @@ Authored pages: what was decided, in our words, with the repos it concerns. Stat
 - [person.facts is seat-only on 0.7.0](person-facts-seat-only.md) - On the 0.7.0 line the command person.facts is answered only to module seats, with a typed answer, and fails closed until the starter attests module seats.
 - [AI actors live in the person module as separate sections](ai-actors-in-person-module.md) - A branch (not landed) adds AI actors to the person module: five holder-only commands and a settings record per AI, without secrets.
 - [fs-workflows: a read-only program description](workflows-program-description.md) - The program fs-workflows lists workflows and shows the steps of one as cards; it only reads.
+- [ArtCraft gap table](artcraft-gap-table.md) - Per area: what we take through adapters and which gaps we build, with existing crates checked first.
