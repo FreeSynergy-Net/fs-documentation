@@ -6,5 +6,13 @@ These are the open items for this repo.
 - [ ] `scripts/gen_decisions.py` (lines 21 and 25) still writes `docs/de/decisions`, `scripts/test_folder_indexes.sh` (line 33) copies it, and `.gitignore` (line 35) lists it: drop the German output so `docs/de` is never recreated, then re-prove that `mkdocs build --strict` after `gen_decisions.py` leaves no `site/de`.
 - [ ] German-only tools (`scripts/doc_sync.py`, the move rules, `scripts/_archive`): list them in the Python inventory and remove or replace them.
 - [ ] Old `/de/` links now answer 404: accepted for now; add a catch-all redirect only if a decision asks for it.
+- [ ] Knowledge bundle `knowledge/`: seed exists (index, types, log, capture repo pages); next the other generated kinds and the authored folders.
+- [ ] CI gate for the bundle: OKF conformance, `type` present, links resolve, sources on every Rule and Decision page, English names, public-text check.
+- [ ] Generator `okf-generate` in fs-tool-release (Rust) for repo, module, library, program, workflow and term pages, reading remote heads only; until then `knowledge/` pages come from the interim script in the seed, a small tool (CLAUDE.md section 7 exception).
+- [ ] Rule, role and term pages (rules point to CLAUDE.md sections).
+- [ ] Capture slice: decision pages and the doc page "Take a screenshot" (English; German as text data).
+- [ ] Settings slice: repos fs-settings and fs-module-setting, standard `settings`, doc page "Settings: what you can change and how".
+- [ ] Stock of the old documentation: keep, rewrite or delete per page (outdated is deleted).
+- [ ] Later: an OKF import/export format module for the wiki and writers programs.
 
 Prepared with the help of an AI assistant (Claude).

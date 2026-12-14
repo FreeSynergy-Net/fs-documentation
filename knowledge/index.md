@@ -1,0 +1,14 @@
+---
+okf_version: "0.3"
+title: FreeSynergy knowledge bundle
+description: What sessions (people and AI) need to know about FreeSynergy, one page per concept. Rules stay in CLAUDE.md; this bundle points to them.
+license: MIT OR Apache-2.0
+---
+
+# FreeSynergy knowledge bundle
+
+One page per concept (OKF v0.3). Authored pages are written by the session that receives a decision. Generated pages are produced from origin by `okf-generate` and never edited by hand. The list of types and folders is in [types.md](types.md); the history is in [log.md](log.md).
+
+State: first seed (14.12.2026). Only the folders below exist so far; the others are created with their first page.
+
+- [repos/](repos/index.md) — Repo pages, generated from origin (pilot: capture).
