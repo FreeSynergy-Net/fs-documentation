@@ -13,6 +13,7 @@ State: first seed (14.12.2026). Only the folders below exist so far; the others 
 
 - [rules/](rules/index.md) — pointers to sections of CLAUDE.md (authored).
 - [roles/](roles/index.md) — the six session roles (authored).
+- [playbooks/](playbooks/index.md) — how to do one task (authored).
 - [decisions/](decisions/index.md) — what was decided, in our words (authored).
 - [terms/](terms/index.md) — glossary pages, such as the 0.7.0 rename map (generated).
 - [repos/](repos/index.md) — Repo pages, generated from origin (capture pilot, workflow family, starter, datatype modules).
