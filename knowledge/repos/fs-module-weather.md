@@ -1,0 +1,55 @@
+---
+type: Repo
+title: "fs-module-weather"
+description: "Weather module: the one source of truth for weather facts at a coarsened place and time; nothing built yet."
+status: draft
+resource: https://github.com/FreeSynergy-Net/fs-module-weather
+tags: [weather, module]
+sources:
+  - resource: https://github.com/FreeSynergy-Net/fs-module-weather/blob/main/README.md
+  - resource: https://github.com/FreeSynergy-Net/fs-module-weather/blob/main/scaffold.toml
+  - resource: https://github.com/FreeSynergy-Net/fs-module-weather/blob/main/CHECKLIST.md
+generated: {by: "process:okf-seed-interim", at: "2026-12-14T21:12:03Z"}
+---
+
+# fs-module-weather
+
+## What it is
+
+The weather module: the one source of truth for weather facts at a coarsened place and a time, for every program. It asks the configured weather sources, keeps a cache keyed by the coarsened cell (never by person), and answers forecasts with their attribution. Per the README it is a kind of the shared module standard. Nothing is built yet.
+
+## Contents
+
+- `.github/`
+- `.gitattributes`
+- `.gitignore`
+- `CHECKLIST.md`
+- `LICENSE-APACHE`
+- `LICENSE-MIT`
+- `README.md`
+- `SECURITY.md`
+- `scaffold.toml`
+
+## Licence
+
+`LICENSE-APACHE` and `LICENSE-MIT` exist at the top level (dual licence). The README does not name a licence and there is no `Cargo.toml`. GitHub's `licenseInfo` reports Apache-2.0 only.
+
+## State
+
+- Version: 0.0.1 (`scaffold.toml`, `[program] version`; placeholder until the first crate exists).
+- Default branch: `main`.
+- Last push: 2026-12-14T11:09:39Z (GitHub `pushedAt`).
+
+## Open items
+
+From `CHECKLIST.md` on `main`, unchecked lines verbatim:
+
+- [ ] Licence check before shipping vocabularies: the CF standard-names table has no licence found and the WMO 4677 / WW code table carries only a 2010 WMO copyright notice, so do not ship their table text; ship only our own names and numeric codes, and ask the owners for permission or a licence (or use another open code list) before listing them as data.
+- [ ] MET Norway terms for the first source: data is CC BY 4.0 (credit with a link to the licence), a User-Agent naming the program and version is required, fewer than 20 requests per second, never repeat a request before the `Expires` time, and the service name and logo must not use "Yr"; commercial use is not addressed in the terms, so confirm it before the first release. DWD data: CC BY 4.0 with source credit. MeteoAlarm terms: not verified yet.
+- [ ] Source adapter: no maintained MET Norway client crate exists (closest is stale), so write a thin adapter ourselves in its own repo named with the family word (for example `fs-weather-source-metno`); the repo is created when WX-1 is ordered.
+- [ ] Remove the placeholder `scaffold.toml` in the same commit that adds the first `Cargo.toml` (it only lets the gates run in data mode until then).
+- [ ] WX-3: the service: commands `weather.forecast` (place or point + window; answer carries the attribution), `weather.now`, `weather.sources` (read); DB cache of forecasts (AS2 object `WeatherForecast`, expiry from the source's `Expires`, never longer than the settings value); active sources from a settings profile list (default `met-norway`, data); coarsening to a grid from the profile (default 0.1 degree, floor 0.01 degree, never finer); only the cell leaves the machine, no person id, no place name; nothing is fetched without a request. Waits for WX-1 (source interface) and WX-2 (first source adapter).
+- [ ] WX-5: crate `fs-weather-conditions` (client of this module): leaf condition kinds `weather.quantity` and `weather.code` answering Yes / No / Open; shipped data specs such as `condition.frost`. The place and time come from the released `ConditionSpec::about` facts bound by planning/event, the kind never reads a task or event itself.
+- [ ] Privacy check of the cell coarsening (reviewer) before the first release.
+- [ ] Peer-shared cell forecasts first, provider as fallback (public facts per cell; respects the provider's rate rule): later card.
+- [ ] Release caller (package build) once WX-3 has content.

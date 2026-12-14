@@ -15,3 +15,4 @@
 - Round 5g (rule 6a): fs-draw page: conditions K1/K2 of the review.
 - Round 6 (rule 6a): pages for table, data, whiteboard, board placement kinds.
 - Round 7 (rule 6a): terms profile, rename wave, design cuts list.
+- Round 8 (rule 6a): 14 repo pages (weather family, rest, activity adapters, frontend builder, recipes, marketplace, movies, module movie).
