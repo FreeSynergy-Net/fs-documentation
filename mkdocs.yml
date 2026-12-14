@@ -48,7 +48,7 @@ extra_css:
   - assets/extra.css
 
 # Plugins. Top level of the menu is listed in `nav`, below it the menu follows the folders (awesome-pages);
-# German and English are two folders, docs/en/ is the source (i18n).
+# English is the only documentation language (docs/de was removed on 14.12.2026, PR #2).
 plugins:
   - search
   - awesome-pages
@@ -72,23 +72,9 @@ plugins:
             7 Decisions: Decisions
             0 Get started: Get started
             8 Help: Help
-        - locale: de
-          name: Deutsch
-          build: true
-          site_name: FreeSynergy
-          nav_translations:
-            1 Programs: Programme
-            2 Interfaces: Schnittstellen
-            3 Components: Bausteine
-            4 Interactions: Interaktionen
-            5 Data standards: Datenstandards
-            6 Manifesto: Manifest
-            7 Decisions: Entscheidungen
-            0 Get started: Loslegen
-            8 Help: Hilfe
   # Old addresses of pages moved from programs/apps/history to programs/apps/activity (the program is named Activity now).
   # Every rename gets a line here (see the lesson in the umbenennen workflow).
-  # English is the default language and sits at the site root (no "en/" prefix); German lives under /de/.
+  # English is the default language and sits at the site root (no "en/" prefix).
   # The plugin cannot compute a relative link to an English page (its target path still carries "en/"),
   # so the English targets are absolute URLs under site_url. Keep them in step with site_url.
   - redirects:

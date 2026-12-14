@@ -180,9 +180,8 @@ Festgelegte Grenzfälle:
 ## 4. Sprache (ADR 0011 — nur Englisch wird gepflegt)
 
 - **Immer englisch:** Dateinamen, Pfade, Ordner, Bezeichner, Code, Kommentare, Commits.
-- **Gearbeitet wird nur in `docs/en/`.** `docs/de/` (und weitere Sprachen) erzeugt llama als
-  Übersetzung. `de/` darf als Informationsquelle gelesen werden; fehlt es dort auch → in `en/`
-  neu schreiben.
+- **Gearbeitet wird nur in `docs/en/`.** `docs/de/` wurde am 14.12.2026 entfernt (PR #2);
+  weitere Sprachen entstehen später als erzeugte Textdaten, nicht als Ordner hier.
 - **Nicht übersetzt:** `temp/`, `todo/`, `conventions/`, `scripts/`.
 - **Deutsch erlaubt und erwünscht:** Beschlüsse, Pläne, Prompts, Fragen an Agenten
   (`conventions/`, `temp/`, `todo/`) und der Gesprächsverkehr.

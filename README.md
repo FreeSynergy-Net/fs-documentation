@@ -103,7 +103,7 @@ This is the official documentation repository for the **FreeSynergy** project.
 All documentation is maintained in multiple languages to ensure global accessibility:
 
 - 🇬🇧 **English**: [en/](docs/en/) — the only language written by hand
-- 🇩🇪 **German / Deutsch**: [de/](docs/de/) — machine-translated from English
+- 🇩🇪 **German / Deutsch**: no longer kept in this repo (`docs/de/` removed on 14.12.2026, PR #2); German becomes generated text data
 - 🌍 More languages are added the same way: translated from `en/`
 
 ### 📁 Project structure
@@ -111,7 +111,6 @@ All documentation is maintained in multiple languages to ensure global accessibi
 | Path | Purpose | Published |
 |------|---------|-----------|
 | `docs/en/` | documentation (source) | yes |
-| `docs/de/` | translation of `docs/en/` | yes |
 | `conventions/` | rules, decisions (ADRs), templates; the ADRs are published on the site by `scripts/gen_decisions.py` | partly |
 | `todo/` | task lists per AI / role | no |
 | `temp/` | inbox, drafts, research notes | no |
