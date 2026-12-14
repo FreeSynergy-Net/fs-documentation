@@ -38,6 +38,10 @@ An endless board with pages, shapes, text, connectors and pen strokes; two peopl
 - `temp/`
 - `todo/`
 
+## Branch state
+
+- Branch `unreviewed/p1-description`, head 2a3ed17 (not landed): the program as a pure description over the module drawing (forms for the list and one drawing, a menu description with 46 items of which 2 are enabled, texts in German and English, packaging with the generic `fs-draw` launcher, no samples of its own). The legacy code stays on `main` until the engine moves into the module.
+
 ## Licence
 
 `LICENSE-APACHE` and `LICENSE-MIT` exist at the top level. The README and `Cargo.toml` (`license = "MIT OR Apache-2.0"`) state MIT OR Apache-2.0. GitHub's detector reports Apache-2.0 only.
