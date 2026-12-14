@@ -1,4 +1,5 @@
 ## 2026-12-14
 
+- Round 3 (rule 6a): `repos/` now 17 pages (workflow module, workflows, workflow flows, starter, files, document, table, drawing, board, writers, data, draw, document library, files program); `decisions/` 4 pages (drawing and whiteboard, table module, foreign adapters, base kinds); `terms/rename-map-0-7-0.md` (crate names, first 40 of 95 rows). Not verified on origin: the 73 flow files and the demo path (the flows repo is empty), the launcher rule (no source found), the branch for the workflow package kind.
 - `rules/` (17 pointers to CLAUDE.md sections) and `roles/` (6 pages) added; the licence fact of the capture repos resolved from their LICENSE files; capture Repo pages `verified` after a second pass against origin.
 - First seed: root `index.md`, `types.md`, `repos/` with the capture pilot pages (generated from origin). Written with the help of an AI assistant (Claude).
