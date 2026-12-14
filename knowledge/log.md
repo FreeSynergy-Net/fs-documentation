@@ -9,3 +9,4 @@
 - Round 5 (rule 6a): `decisions/artcraft-gap-table.md` added (gap table, existing crates checked first).
 - Round 5b (rule 6a): `repos/fs-module-recipe.md` added.
 - Round 5c (rule 6a): table repo page and decision updated with the T1-a branch and its findings.
+- Round 5d (rule 6a): AI actors decision page updated to person next/0.7.0 7b6bdeac.
