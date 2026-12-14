@@ -9,7 +9,8 @@ These are the open items for this repo.
 - [ ] Knowledge bundle `knowledge/`: seed exists (index, types, log, capture repo pages); next the other generated kinds and the authored folders.
 - [ ] CI gate for the bundle: OKF conformance, `type` present, links resolve, sources on every Rule and Decision page, English names, public-text check.
 - [ ] Generator `okf-generate` in fs-tool-release (Rust) for repo, module, library, program, workflow and term pages, reading remote heads only; until then `knowledge/` pages come from the interim script in the seed, a small tool (CLAUDE.md section 7 exception).
-- [ ] Rule, role and term pages (rules point to CLAUDE.md sections).
+- [ ] Rules and roles pages are drafts: check each Rule page against CLAUDE.md (every one, per the cut) before `verified`; term pages (glossary, rename map) wait for the generator.
+- [ ] `sources.resource` of Rule and Role pages is `CLAUDE.md#<section>`, not a URI: decide with the advisors where CLAUDE.md is published (the bundle is public) and fix the form.
 - [ ] Capture slice: decision pages and the doc page "Take a screenshot" (English; German as text data).
 - [ ] Settings slice: repos fs-settings and fs-module-setting, standard `settings`, doc page "Settings: what you can change and how".
 - [ ] Stock of the old documentation: keep, rewrite or delete per page (outdated is deleted).

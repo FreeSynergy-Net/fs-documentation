@@ -9,6 +9,8 @@ sources:
   - resource: https://github.com/FreeSynergy-Net/fs-module-capture/blob/main/README.md
   - resource: https://github.com/FreeSynergy-Net/fs-module-capture/blob/main/Cargo.toml
 generated: {by: "process:okf-seed-interim", at: "2026-12-14T17:34:53Z"}
+verified:
+  - {by: "process:c6-second-pass", at: "2026-12-14T18:00:00Z"}
 ---
 
 # fs-module-capture
@@ -40,7 +42,7 @@ The FreeSynergy module for screen contents. It takes screenshots of whole screen
 
 ## Licence
 
-MIT OR Apache-2.0, per `README.md` and `Cargo.toml` (`[workspace.package] license`). GitHub reports the repository licence as Apache-2.0; both `LICENSE-APACHE` and `LICENSE-MIT` are present at the top level. The two sources differ; not resolved here.
+MIT OR Apache-2.0, per `README.md` and `Cargo.toml` (`[workspace.package] license`). Both `LICENSE-APACHE` (11357 bytes) and `LICENSE-MIT` (1081 bytes) exist at the top level and there is no plain `LICENSE` file, so GitHub's detector reports only Apache-2.0: the dual licence is consistent, the GitHub label shows one half of it.
 
 ## Open items
 

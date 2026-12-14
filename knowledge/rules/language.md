@@ -1,0 +1,15 @@
+---
+type: Rule
+title: "Language: English, always"
+description: "Every message, file name and handoff is English; quoted German names are fine, writing German is not."
+status: draft
+sources:
+  - resource: "CLAUDE.md#0"
+x-claude-md-section: "0"
+---
+
+# Language: English, always
+
+Every message, file name and handoff is English; quoted German names are fine, writing German is not.
+
+The rule itself stands only in `CLAUDE.md` section 0. This page is a pointer and never a copy; if they ever differ, `CLAUDE.md` is right.

@@ -11,4 +11,6 @@ One page per concept (OKF v0.3). Authored pages are written by the session that 
 
 State: first seed (14.12.2026). Only the folders below exist so far; the others are created with their first page.
 
+- [rules/](rules/index.md) — pointers to sections of CLAUDE.md (authored).
+- [roles/](roles/index.md) — the six session roles (authored).
 - [repos/](repos/index.md) — Repo pages, generated from origin (pilot: capture).
