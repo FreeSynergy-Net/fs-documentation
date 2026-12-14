@@ -40,7 +40,7 @@ An endless board with pages, shapes, text, connectors and pen strokes; two peopl
 
 ## Branch state
 
-- Branch `unreviewed/p1-description`, head 2a3ed17 (not landed): the program as a pure description over the module drawing (forms for the list and one drawing, a menu description with 46 items of which 2 are enabled, texts in German and English, packaging with the generic `fs-draw` launcher, no samples of its own). The legacy code stays on `main` until the engine moves into the module.
+- Branch `unreviewed/p1-description`, head 2a3ed17 (not landed): the program as a pure description over the module drawing (forms for the list and one drawing, a menu description with 46 items of which 2 are enabled, texts in German and English, packaging with the generic `fs-draw` launcher, no samples of its own). The legacy code stays on `main` until the engine moves into the module; the branch deletes the 138 Rust files of the old engine (history keeps them). Conditions: the engine move copies `fs-draw-core` from commit fe521c79 (tag v0.0.2), and there is no tag or release of fs-draw before the drawing module can edit, so the old editor is not replaced by a read-only viewer.
 
 ## Licence
 

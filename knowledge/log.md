@@ -12,3 +12,4 @@
 - Round 5d (rule 6a): AI actors decision page updated to person next/0.7.0 7b6bdeac.
 - Round 5e (rule 6a): fs-module-drawing page updated with slice D1 (b03a0952).
 - Round 5f (rule 6a): fs-draw page: branch p1-description (2a3ed17).
+- Round 5g (rule 6a): fs-draw page: conditions K1/K2 of the review.
