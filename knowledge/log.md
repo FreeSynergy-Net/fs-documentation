@@ -7,3 +7,4 @@
 - `rules/` (17 pointers to CLAUDE.md sections) and `roles/` (6 pages) added; the licence fact of the capture repos resolved from their LICENSE files; capture Repo pages `verified` after a second pass against origin.
 - First seed: root `index.md`, `types.md`, `repos/` with the capture pilot pages (generated from origin). Written with the help of an AI assistant (Claude).
 - Round 5 (rule 6a): `decisions/artcraft-gap-table.md` added (gap table, existing crates checked first).
+- Round 5b (rule 6a): `repos/fs-module-recipe.md` added.

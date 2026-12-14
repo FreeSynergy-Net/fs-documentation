@@ -10,6 +10,7 @@
 - [fs-module-document](fs-module-document.md) - Module document: documents and pages as AS2 objects; empty on origin.
 - [fs-module-drawing](fs-module-drawing.md) - Module drawing: vector drawings and boards of drawings; description only.
 - [fs-module-files](fs-module-files.md) - Module files: folders, rename, trash and restore through a storage provider; code on a branch only.
+- [fs-module-recipe](fs-module-recipe.md) - Recipes with ingredient lines and exact scaling of servings; description only so far.
 - [fs-module-table](fs-module-table.md) - Module table: tables with typed columns as AS2 objects; empty on origin.
 - [fs-module-workflow](fs-module-workflow.md) - Workflow module: workflows and steps as objects, read-only slice over Serverless Workflow files.
 - [fs-tool-capture](fs-tool-capture.md) - Command line tool that takes window screenshots, with a whole screen only under an explicit flag.
