@@ -15,6 +15,6 @@ Section 0 of CLAUDE.md (user 14.12.2026 and 15.12.2026) says:
 - German tool, script, workflow and test-file names are renamed when a session uses or touches them (`git mv`, update every reference, small branch, no extra card).
 - A rename moves the thing and fixes EVERY reference in the same go, in live files and history alike. No compatibility symlink and no leftover old name is kept.
 
-Example in progress: the scratch notes folder `ideen` is now `ideas`. C5 does the move after the 0.7.0 landings; until then pages may still show the old path. A page that names the old folder must be changed in the same go.
+Example, done 15.12.2026: the scratch notes folder `ideen` became `ideas`, with no symlink; every reference in notes, scripts, checklists and handoffs was replaced in the same go. A page that names the old folder must be changed in the same go.
 
 See also: [Language: English, always](language.md).
