@@ -21,3 +21,4 @@
 - Round 7 (rule 6a): terms profile, rename wave, design cuts list.
 - Round 8 (rule 6a): 14 repo pages (weather family, rest, activity adapters, frontend builder, recipes, marketplace, movies, module movie).
 - Round 7b (rule 6a): playbook cleanup-build-targets (cleanup-targets v0.0.18, branches-cleanup, docs-cleanup).
+- Round 7c (rule 6a): rule page renames (no symlinks, ideen -> ideas).
