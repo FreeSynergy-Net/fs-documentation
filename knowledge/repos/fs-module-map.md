@@ -1,18 +1,15 @@
 ---
 type: Repo
 title: "fs-module-map"
-description: "Module map: saved maps with ordered layers and offline map regions with their state; main has the kinds and layer objects, store and service are on branches."
+description: "Module map: saved maps with ordered layers and offline map regions with their state; slices MP-1a to MP-3 landed on main (module, store and service crates); no tag."
 status: draft
 resource: https://github.com/FreeSynergy-Net/fs-module-map
 tags: [map, module, datatype]
 sources:
-  - resource: https://github.com/FreeSynergy-Net/fs-module-map/blob/main/README.md
-  - resource: https://github.com/FreeSynergy-Net/fs-module-map/blob/main/CHECKLIST.md
-  - resource: https://github.com/FreeSynergy-Net/fs-module-map/blob/main/CHANGELOG.md
-  - resource: https://github.com/FreeSynergy-Net/fs-module-map/blob/unreviewed/mp3-region/README.md
-  - resource: https://github.com/FreeSynergy-Net/fs-module-map/blob/unreviewed/mp3-region/CHANGELOG.md
-  - resource: https://github.com/FreeSynergy-Net/fs-module-map/blob/unreviewed/mp3-region/CHECKLIST.md
-generated: {by: "process:okf-seed-interim", at: "2026-12-15T04:20:00Z"}
+  - resource: https://github.com/FreeSynergy-Net/fs-module-map/blob/f7318c69/README.md
+  - resource: https://github.com/FreeSynergy-Net/fs-module-map/blob/f7318c69/CHECKLIST.md
+  - resource: https://github.com/FreeSynergy-Net/fs-module-map/blob/f7318c69/CHANGELOG.md
+generated: {by: "process:okf-round8", at: "2026-12-15T12:00:00Z"}
 ---
 
 # fs-module-map
@@ -30,37 +27,40 @@ Kinds: `Map` (one AS2 record with inline `MapLayer` objects) and `OfflineRegion`
 
 ## Contents
 
-On `main` (head 78ae396b, slice MP-1b):
+On `main` (head f7318c69):
 
 - `.cargo/`, `.config/`, `.github/`
 - `CHANGELOG.md`, `CHECKLIST.md`, `README.md`
 - `Cargo.toml`, `Cargo.lock`, `clippy.toml`
 - `LICENSE-APACHE`, `LICENSE-MIT`
-- `crates/` (`fs-map-module`)
+- `catalog/` (`commands.json`, `forms.json`)
+- `crates/`: `fs-map-module` (names, traits, `Map`, layers, `OfflineRegion` with the five state objects, the ports `Maps` and `Regions` with memory stores, the kits), `fs-map-store` (the ports over the object model), `fs-map-service` (the module as a service behind the door, owner only)
 - `texts/`
-
-The branch `unreviewed/mp3-region` (head b7814c45) adds the crates `fs-map-store` (the port over the object model) and `fs-map-service` (the module as a service, seven commands, forms rows and single-record), the `catalog/` folder and the bodies of `OfflineRegion` with the five state objects (slice MP-3a).
 
 ## Licence
 
-MIT OR Apache-2.0, per `Cargo.toml` (`[workspace.package] license`) and the README. `LICENSE-APACHE` and `LICENSE-MIT` exist at the top level. GitHub's `licenseInfo` reports Apache-2.0 only.
+MIT OR Apache-2.0, per `Cargo.toml` and the README. `LICENSE-APACHE` and `LICENSE-MIT` exist at the top level. GitHub's `licenseInfo` reports Apache-2.0 only.
 
 ## State
 
-- Version: 0.0.1 (`Cargo.toml`), not released.
-- Default branch per GitHub: `unreviewed/mp1a-init`. The first `main` commit is 78ae396b (MP-1b: bodies of `Map`, `TilesLayer`, `PlacesLayer` and the layer registry, texts en and de, the kit). The README on `main` still says "slice MP-1a".
-- On the branch `unreviewed/mp3-region`: store, service and region bodies (MP-1c, MP-3a); MP-3b (store and commands for regions) and MP-3c (service wiring) are open; there is no delete command yet.
-- The `[patch]` block of the workspace is development only and goes before any release.
-- Last push: 2026-12-15T02:54:25Z.
+- Version: 0.0.1 (`Cargo.toml`), not released, no tag.
+- Landed: MP-1b (bodies), MP-1c (store, catalog, service) and MP-3 (a to c: region bodies, the port `Regions` with memory and object store, the commands `region.*`, service wiring). No delete command for maps yet.
+- Honest limit: the composition root uses `NoFiles` (the files seam `StatByRef` is a temporary mirror of a method storage does not have yet), so NO region can be finished until the real adapter exists.
+- Default branch per GitHub: still `unreviewed/mp1a-init`; `main` exists and is the head named here.
+- Two `fs-objects` versions in the lock (0.2.1 from the person pin, 0.3.0 here): the checklist card to drop the person git pin once person 0.7.0 is in the registry (tried 15.12.2026, 18 errors with the old person rev) is open.
+- The `[patch]` block is development only and goes before any tag; a full review (rights, privacy, files) is due before the tags of MP-1c and MP-1d.
+- Last push: 2026-12-15T11:30:02Z.
 
 ## Open items
 
-Unchecked lines of `CHECKLIST.md` on `main`, first ones verbatim:
+Unchecked lines of `CHECKLIST.md` at f7318c69; the first ones verbatim:
 
-- [ ] MP-1c: the store over the object model (fs-objects), the catalog (`commands.json`, `types.bin`, texts). Full review before a tag (rights, audience, privacy).
-- [ ] MP-1d: the service on the module kit (`ServiceStart`, `OwnerOnly`, `type_registry()`). Full review before a tag.
+- [ ] MP-1a: the interface commit (traits and types, `todo!()` bodies) is reviewed by an Opus trait review before any body is written.
+- [ ] BEFORE V1: mark the map records as sensitive (ADR 0029: where a person is and what they care about) once an encrypted object store exists.
+- [ ] An owner query in fs-objects: `ObjectMaps` reads all maps of the type and filters by owner in memory.
 - [ ] MP-2: `PlacesLayer` as a stored query only (kind, group, area); the viewer resolves it with the viewer's own rights, this module never asks the place module.
-- [ ] MP-3: `OfflineRegion` with its states; `plan` counts tiles only (no source, no request); progress arrives as the module's own commands (`region.progress`, `region.finished`). Module review.
 - [ ] MP-6: import and export of OWS Context (OGC 14-055). The import is untrusted foreign JSON: size, layer count and depth limits come from data.
+- [ ] `SourceName` moves to `fs-tiles` (its home, separate branch there); then the one re-export line in `lib.rs` points to it (see [fs-lib-tiles](fs-lib-tiles.md)).
+- [ ] When person v0.7.0 is served in the registry: drop the person git pin and move the rpc family to registry 0.7.0; the lock is then back to one `fs-objects`.
 
-More lines (later layer kinds such as GeoJSON and WFS, the Tour record, the sharing profile, the drawer registry in the map component) are in the file. Not done on `main`: `SourceName` already lives in `fs-tiles` (see [fs-lib-tiles](fs-lib-tiles.md)); the card to point this crate at it is still unchecked.
+More lines (the `type_registry()` and `types.bin` of the service, the real files adapter, `region.remove` telling the host through the change feed, a form for regions, later layer kinds, the Tour record) are in the file.

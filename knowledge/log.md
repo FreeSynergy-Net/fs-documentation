@@ -1,5 +1,6 @@
 ## 2026-12-15
 
+- Round 8 (rule 6a): pages for picture (PI-1a to PI-1d), map (MP-1 to MP-3), writers (main 81c1b204) and resource (main 803a5062) brought to the landed state; each names its head sha.
 - Round 9 (rule 6a): new Repo pages for map, resource, picture, tiles, geo, delivery and broadcast; pages for sun, calendar systems and files re-read from origin (the files code is now on `main`); rule page for the Windows MSI addendum of ADR 0051 (accepted 15.12.2026).
 
 ## 2026-12-14

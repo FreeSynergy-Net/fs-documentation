@@ -20,12 +20,12 @@
 - [fs-module-document](fs-module-document.md) - Module document: documents and pages as AS2 objects; empty on origin.
 - [fs-module-drawing](fs-module-drawing.md) - Module drawing: vector drawings and boards of drawings; description only.
 - [fs-module-files](fs-module-files.md) - Module files: folders, rename, trash and restore through a storage provider; first slice on main.
-- [fs-module-map](fs-module-map.md) - Module map: saved maps with layers as objects and offline regions with states as objects; store and service on branches.
+- [fs-module-map](fs-module-map.md) - Module map: saved maps with layers as objects and offline regions with states as objects; slices MP-1 to MP-3 on main, no tag.
 - [fs-module-movie](fs-module-movie.md) - Module movie: Movie and Credit kinds with person references; first read-only slice, working version, lightly tested.
 - [fs-module-observance](fs-module-observance.md) - Module for holidays, feasts, rest times and food rules by region and tradition; nothing built yet.
-- [fs-module-picture](fs-module-picture.md) - Module picture: Photograph and Painting with image records; interface slice on a branch, main holds only licences.
+- [fs-module-picture](fs-module-picture.md) - Module picture: Photograph and Painting with image records; slices PI-1a to PI-1d on main, files seam not connected, no tag.
 - [fs-module-recipe](fs-module-recipe.md) - Recipes with ingredient lines and exact scaling of servings; description only so far.
-- [fs-module-resource](fs-module-resource.md) - Module resource: the one stock authority with the port Stock (hold, release, held, sweep); service crate on a branch.
+- [fs-module-resource](fs-module-resource.md) - Module resource: the one stock authority with the port Stock (hold, release, held, sweep); service crate on main, no tag.
 - [fs-module-rest](fs-module-rest.md) - Module rest: break reminders from active time on the device; idea and open items, no code yet.
 - [fs-module-table](fs-module-table.md) - Module table: records of person-defined kinds with typed fields; service slice on main, store and packaging open.
 - [fs-module-weather](fs-module-weather.md) - Module for weather facts at coarsened places and times; nothing built yet.
@@ -39,4 +39,4 @@
 - [fs-whiteboard](fs-whiteboard.md) - Program whiteboard: cards at free places on a canvas; description only, on an unmerged branch, canvas not built.
 - [fs-workflow-flows](fs-workflow-flows.md) - Data-only package of workflow flow files; the origin repository is empty.
 - [fs-workflows](fs-workflows.md) - Workflow program in design: procedures as Serverless Workflow 1.0, no code yet.
-- [fs-writers](fs-writers.md) - Program: data package for text documents in CommonMark; descriptions only, no code.
+- [fs-writers](fs-writers.md) - Program: data package for text documents in CommonMark; descriptions only, no code; host cards open.
