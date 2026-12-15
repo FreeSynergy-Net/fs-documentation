@@ -21,13 +21,22 @@ Workflow `cleanup-targets` (v0.0.18, in fs-tool-release) removes the throw-away 
 | `dry-run` | Lists what would be deleted; deletes nothing. |
 | `apply` | Old mode: top folders carrying a cache tag, older than a day. |
 | `worktree` | After a branch landed: only `<repo>/<worktree>`. Refused for `..`, absolute or foreign paths, symlinks, and while cargo, rustc or a build slot works there. |
-| `auto` | From 70 % disk use, deletes the oldest folders at level `<repo>/<worktree>` until the disk is below 60 %. Only under `.scratch/target`, only folders at least 60 minutes old, never clones, sccache or anything else. Log: `.scratch/aufraeumen/auto.log`. The build slot helper calls it by itself, at most every 10 minutes, without blocking the build. |
+| `auto` | From 70 % disk use, deletes the oldest folders at level `<repo>/<worktree>` until the disk is below 60 %. Only under `.scratch/target`, only folders at least 60 minutes old, never clones, sccache or anything else. Log: `auto.log` in the cleaner's log folder (today `.scratch/aufraeumen`, see Names). The build slot helper calls it by itself, at most every 10 minutes, without blocking the build. |
 
 State on 15.12.2026 (reported by the strategy): the log holds 1204 delete lines since 25.11., about 8168 GB deleted in total.
 
+## Names (reported by c2 on 15.12.2026, on a branch, not landed)
+
+Branch `unreviewed/cleanup-targets-cover-r1` (f12ac92e) in fs-tool-release changes the names and the coverage; until it lands, the text above is the state of `main`.
+
+- Workflow steps: find-targets, check-busy, check-age, delete, log, done.
+- Thresholds are data: `data/cleanup-targets.toml` (profile default 70 / 60 / 60: start percent, target percent, minimum age in minutes).
+- Folder `.scratch/cleaning` replaces `.scratch/aufraeumen`; scripts `cleaning.sh`, `cleaning_classify.py`, test `test_cleaning.sh`. The script `.scratch/cleanup-targets.sh` is interim.
+- Separate branch `unreviewed/msrv-floor-data` (a2add225): `data/msrv.toml`, floor 1.95.
+
 ## Gap
 
-Sessions that build OUTSIDE `.scratch/target` (c2, c3 and c4 with their own target folders, 1 to 2 TB on 15.12.2026) are not covered by `auto`. It stays open until those builds go through the shared root or the cleaner learns their folders; a card is in the central checklist.
+Sessions that build OUTSIDE `.scratch/target` (c2, c3 and c4 with their own target folders, 1 to 2 TB on 15.12.2026) are not covered by `auto`. It stays open until those builds go through the shared root or the cleaner learns their folders (the branch above is the cover attempt); a card is in the central checklist.
 
 ## Sibling cleaners
 
