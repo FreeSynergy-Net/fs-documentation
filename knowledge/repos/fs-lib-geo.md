@@ -1,15 +1,17 @@
 ---
 type: Repo
 title: "fs-lib-geo"
-description: "Library for calculations on WGS 84: strict geo: URI reading, GeoJSON geometry check, bounding box, distance and straight line; stores nothing."
+description: "Library for calculations on WGS 84: strict geo: URI reading, GeoJSON geometry check, bounding box, distance and straight line; stores nothing; 0.0.1 tagged and served."
 status: draft
 resource: https://github.com/FreeSynergy-Net/fs-lib-geo
 tags: [geo, maps, library]
 sources:
-  - resource: https://github.com/FreeSynergy-Net/fs-lib-geo/blob/main/README.md
-  - resource: https://github.com/FreeSynergy-Net/fs-lib-geo/blob/main/CHANGELOG.md
-  - resource: https://github.com/FreeSynergy-Net/fs-lib-geo/blob/main/Cargo.toml
-generated: {by: "process:okf-seed-interim", at: "2026-12-15T04:20:00Z"}
+  - resource: https://github.com/FreeSynergy-Net/fs-lib-geo/blob/c3d51965/README.md
+  - resource: https://github.com/FreeSynergy-Net/fs-lib-geo/blob/c3d51965/CHANGELOG.md
+  - resource: https://github.com/FreeSynergy-Net/fs-lib-geo/blob/c3d51965/CHECKLIST.md
+  - resource: https://github.com/FreeSynergy-Net/fs-lib-geo/blob/c3d51965/Cargo.toml
+  - resource: https://github.com/FreeSynergy-Net/fs-lib-geo/releases/tag/v0.0.1
+generated: {by: "process:okf-round9", at: "2026-12-15T19:30:00Z"}
 ---
 
 # fs-lib-geo
@@ -34,9 +36,15 @@ MIT OR Apache-2.0 (`Cargo.toml`, README); both licence files at the top level.
 
 ## State
 
-- Version: 0.0.1, not released. Default branch: `main` (head 7fd0605b, "Pin fs-kernel-types and fs-kernel-types-conformance 0.1.13 from the registry"). Last push: 2026-12-15T02:26:09Z.
-- The development-only `[patch]` block is gone from `main`; the dependency on the types crate comes from the registry.
+- Version 0.0.1, tag `v0.0.1` at fa349dde (verified on origin). The crate `fs-geo` 0.0.1 is served in the registry (index entry `fs/-g/fs-geo` lists version 0.0.1, checked 2026-12-15).
+- `main` is c3d51965, ahead of the tag: it adds the first `CHECKLIST.md` (checklist only). No `[patch]` block on `main`. Working version, only lightly tested, may change (CHANGELOG).
+- Last push: 2026-12-15T18:17:48Z.
 
 ## Open items
 
-No checklist file on origin. Used by [fs-module-map](fs-module-map.md).
+`CHECKLIST.md` on `main` (c3d51965), unchecked lines:
+
+- [ ] A full review and mutation tests of the `geo:` URI and GeoJSON readers (hostile input) before V1.
+- [ ] Decide with the places contract whether `Latitude`, `Longitude` and `Bounds` move to a shared kernel type; until then they stay here.
+
+Used by [fs-module-map](fs-module-map.md).

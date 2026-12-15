@@ -6,27 +6,30 @@
 - [fs-draw](fs-draw.md) - Program: whiteboard where changes merge per property; drawing in the window not yet possible.
 - [fs-files](fs-files.md) - Program: files and folders on fs-store, bytes in a local folder or S3-compatible storage.
 - [fs-frontend-builder](fs-frontend-builder.md) - Program to build your own frontends from modules and blocks; data only, nothing built yet.
-- [fs-kernel-starter](fs-kernel-starter.md) - Starter host that opens a program from its blueprint package without compiling it (library and host binary).
-- [fs-lib-calendar-systems](fs-lib-calendar-systems.md) - Library converting days between calendar systems over ICU4X and computing Western and Orthodox Easter; first slice on a branch.
-- [fs-lib-delivery](fs-lib-delivery.md) - Library for outside sources and what they allow (cache, offline, prefetch) and the rules of a remote request; secrets only over https.
+- [fs-kernel-components](fs-kernel-components.md) - Shared UI components on Blinc; 0.8.1 tagged, only eight Blinc-free crates go to the registry (Blinc boundary).
+- [fs-kernel-forms](fs-kernel-forms.md) - Forms: declarative frontend descriptions, the runner and the survey engine; 0.9.0 tagged, no crate in the registry (Blinc boundary).
+- [fs-kernel-starter](fs-kernel-starter.md) - Starter host that opens a program from its blueprint package without compiling it; 0.7.0 release branch not landed, Blinc boundary known gap.
+- [fs-lib-calendar-systems](fs-lib-calendar-systems.md) - Library converting days between calendar systems over ICU4X and computing Western and Orthodox Easter; first slice on main, no tag.
+- [fs-lib-delivery](fs-lib-delivery.md) - Library for outside sources and what they allow and the rules of a remote request; 0.0.1 tagged (d65a2f78) and served.
 - [fs-lib-document](fs-lib-document.md) - Library: one text model from Markdown to HTML and to a static website, in three crates.
-- [fs-lib-geo](fs-lib-geo.md) - Library for calculations on WGS 84: geo: URIs, GeoJSON check, bounding box, distance; stores nothing.
-- [fs-lib-sun](fs-lib-sun.md) - Library for sun times at a point and window, polar day and night as answers; first slice on a branch.
-- [fs-lib-tiles](fs-lib-tiles.md) - Library for map tiles in four crates: sources, PMTiles, disk cache and offline region packages.
+- [fs-lib-geo](fs-lib-geo.md) - Library for calculations on WGS 84: geo: URIs, GeoJSON check, bounding box, distance; 0.0.1 tagged (fa349dde) and served.
+- [fs-lib-sun](fs-lib-sun.md) - Library for sun times at a point and window, polar day and night as answers; first slice on main, no tag.
+- [fs-lib-tiles](fs-lib-tiles.md) - Library for map tiles in four crates; 0.0.1 tagged (0d3eb5d3), not yet served in the registry.
 - [fs-marketplace](fs-marketplace.md) - Marketplace program: products with groups, members, prices, stock and variants; test program, description only.
 - [fs-module-board](fs-module-board.md) - Module: stored arrangement of objects in columns and lanes; working version, not released.
 - [fs-module-broadcast](fs-module-broadcast.md) - Broadcast module: a live stream as an event with a source and targets; relay moved in from the old program; first slice, lightly tested.
 - [fs-module-capture](fs-module-capture.md) - Module of the capture family for screenshots of screens and windows (library and read-only service).
-- [fs-module-document](fs-module-document.md) - Module document: documents and pages as AS2 objects; empty on origin.
-- [fs-module-drawing](fs-module-drawing.md) - Module drawing: vector drawings and boards of drawings; description only.
+- [fs-module-document](fs-module-document.md) - Module document: documents and pages as AS2 objects; module, store and service on main, no tag.
+- [fs-module-drawing](fs-module-drawing.md) - Module drawing: Drawing kind, shapes, store, service and SVG format on main; tag-prep branches not landed, no tag.
 - [fs-module-files](fs-module-files.md) - Module files: folders, rename, trash and restore through a storage provider; first slice on main.
 - [fs-module-map](fs-module-map.md) - Module map: saved maps with layers as objects and offline regions with states as objects; slices MP-1 to MP-3 on main, no tag.
 - [fs-module-movie](fs-module-movie.md) - Module movie: Movie and Credit kinds with person references; first read-only slice, working version, lightly tested.
 - [fs-module-observance](fs-module-observance.md) - Module for holidays, feasts, rest times and food rules by region and tradition; nothing built yet.
-- [fs-module-picture](fs-module-picture.md) - Module picture: Photograph and Painting with image records; slices PI-1a to PI-1d on main, files seam not connected, no tag.
-- [fs-module-recipe](fs-module-recipe.md) - Recipes with ingredient lines and exact scaling of servings; description only so far.
+- [fs-module-picture](fs-module-picture.md) - Module picture: Photograph and Painting with image records; tag prep on main, tag gate K1 on an unlanded branch, no tag.
+- [fs-module-recipe](fs-module-recipe.md) - Recipes with ingredient lines and exact scaling of servings; slice R1 on main, no tag.
 - [fs-module-resource](fs-module-resource.md) - Module resource: the one stock authority with the port Stock (hold, release, held, sweep); service crate on main, no tag.
 - [fs-module-rest](fs-module-rest.md) - Module rest: break reminders from active time on the device; idea and open items, no code yet.
+- [fs-module-survey](fs-module-survey.md) - Module survey: typed tables, eight question kinds, ballot box; on main with a dev patch, no tag; tag prep not landed.
 - [fs-module-table](fs-module-table.md) - Module table: records of person-defined kinds with typed fields; service slice on main, store and packaging open.
 - [fs-module-weather](fs-module-weather.md) - Module for weather facts at coarsened places and times; nothing built yet.
 - [fs-module-workflow](fs-module-workflow.md) - Workflow module: workflows and steps as objects, read-only slice over Serverless Workflow files.

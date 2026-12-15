@@ -1,15 +1,17 @@
 ---
 type: Repo
 title: "fs-lib-delivery"
-description: "Library for outside sources and what they allow (cache, offline, prefetch) and the rules of a remote request; secrets only over https where the source record says."
+description: "Library for outside sources and what they allow (cache, offline, prefetch) and the rules of a remote request; secrets only over https; 0.0.1 tagged and served."
 status: draft
 resource: https://github.com/FreeSynergy-Net/fs-lib-delivery
 tags: [delivery, sources, library]
 sources:
-  - resource: https://github.com/FreeSynergy-Net/fs-lib-delivery/blob/main/README.md
-  - resource: https://github.com/FreeSynergy-Net/fs-lib-delivery/blob/main/CHANGELOG.md
-  - resource: https://github.com/FreeSynergy-Net/fs-lib-delivery/blob/main/Cargo.toml
-generated: {by: "process:okf-seed-interim", at: "2026-12-15T04:20:00Z"}
+  - resource: https://github.com/FreeSynergy-Net/fs-lib-delivery/blob/d1be5c75/README.md
+  - resource: https://github.com/FreeSynergy-Net/fs-lib-delivery/blob/d1be5c75/CHANGELOG.md
+  - resource: https://github.com/FreeSynergy-Net/fs-lib-delivery/blob/d1be5c75/CHECKLIST.md
+  - resource: https://github.com/FreeSynergy-Net/fs-lib-delivery/blob/d1be5c75/Cargo.toml
+  - resource: https://github.com/FreeSynergy-Net/fs-lib-delivery/releases/tag/v0.0.1
+generated: {by: "process:okf-round9", at: "2026-12-15T19:30:00Z"}
 ---
 
 # fs-lib-delivery
@@ -23,12 +25,11 @@ TLS uses one crypto provider, `aws-lc-rs`, set on each client and never as a pro
 ## Contents
 
 - `.cargo/`, `.github/`, `.gitignore`
-- `CHANGELOG.md`, `README.md`
+- `CHANGELOG.md`, `CHECKLIST.md`, `README.md`
 - `Cargo.toml`, `Cargo.lock`, `clippy.toml`
 - `LICENSE-APACHE`, `LICENSE-MIT`
 - `crates/` (`fs-delivery`)
 
-There is no `CHECKLIST.md` on `main`.
 
 ## Licence
 
@@ -36,9 +37,12 @@ MIT OR Apache-2.0 (`Cargo.toml`, README); both licence files at the top level.
 
 ## State
 
-- Version: 0.0.1, not released. Default branch: `main` (head 85d37b2d, "Pin fs-kernel-types and fs-kernel-types-conformance 0.1.13 from the registry"). Last push: 2026-12-15T02:26:09Z.
-- `fs-kernel-types` comes from the registry (0.1.13). The 0.7.0 interfaces crates are still git revisions (25fb5d99) in a development-only `[patch]` block that goes before any release.
+- Version 0.0.1, tag `v0.0.1` at d65a2f78 (verified on origin). The crate `fs-delivery` 0.0.1 is served in the registry (index entry `fs/-d/fs-delivery` lists version 0.0.1, checked 2026-12-15).
+- `main` is d1be5c75, ahead of the tag (tag-prep head d65a2f78 is an ancestor of it): "fs-delivery: dev-dependency fs-settings 0.8.1". No `[patch]` block on `main`. Working version, only lightly tested, may change (CHANGELOG).
+- Last push: 2026-12-15T17:42:08Z.
 
 ## Open items
 
-No checklist file on origin. Used by [fs-lib-tiles](fs-lib-tiles.md) (`DataVersion` is the one of this library) and [fs-module-map](fs-module-map.md).
+`CHECKLIST.md` on `main` (d1be5c75) holds open cards (not copied), among them: texts of the new codes (SC-3), a public `LicenseName::keys()` from the interfaces repo, mirrors (`endpoints()` beside `endpoint()`), and the install/clone cells of `Terms` (both refused until the cell exists).
+
+Used by [fs-lib-tiles](fs-lib-tiles.md) (`DataVersion` is the one of this library) and [fs-module-map](fs-module-map.md).

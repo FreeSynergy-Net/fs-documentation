@@ -21,3 +21,4 @@ Pointers to sections of `CLAUDE.md`. The rules stay there; nothing is copied.
 - [Who does what: four levels](who-does-what.md) (section 13) - Every task goes to the lowest level that can do it safely; every agent call names its model.
 - [Windows installers: one MSI per kind, machine-wide by default](windows-msi-per-kind.md) (ADR 0051 addendum) - Each package kind has its own MSI; install is machine-wide with one admin prompt, per-user only as the person's own choice with a weaker-line and digest check.
 - [A rename moves the thing and fixes every reference](renames.md) - no compatibility symlinks or leftover old names (section 0).
+- [Blinc boundary (known gap)](blinc-boundary.md) (section 10) - Until Blinc is on crates.io the starter, forms and components link each other by git tag; accepted for starter 0.7.0 and forms 0.9.0, ends when Blinc is published.

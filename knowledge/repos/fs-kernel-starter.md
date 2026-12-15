@@ -51,12 +51,17 @@ MIT OR Apache-2.0, per `README.md` and `Cargo.toml` (`license`). `LICENSE-APACHE
 
 - Version: 0.0.29 (`Cargo.toml`; top entry of `CHANGELOG.md`).
 - Latest tag: `v0.0.29` (verified on origin; the tag list starts with v0.0.29, v0.0.28, v0.0.27).
-- A tag `v0.7.0` does not exist on origin (ref lookup returns 404).
-- Branch `unreviewed/starter-070` exists on origin; its content was not read.
+- Branches `unreviewed/starter-070`, `-r2` to `-r12` and `unreviewed/starter-release-070` (head f186231, version 0.7.0) exist on origin; none is landed and no tag `v0.7.0` exists yet.
 - Default branch: `main`. Last push: 2026-12-14T17:37:10Z (GitHub `pushedAt`).
 - The 0.0.29 entry in `CHANGELOG.md` says that the window of a module waiting for its owner refreshes by itself, and that module services write a log to `<state>/freesynergy/logs/<module>.log`. The same entry says both are NOT proven in a real run (CI tests only).
 - `README.md` status line still says 0.0.11 while `Cargo.toml` says 0.0.29; the README's own checklist item says it describes the target, not the current state.
 - No `scaffold.toml` at the repository root (checked on the root listing).
+
+## Known gap
+
+Blinc boundary (starter 0.7.0, per C1; the release branch is not landed): the starter binary links `fs-forms-run` and `fs-components` by git tag (forms v0.9.0, components v0.8.1) with a `[patch.freesynergy]` block, because Blinc is not on crates.io yet; the host crate `fs-starter-host` is registry-only (no component crates). It ends when Blinc is published; the card "Blinc boundary: remove the git-tag links" is to be in this repo's `CHECKLIST.md`. Accepted for the first release (starter 0.7.0, forms 0.9.0); C4's weekly Blinc check watches it. See [Blinc boundary](../rules/blinc-boundary.md).
+
+Origin check, 2026-12-15: the branch `unreviewed/starter-release-070-r2` named by C1 was NOT found on origin. `unreviewed/starter-release-070` (head f186231, "release: 0.7.0 (CHANGELOG, dev patch still in)", not an ancestor of `main`) carries version 0.7.0 and git-revision pins, but no Blinc card in its `CHECKLIST.md`. So the wording above is C1's, not yet verified on origin.
 
 ## Open items
 

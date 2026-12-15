@@ -1,36 +1,37 @@
 ---
 type: Repo
 title: "fs-module-document"
-description: "Module document: documents and pages as AS2 objects; first work on the branch unreviewed/d1-document-kind, the default branch is empty."
+description: "Module document: documents and pages as AS2 objects; module, store and service crates on main, no tag; the tag-prep branch (changelog heading) is not landed."
 status: draft
 resource: https://github.com/FreeSynergy-Net/fs-module-document
 tags: [document, module, datatype]
 sources:
-  - resource: https://github.com/FreeSynergy-Net/fs-module-document/blob/unreviewed/d1-document-kind/README.md
-  - resource: https://github.com/FreeSynergy-Net/fs-writers/blob/unreviewed/d0-description/README.md
-generated: {by: "process:okf-seed-interim", at: "2026-12-14T17:59:24Z"}
+  - resource: https://github.com/FreeSynergy-Net/fs-module-document/blob/b4efdcbd/README.md
+  - resource: https://github.com/FreeSynergy-Net/fs-module-document/blob/b4efdcbd/CHECKLIST.md
+  - resource: https://github.com/FreeSynergy-Net/fs-module-document/blob/b4efdcbd/Cargo.toml
+  - resource: https://github.com/FreeSynergy-Net/fs-module-document/blob/011227d3/CHANGELOG.md
+generated: {by: "process:okf-round9", at: "2026-12-15T19:30:00Z"}
 ---
 
 # fs-module-document
 
 ## What it is
 
-The module `document`: documents as AS2 `Document` (a `CreativeWork` with `content` and a required `mediaType`). The default branch is still empty on origin; the first work is on the branch `unreviewed/d1-document-kind` (slice D1a): one library crate `fs-document-module` with the keys of `document.list`, `document.get`, `document.create`, `document.edit` and the rules for a text (a shown media type, a length limit). No store and no service yet.
+The module `document`: documents as AS2 `Document` (a `CreativeWork` with `content` and a required `mediaType`), the data side of the program [fs-writers](fs-writers.md). On `main` (head b4efdcbd, "Drop the person DEV patch: fs-person 0.7.0 from the registry (pin-only)") three crates: `fs-document-module` (the keys of `document.list`, `.get`, `.create`, `.edit`, the text rules, the port `Documents` with a memory store; an edit names the revision it was read at; no delete), `fs-document-store` and `fs-document-service`.
 
 ## Contents
 
-Not stated (no files on origin).
+At the head of `main`: `.cargo/`, `.config/`, `.github/`, `catalog/`, `crates/` (the three crates above), `texts/`, `CHANGELOG.md`, `CHECKLIST.md`, `README.md` (still says slices D1a and D1b-1, out of date against the crates), `Cargo.toml`, `Cargo.lock`, `clippy.toml`, `LICENSE-APACHE`, `LICENSE-MIT`.
 
 ## Licence
 
-Not stated: no LICENSE file on origin; GitHub's `licenseInfo` is null.
+MIT OR Apache-2.0 (`Cargo.toml`); both licence files at the top level.
 
 ## State
 
-- Version: not stated.
-- Default branch: none (no branches on origin).
-- Last push: 2026-12-14T17:14:14Z.
+- No tag. `main` CHANGELOG still says "Unreleased". `rust-version` 1.95; no `[patch]` block on `main` (verified on origin, 2026-12-15). Last push: 2026-12-15T18:35:33Z.
+- The branch `unreviewed/tag-prep` (head 011227d3, "Tag prep 0.0.1: changelog heading with the working-version note, V1 review card") is NOT landed (not an ancestor of `main`).
 
 ## Open items
 
-No checklist file on origin.
+`CHECKLIST.md` on `main` (b4efdcbd) holds 13 unchecked lines (not copied), among them: delete and restore (the advisors differ in one line), D1c packaging (`catalog/types.bin`, `metainfo.xml`, release workflow), versions and trash as generic handlers, the settings profile for the media types and the length limit, and the page (wiki) kind with parent and order.
