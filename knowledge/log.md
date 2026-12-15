@@ -1,3 +1,7 @@
+## 2026-12-15
+
+- Round 9 (rule 6a): new Repo pages for map, resource, picture, tiles, geo, delivery and broadcast; pages for sun, calendar systems and files re-read from origin (the files code is now on `main`); rule page for the Windows MSI addendum of ADR 0051 (accepted 15.12.2026).
+
 ## 2026-12-14
 
 - `repos/fs-module-document.md`: first work (slice D1a) on a branch of the repo.
