@@ -4,43 +4,32 @@ title: "Cleaning up build folders, branches and docs"
 description: "The cleaner for throw-away build targets (cleanup-targets, modes dry-run, apply, worktree, auto), what it covers, the gap, and its two sibling cleaners."
 status: draft
 sources:
-  - resource: https://github.com/FreeSynergy-Net/fs-tool-release/blob/main/workflows/cleanup-targets.yaml
+  - resource: https://github.com/FreeSynergy-Net/fs-tool-release/blob/8eff63f1/workflows/cleanup-targets.yaml
+  - resource: https://github.com/FreeSynergy-Net/fs-tool-release/blob/8eff63f1/data/cleanup-targets.toml
   - resource: https://github.com/FreeSynergy-Net/fs-tool-release/blob/main/workflows/branches-cleanup.yaml
   - resource: https://github.com/FreeSynergy-Net/fs-tool-release/blob/main/workflows/docs-cleanup.yaml
-x-verified-scope: "read from the workflow header (cleanup-targets v0.0.18) and from the machine facts reported by the strategy on 15.12.2026; the script itself lives in the project scratch folder (.scratch/cleanup-targets.sh), not on origin, and its log (.scratch/aufraeumen/auto.log) was not re-read here"
+x-verified-scope: "read from the workflow header (cleanup-targets v0.0.18) and from the machine facts reported by the strategy on 15.12.2026; the script itself lives in the project scratch folder (.scratch/cleanup-targets.sh), not on origin, and its log (.scratch/cleaning/auto.log) was not re-read here"
 ---
 
 # Cleaning up build folders, branches and docs
 
 ## The build-target cleaner
 
-Workflow `cleanup-targets` (v0.0.18, in fs-tool-release) removes the throw-away `target/` folders of finished runs. The script behind its steps is `.scratch/cleanup-targets.sh`. Every worktree has ONE build folder at `<root>/<repo>/<worktree>` under `.scratch/target` (set by the build slot helper through `CARGO_TARGET_DIR`); one shared compiler cache (sccache) serves all of them. Sharing one folder between worktrees was checked and rejected: cargo locks the folder and branches change the same artifacts.
+Workflow `cleanup-targets` (release line 0.0.18, fs-tool-release main 8eff63f1) removes the throw-away cargo `target` folders of finished runs. Since 15.12.2026 it covers EVERY cargo target folder on the machine, not only the shared build root:
 
-| Mode | What it does |
-|---|---|
-| `dry-run` | Lists what would be deleted; deletes nothing. |
-| `apply` | Old mode: top folders carrying a cache tag, older than a day. |
-| `worktree` | After a branch landed: only `<repo>/<worktree>`. Refused for `..`, absolute or foreign paths, symlinks, and while cargo, rustc or a build slot works there. |
-| `auto` | From 70 % disk use, deletes the oldest folders at level `<repo>/<worktree>` until the disk is below 60 %. Only under `.scratch/target`, only folders at least 60 minutes old, never clones, sccache or anything else. Log: `auto.log` in the cleaner's log folder (today `.scratch/aufraeumen`, see Names). The build slot helper calls it by itself, at most every 10 minutes, without blocking the build. |
+- **Found by marker:** the topmost folder under /srv/FreeSynergy (same disk only) that holds a `CACHEDIR.TAG` saying "created by cargo".
+- **Found by name:** a folder named like a target folder (data `target_names`, default `target`, `target-*`, `target[0-9]*`) that also has a cargo-like layout (`debug`, `release` or `.rustc_info.json`).
+- **Never deleted:** anything else (sources, reports, logs, worktrees, `.cargo`, `.rustup`, sccache), symlinks, folders holding `.git`, `Cargo.toml` or `src`, folders whose newest file (depth 3) is younger than the minimum age, folders a process works in (cwd, command line or `CARGO_TARGET_DIR` of cargo, rustc, rustdoc, build slot, bash), and folders with a held `.cargo-lock`.
 
-State on 15.12.2026 (reported by the strategy): the log holds 1204 delete lines since 25.11., about 8168 GB deleted in total.
+The thresholds are data, not code: `data/cleanup-targets.toml`, profile `default` (start at 70 % disk use, stop below 60 %, minimum age 60 minutes, the name patterns). The profile is chosen by `CLEANUP_PROFILE`.
 
-## Names (reported by c2 on 15.12.2026, on a branch, not landed)
+The workflow steps are module commands (find-targets, check-busy, check-age, delete, log, done). The commands the files, processes, logs and settings modules still lack are written as cards in the workflow header; until they exist an interim bash script (`.scratch/cleanup-targets.sh`, not in git) carries out the steps. Its caller is the build slot helper (`.scratch/build-slot.sh`), automatic, at most every 10 minutes, never blocking a build. Its modes are `dry-run`, `apply`, `worktree` (after a branch landed: only that worktree's folder) and `auto` (the threshold run).
 
-Branch `unreviewed/cleanup-targets-cover-r1` (f12ac92e) in fs-tool-release changes the names and the coverage; until it lands, the text above is the state of `main`.
-
-- Workflow steps: find-targets, check-busy, check-age, delete, log, done.
-- Thresholds are data: `data/cleanup-targets.toml` (profile default 70 / 60 / 60: start percent, target percent, minimum age in minutes).
-- Folder `.scratch/cleaning` replaces `.scratch/aufraeumen`; scripts `cleaning.sh`, `cleaning_classify.py`, test `test_cleaning.sh`. The script `.scratch/cleanup-targets.sh` is interim.
-- Separate branch `unreviewed/msrv-floor-data` (a2add225): `data/msrv.toml`, floor 1.95.
-
-## Gap
-
-Sessions that build OUTSIDE `.scratch/target` (c2, c3 and c4 with their own target folders, 1 to 2 TB on 15.12.2026) are not covered by `auto`. It stays open until those builds go through the shared root or the cleaner learns their folders (the branch above is the cover attempt); a card is in the central checklist.
+State on 15.12.2026 (reported by the strategy, not re-checked here): the log held 1204 delete lines since 25.11., about 8168 GB deleted in total.
 
 ## Sibling cleaners
 
 - `branches-cleanup`: builds the LIST of branches, clones and build folders to remove. Agents delete nothing; the delete commands exist only as text in a script the user runs (default `--dry-run`). It is a specification; a real run is not proven.
 - `docs-cleanup`: the incremental tidy-up of fs-documentation (machine check first, AI only for changed topics).
 
-`cleanup-targets` stays the flow for the build targets of finished runs.
+Related: `data/msrv.toml` (the one minimum Rust version of every repo, floor 1.95; the gate step msrv turns red below it) landed with b11209c4. See also [A rename moves the thing and fixes every reference](../rules/renames.md).

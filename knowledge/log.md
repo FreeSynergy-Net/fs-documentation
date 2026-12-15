@@ -22,3 +22,4 @@
 - Round 8 (rule 6a): 14 repo pages (weather family, rest, activity adapters, frontend builder, recipes, marketplace, movies, module movie).
 - Round 7b (rule 6a): playbook cleanup-build-targets (cleanup-targets v0.0.18, branches-cleanup, docs-cleanup).
 - Round 7c (rule 6a): rule page renames (no symlinks, ideen -> ideas).
+- Round 7d (rule 6a): cleaner playbook refreshed to fs-tool-release 8eff63f1 (every cargo target folder covered, thresholds as data, msrv floor).
