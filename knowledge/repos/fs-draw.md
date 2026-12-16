@@ -8,14 +8,14 @@ tags: [draw, program]
 sources:
   - resource: https://github.com/FreeSynergy-Net/fs-draw/blob/3c1d4ebc/README.md
   - resource: https://github.com/FreeSynergy-Net/fs-draw/blob/3c1d4ebc/scaffold.toml
-generated: {by: "process:okf-round15", at: "2026-12-16T16:55:05Z"}
+generated: {by: "process:okf-round15", at: "2026-12-16T17:07:05Z"}
 ---
 
 # fs-draw
 
 ## What it is
 
-A program to look at and edit vector drawings. It holds no code: it is a description (forms, texts, sample data) over the module [drawing](fs-module-drawing.md). The canvas that shows the shapes is not built yet.
+A program to look at and edit vector drawings. It holds no code: it is a description (forms, texts, sample data) over the module [drawing](fs-module-drawing.md). The canvas that shows the shapes exists (fs-kernel-components v0.10.0, drawn by forms 0.11.0 as the block `canvas`); a released starter with both is missing. Editing is not possible yet.
 
 ## Contents
 

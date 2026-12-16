@@ -6,11 +6,11 @@ status: draft
 resource: https://github.com/FreeSynergy-Net/fs-kernel-forms
 tags: [forms, kernel, frontend]
 sources:
-  - resource: https://github.com/FreeSynergy-Net/fs-kernel-forms/blob/fd6da591/README.md
-  - resource: https://github.com/FreeSynergy-Net/fs-kernel-forms/blob/fd6da591/CHANGELOG.md
-  - resource: https://github.com/FreeSynergy-Net/fs-kernel-forms/blob/fd6da591/CHECKLIST.md
-  - resource: https://github.com/FreeSynergy-Net/fs-kernel-forms/blob/fd6da591/Cargo.toml
-generated: {by: "process:okf-round15", at: "2026-12-16T16:55:05Z"}
+  - resource: https://github.com/FreeSynergy-Net/fs-kernel-forms/blob/ccb39704/README.md
+  - resource: https://github.com/FreeSynergy-Net/fs-kernel-forms/blob/ccb39704/CHANGELOG.md
+  - resource: https://github.com/FreeSynergy-Net/fs-kernel-forms/blob/ccb39704/CHECKLIST.md
+  - resource: https://github.com/FreeSynergy-Net/fs-kernel-forms/blob/ccb39704/Cargo.toml
+generated: {by: "process:okf-round15", at: "2026-12-16T17:07:05Z"}
 ---
 
 # fs-kernel-forms
@@ -25,7 +25,7 @@ Apache-2.0 per GitHub metadata; `LICENSE-APACHE` and `LICENSE-MIT` at the top le
 
 ## State
 
-- Tag `v0.11.0` (ecca2be3, 2026-12-16): fs-components 0.10.0, the module form Edit page (first start), shower template 1.1.0 (an action on the empty page), vault words refused at load (reported by the owner). Working version, only lightly tested, may change.
+- Tag `v0.11.0` (commit ccb39704, 2026-12-16): fs-components 0.10.0, the module form Edit page (first start), shower template 1.1.0 (an action on the empty page), vault words refused at load (reported by the owner). Working version, only lightly tested, may change.
 - No forms crate is in the registry: every crate is `publish = false`. Consumers take forms by tag.
 
 ## Known gap
