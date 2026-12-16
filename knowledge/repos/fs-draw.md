@@ -6,16 +6,16 @@ status: draft
 resource: https://github.com/FreeSynergy-Net/fs-draw
 tags: [draw, program]
 sources:
-  - resource: https://github.com/FreeSynergy-Net/fs-draw/blob/3c1d4ebc/README.md
-  - resource: https://github.com/FreeSynergy-Net/fs-draw/blob/3c1d4ebc/scaffold.toml
-generated: {by: "process:okf-round15", at: "2026-12-16T17:07:05Z"}
+  - resource: https://github.com/FreeSynergy-Net/fs-draw/blob/5f0a6134/README.md
+  - resource: https://github.com/FreeSynergy-Net/fs-draw/blob/5f0a6134/scaffold.toml
+generated: {by: "process:okf-round15", at: "2026-12-16T19:56:03Z"}
 ---
 
 # fs-draw
 
 ## What it is
 
-A program to look at and edit vector drawings. It holds no code: it is a description (forms, texts, sample data) over the module [drawing](fs-module-drawing.md). The canvas that shows the shapes exists (fs-kernel-components v0.10.0, drawn by forms 0.11.0 as the block `canvas`); a released starter with both is missing. Editing is not possible yet.
+A program to look at and edit vector drawings. It holds no code: it is a description (forms, texts, sample data) over the module [drawing](fs-module-drawing.md). The canvas that shows the shapes exists (fs-kernel-components v0.10.0, drawn by forms 0.11.0 as the block `canvas`); fs-starter 0.10.0 is the first released starter that opens the window. The edit actions are described; no drawing or dragging has been tried yet.
 
 ## Contents
 
@@ -27,7 +27,7 @@ A program to look at and edit vector drawings. It holds no code: it is a descrip
 
 ## State
 
-- On `main` (3c1d4ebc) the old engine, server, window and starter are removed; their code stays at tag `v0.0.2`. Nothing new is released.
+- On `main` (5f0a6134) the old engine, server, window and starter are removed; their code stays at tag `v0.0.2`. Nothing new is released.
 - No generated files and no `windows` check job yet: the capability key `drawing` is missing in the interfaces list.
 
 ## Open items
