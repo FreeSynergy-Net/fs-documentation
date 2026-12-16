@@ -34,4 +34,4 @@ Blinc boundary: forms draws through the Blinc git dependency (`fs-forms-run`, `f
 
 ## Open items
 
-`CHECKLIST.md` at fd6da591 holds 45 unchecked lines. One that matters here: `fs-forms-bind` goes to the registry once `fs-components-commands` comes from the registry on both sides; until then no forms crate is published.
+The list is `CHECKLIST.md` in the repo. One line that matters here: `fs-forms-bind` goes to the registry once `fs-components-commands` comes from the registry on both sides; until then no forms crate is published.
