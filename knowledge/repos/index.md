@@ -3,11 +3,11 @@
 
 - [fs-data](fs-data.md) - Program: tables and structured documents in an open format; no code yet.
 - [fs-data-holidays](fs-data-holidays.md) - Data package of public-holiday rules by region under CC BY-SA 3.0; nothing imported yet.
-- [fs-draw](fs-draw.md) - Program: whiteboard where changes merge per property; drawing in the window not yet possible.
+- [fs-draw](fs-draw.md) - Program: data package over the module drawing (vector drawings); nothing new released.
 - [fs-files](fs-files.md) - Program: files and folders on fs-store, bytes in a local folder or S3-compatible storage.
 - [fs-frontend-builder](fs-frontend-builder.md) - Program to build your own frontends from modules and blocks; data only, nothing built yet.
 - [fs-kernel-components](fs-kernel-components.md) - Shared UI components on Blinc; 0.8.1 tagged, only eight Blinc-free crates go to the registry (Blinc boundary).
-- [fs-kernel-forms](fs-kernel-forms.md) - Forms: declarative frontend descriptions, the runner and the survey engine; 0.9.0 tagged, no crate in the registry (Blinc boundary).
+- [fs-kernel-forms](fs-kernel-forms.md) - Forms: declarative frontend descriptions, the runner and the survey engine; 0.11.0 tagged, no crate in the registry (Blinc boundary).
 - [fs-kernel-starter](fs-kernel-starter.md) - Starter host that opens a program from its blueprint package without compiling it; 0.7.0 release branch not landed, Blinc boundary known gap.
 - [fs-lib-calendar-systems](fs-lib-calendar-systems.md) - Library converting days between calendar systems over ICU4X and computing Western and Orthodox Easter; first slice on main, no tag.
 - [fs-lib-delivery](fs-lib-delivery.md) - Library for outside sources and what they allow and the rules of a remote request; 0.0.1 tagged (d65a2f78) and served.
