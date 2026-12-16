@@ -17,7 +17,7 @@ generated: {by: "process:okf-round13", at: "2026-12-16T16:18:47Z"}
 
 ## What it is
 
-The module `document`: documents as AS2 `Document` (a `CreativeWork` with `content` and a required `mediaType`), the data side of the program [fs-writers](fs-writers.md). On `main` (head dbdbc709)") three crates: `fs-document-module` (the keys of `document.list`, `.get`, `.create`, `.edit`, the text rules, the port `Documents` with a memory store; an edit names the revision it was read at; no delete), `fs-document-store` and `fs-document-service`.
+The module `document`: documents as AS2 `Document` (a `CreativeWork` with `content` and a required `mediaType`), the data side of the program [fs-writers](fs-writers.md). On `main` (head dbdbc709) three crates: `fs-document-module` (the keys of `document.list`, `.get`, `.create`, `.edit`, the text rules, the port `Documents` with a memory store; an edit names the revision it was read at; no delete), `fs-document-store` and `fs-document-service`.
 
 ## Contents
 

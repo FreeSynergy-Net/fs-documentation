@@ -14,6 +14,7 @@
 - [fs-lib-document](fs-lib-document.md) - Library: one text model from Markdown to HTML and to a static website, in three crates.
 - [fs-lib-geo](fs-lib-geo.md) - Library for calculations on WGS 84: geo: URIs, GeoJSON check, bounding box, distance; 0.0.1 tagged (fa349dde) and served.
 - [fs-lib-icu](fs-lib-icu.md) - Formats dates, times, names and plurals over ICU4X; first slice on main, no tag.
+- [fs-lib-storage-local](fs-lib-storage-local.md) - Local-folder provider of the storage contract; v0.2.0 served (0.1.0 could lose a trashed file).
 - [fs-lib-sun](fs-lib-sun.md) - Library for sun times at a point and window, polar day and night as answers; first slice on main, no tag.
 - [fs-lib-tiles](fs-lib-tiles.md) - Library for map tiles in four crates; 0.0.1 tagged (0d3eb5d3), not yet served in the registry.
 - [fs-marketplace](fs-marketplace.md) - Marketplace program: products with groups, members, prices, stock and variants; test program, description only.
