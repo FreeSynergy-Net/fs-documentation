@@ -23,4 +23,4 @@ Created 21.12.2026, empty of code; the open items are in its `CHECKLIST.md`. It 
 
 ## Related
 
-- [fs-module-person](fs-module-person.md): its profile kind sheet (order 1f) replaces `profile_patch.rs` with this package.
+- fs-module-person (no Repo page yet): its profile kind sheet (order 1f) replaces `profile_patch.rs` with this package.
