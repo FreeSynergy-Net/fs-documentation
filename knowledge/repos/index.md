@@ -26,6 +26,7 @@
 - [fs-module-document](fs-module-document.md) - Module document: documents and pages as AS2 objects; module, store and service, v0.0.1 released.
 - [fs-module-drawing](fs-module-drawing.md) - Module drawing: Drawing kind, shapes, store, service and SVG format on main; tag-prep branches not landed, no tag.
 - [fs-module-files](fs-module-files.md) - Module files: folders, rename, trash and restore through a storage provider; first slice on main.
+- [fs-module-log](fs-module-log.md) - Planned module: errors and events stored as log entries with a seen mark and retention as settings; idea and checklist only.
 - [fs-module-map](fs-module-map.md) - Module map: saved maps with layers as objects and offline regions with states as objects; slices MP-1 to MP-3 on main, no tag.
 - [fs-module-movie](fs-module-movie.md) - Module movie: Movie and Credit kinds with person references; first read-only slice, working version, lightly tested.
 - [fs-module-observance](fs-module-observance.md) - Module for holidays, feasts, rest times and food rules by region and tradition; nothing built yet.
