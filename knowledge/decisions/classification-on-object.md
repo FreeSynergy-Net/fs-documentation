@@ -1,18 +1,20 @@
 ---
 type: Decision
-title: "classification: a list of scheme and code on the base Object"
-description: "The base Object gets a classification part, a list of scheme and code; scheme names are data, CPC comes first; ISBN and GTIN are separate item identifiers."
+title: "classification: AS2 tag links to SKOS concepts"
+description: "The base Object gets a classification part: AS2 tag links to SKOS concepts, with scheme tables in their own module; CPC first; ISBN and GTIN are separate item identifiers."
 status: draft
 x-decided: 2026-12-21
 sources:
   - resource: https://github.com/FreeSynergy-Net/fs-kernel-types/blob/main/CHANGELOG.md
 ---
 
-# classification: a list of scheme and code on the base Object
+# classification: AS2 tag links to SKOS concepts
 
-- The part `classification` is a list of entries, each a scheme and a code. Scheme names are data, not code.
-- The first scheme is CPC (the product classification).
-- ISBN and GTIN are not classifications: they identify one item and stay separate identifiers. The basic type `gtin` already exists in fs-kernel-types (the changelog names it).
-- Status: a card; the two advisors were asked. Nothing is built yet.
+- A classification is an AS2 `tag` link to a SKOS concept: `notation` is the code, `broader` is the hierarchy, `prefLabel` is shown as text objects.
+- In fs-kernel-types the value is the typed link (scheme name plus notation), parsed once at the edge.
+- Scheme tables live in their own module, built from the official UNSD CPC file (dated, digest kept). One CPC table is shared with the weather work.
+- Fail closed: an unknown scheme is refused; a code of a known scheme whose table is missing is "unchecked".
+- ISBN and GTIN are not classifications: they identify one item and stay separate identifiers. The basic type `gtin` already exists in fs-kernel-types.
+- Status: a card; the joint advisor answer of 21.12.2026 is folded in. Nothing is built yet.
 
-Written by the bundle owner (C6 worker) on 21.12.2026 from the cut and the checklist named in the sources; Written with the help of an AI assistant (Claude).
+Written by the bundle owner (C6 worker) on 21.12.2026; Written with the help of an AI assistant (Claude).
