@@ -130,3 +130,26 @@ Prepared with the help of an AI assistant (Claude).
 - [ ] 21.12. Wrong reference and stale open item in documents amendment · the amendment points at the wrong rule of an earlier amendment; the open item for the text module names are confirmed and must be stated as confirmed
 - [ ] 21.12.2026 When `fs-kernel-types` branch `unreviewed/synonyms-1` lands: change the synonym rule and term pages from "planned, in review" to the released version and set `status` after checking them against the code.
 - [ ] 21.12.2026 Rule page `knowledge/rules/three-roles.md` points to `conventions/coding.md` section 2b: decide with the advisors the form of `sources.resource` for convention sections (same open question as for `CLAUDE.md#<section>`).
+- [ ] 21.12. ADR 0070 addendum and ADR 0071 reference · One contract, owner module, sha256, PersonRef, prerequisite 3b lifted; draft waits for a decision.
+- [ ] 21.12. ADR 0104 addendum: owner of a row is a person or a group · Owner is a person or a group; store driver "one store per instance" for planning; write together with the vault point "owner group".
+- [ ] 21.12. ADR amendment: wiki as its own program · ADR 0087 and 0080 forbid a program named wiki and repos for facets; a later decision overrides this, so the text needs an amendment.
+- [ ] 21.12. ADR amendments 0076 and 0047 · 0076: groups as module plus data package; 0047: REST only as client direction to Kanidm, we are a SCIM provider; a draft waits for a decision.
+- [ ] 21.12. ADR clean-up list · Several ADR entries conflict with each other (automatic standard vs modal question, starter in the RPC repo, bot accepting joins vs open point 2a, packages in git, web-of-trust levels) and the index lacks 0104 and 0105.
+- [ ] 21.12. ADR consistency review against current decisions · Review the decision records and design notes, marking each as fits / needs addendum / contradicts / outdated; no decision record is changed.
+- [ ] 21.12. Archive and one-time migration scripts · About 26 files (about 3,300 lines: _archive, restructure_components, standardize_components, standardize_sections, migrate_links, move.py, make_images.py) are candidates for deletion; a decision is needed. (decision needed)
+- [ ] 21.12. Coding rules section 4a: license rule for translating · Add the license rule for translating texts to the coding rules.
+- [ ] 21.12. Component kind list on OKF pages · Add the component kind list (base of table, tree and tiles) to the component-kind pages of the knowledge bundle.
+- [ ] 21.12. Decision-record addenda · 16 new addenda and 9 open ones: four contradictions first, then groups, then the rest; English only, one review; undecided points are left out and reported, not written as decisions.
+- [ ] 21.12. Decision: delete the German docs mirror (2,127 files) · Every file has an English counterpart; the mirror is kept by a sync script and a translation queue, so deletion needs a decision. (decision needed)
+- [ ] 21.12. Delete third-party app screenshots in the temp/private folder · Screenshots of third-party mail and office apps must not go online; decide before any push. (decision needed)
+- [ ] 21.12. Documentation cleanup to the target picture · Clean up the documentation to the agreed target picture; the README links to an old organisation; about 4400 pages.
+- [ ] 21.12. Documentation run cards · ADR addenda 0076 and 0087 with naming decisions 97 to 100; a dead organisation link in the fs-draw design document; the manifesto sentence awaits a decision; a wrong line number in the checklist and a moved location in the files document.
+- [ ] 21.12. Knowledge bundle skeleton · Eight cards, index, types and log files exist on a branch; the bundle is not yet checked against the format validator. (started)
+- [ ] 21.12. Move docs/worker-protocol.md to fs-documentation · Rewrite it on the M3/M4 commands; no Python in the example, no USD.
+- [ ] 21.12. Module connection overview · Write an overview of connections and interfaces between modules.
+- [ ] 21.12. Pattern catalog misses Queue-based Load Leveling, Proxy and Mediator · Include them in conventions/coding.md section 2 or keep Data structure and Capability object. (decision needed)
+- [ ] 21.12. Person page update · The wiki person page needs an update (names route, seat-only facts, AI actors, workflows repo page).
+- [ ] 21.12. Settings name exception left out in amendment · The decision that the settings program and library both keep the name fs-settings is not mentioned; "the decision is in step zero" is circular; decide whether the singular applies. (decision needed)
+- [ ] 21.12. Threat model for a compromised device, after V1 · Write the threat model covering data minimisation, expiry, deniability and encryption at rest.
+- [ ] 21.12. Vault feature list review · Fourteen claims about the vault feature list were checked against sources and corrected (forget behaviour, repository name, service placeholder); the checklist line can be ticked after the merge. (started)
+- [ ] 21.12. Version scheme 0.N.x for all libraries · Document the scheme in ADR 0064 addendum, ADR 0093 and 0092 and coding.md section 8; reviewed with green CI, landing pending; tick only after landing. (started)
