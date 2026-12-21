@@ -19,3 +19,112 @@ These are the open items for this repo.
 - [ ] Bundle: workflow flows package page and the demo path wait for the push of the `fs-workflow-flows` repo (empty on origin).
 
 Prepared with the help of an AI assistant (Claude).
+- [ ] 21.12. "Stays free" paragraph in the manifest, plus a check for any contributor agreement · a short plain paragraph in the manifest that everything we publish stays under a free license and contributors assign no rights that allow later closing; honest that permissive licenses allow closed derivatives while the original stays free; check whether any contributor agreement (CLA) or assignment exists in our repos; English only
+- [ ] 21.12. Add Parameter Object pattern to coding conventions · Add "Parameter Object" to fs-documentation conventions/coding.md section 2
+- [ ] 21.12. ADR "Program without build" and ADR "Module resolution and signature" (sigstore from CI)
+- [ ] 21.12. ADR 0011 English status line · Add the same one-line English status that ADR 0002 has (German docs removed on 14.12)
+- [ ] 21.12. ADR 0071 addendum · "every module" instead of "every program"; logical export instead of a DB file; target Storage Box via SFTP port 23 with sub-account per owner; data kinds connection, location, activity, draft and trash not backed up by default
+- [ ] 21.12. ADR 0077 addendum for the name fs-lib-appstream instead of fs-metainfo
+- [ ] 21.12. ADR 0093 line 194 says "Item 5" and must say "Item 4"; templates for the Rust gitignore and cargo config must follow the registry rule · Small documentation fixes.
+- [ ] 21.12. ADR 0096 addendum: frontend descriptions live in the program package · Needed for the move of frontend descriptions out of fs-forms into the program packages
+- [ ] 21.12. ADR 0096 amendment point 18 · The record drops the old records board type (RecordsBoard) at point 18; the write step is a helper task.
+- [ ] 21.12. ADR 0099 addendum still says [frontend] · the wording must say [[frontend]] in German and English, and the people forms README too
+- [ ] 21.12. ADR 0105 addendum: browser is one more runner, but not a launcher (loaded by address) · One sentence
+- [ ] 21.12. ADR 0107 and 0105 now outdated in places · ADR 0107 points E8 and E9 and ADR 0105 context point 6 are outdated after the workflow cut; they need an addendum
+- [ ] 21.12. ADR amendments 0076 and 0087 for the whiteboard and presentation split and the names decided 01.12. · Amendment after the decision.
+- [ ] 21.12. ADR boundary: every process under the human user's id counts as the human; the MCP "as" option must never take the actor from the command line once MCP is built
+- [ ] 21.12. ADR consistency review items from the documentation bundle review · Decide or fix: S1 second replacement of decision 8 by E8 (accept or revert); S4 UCUM reference card 32 and ADR 0103; S5 ADR 0094 point 2 "behind fs:exec" does not fit the WASM probe; S6 ADR 0049 accepted and 0101 draft for the same rule; S7 ADR 0070 accepted without evidence; S8 pattern lines of 0076 and 0095 differ from catalog and groups plan
+- [ ] 21.12. ADR drafts A to F worked in (V-2) · Work the ADR drafts A to F in (from 0109)
+- [ ] 21.12. ADR follow-ups for ten decision records · Amend ten architecture decision records (0097, 0086, 0096, 0098, 0099, 0100, 0061, 0024, 0101 and the default data directory) plus the facet-is-frontend note E8.
+- [ ] 21.12. ADR for the standard for components (draft in ENTSCHEID-zeichnen section 7) to add to the documentation
+- [ ] 21.12. Age as the module's standard, KDBX for import and export · before the pin: verify the age crate's maintenance, dependency tree and builds for Windows, wasm and iOS; fallback is OpenPGP through the existing rPGP library
+- [ ] 21.12. Artcraft gap decision page: Loro plus iroh · correct the collaborative editing decision to the CRDT Loro and the transport iroh, and mark the earlier candidate as rejected
+- [ ] 21.12. Blinc upstream and documentation of Blinc expiry · documentation of the temporary Blinc approval and its expiry in the OKF bundle
+- [ ] 21.12. Block document model (block, mark, style) · Documents as blocks with marks and styles named after the ODF model, structure by a document library, own style adapter, no fork
+- [ ] 21.12. Block object addendum draft · The addendum draft (block as own AS2 object, profile fsd:) is not finished
+- [ ] 21.12. Build the fs-okf tool with check and generate subcommands · Rust tool in fs-tool-release for the knowledge bundle: check (standard conformance, types, sources, links, public text, generated hash) and generate (repository pages from origin); packages P-1 to P-4
+- [ ] 21.12. Byte-identical round trip test changes (ADR addendum) · The round-trip test of the editor decision becomes "stable after the first save"; an ADR addendum is later
+- [ ] 21.12. Calendar view pages to strike · The documentation calendar-view pages must be struck
+- [ ] 21.12. Capture slice of the knowledge bundle · Decision pages and the documentation page "Take a screenshot" (English text, German as text data)
+- [ ] 21.12. Check rule pages against the governing document · Every rule page in the knowledge bundle is checked against the governing document before it is marked verified; term pages wait for the generator
+- [ ] 21.12. Checklist note for the rank change · After landing, the checklist needs a line that the rank copies in board and planning are replaced by the registry library; no own line exists yet
+- [ ] 21.12. Checklist of fs-module-map and others not visible · The wiki pages name open lines that are only in the repo file (e.g. fs-module-map and fs-module-picture review notes N1 to N4); not copied, see the repo checklist
+- [ ] 21.12. CI gate for the bundle · OKF conformance, type present, links resolve, sources on every rule and decision, English names, public-text check
+- [ ] 21.12. Closed formats need a legal check · a check card for closed file formats before we rely on them (decision needed)
+- [ ] 21.12. Coding rules: MPL and EPL licences in no group, and lint table check missing (non_exhaustive) · S3: coding.md section 4a puts MPL and EPL in no group; S9 and the addendum at line 2119: the lint table check for non_exhaustive is missing in coding.md section 8 (line 117)
+- [ ] 21.12. Complete the rename map page (55 of 95 rows missing) · The page shows the first 40 of 95 crate rename rows; the other 55 are read in the source file only
+- [ ] 21.12. Correct GESAMTBILD line 66 · viewer in Blinc, not in a Bevy runner
+- [ ] 21.12. Correct the "shop equals group" wording in the module connections overview · The correction is in the resources plan; the overview file still needs it
+- [ ] 21.12. Correct the Argon2id sentence in the vault ADR to scrypt · the ADR names Argon2id for the passphrase, but the age format uses scrypt
+- [ ] 21.12. Correct the planning documents, skills and wiki to the new decisions · The project rules, the skills and the wiki must match the decisions of 20 Dec
+- [ ] 21.12. Create the remaining bundle folders · Only rules, roles, playbooks, decisions, terms and repos exist; patterns, references, modules, libraries, programs, components, workflows, cuts, standards and forms get folders with their first page
+- [ ] 21.12. Decide: one tool with two subcommands, or two · Lean: one (decision needed)
+- [ ] 21.12. Decision record 0076 (organization, event book) must be aligned · the decision record conflicts at four places: event book, offer and commitment must move to resources, place to places, vote to decisions
+- [ ] 21.12. Decision records 0063 and 0105 and 0049 and 0104 contradict each other · the follow-up notes must resolve these two conflicts before the rest of the addenda
+- [ ] 21.12. Delete superseded documentation · Delete temp, todo, scripts archive, pages on facets, given-up names and superseded ADRs 0007, 0008, 0080 in one reviewed commit
+- [ ] 21.12. Deploy workflow of documentation: pin actions to full SHA like check.yml · Review ADR-N2 suggestion S5
+- [ ] 21.12. Do not cite unlanded ADRs · Records 0106 to 0108 exist only on branches or locally (the folder ends at 0105); drafts must not cite them as landed.
+- [ ] 21.12. Docs fs-writers page after its tag · OKF page for the writer program waits for its tag
+- [ ] 21.12. Documentation check still runs a Python script (mkdocs) · Rule is Rust first; replace or justify
+- [ ] 21.12. Documentation of template and fill files · The documentation must describe the template and fill files (level 1 work)
+- [ ] 21.12. Documentation pages for table kinds · wiki pages for the row table and grid table kinds
+- [ ] 21.12. Documentation scripts doc_sync.py, gen_component_indexes.py, gen_frontend_indexes.py, check_components.py to Rust
+- [ ] 21.12. Documents and wiki split · "fs-texts" splits into a documents program and a wiki program, both new data-only programs; three user questions open (names, when the replaced flag takes effect, look without formatting)
+- [ ] 21.12. Draft ADR 0074 for style layers · The draft exists as a local commit (bb493321) and must be finished (started)
+- [ ] 21.12. Duplicate check_rust_rules.py in fs-documentation (fs-release has the real one) · remove the duplicate
+- [ ] 21.12. Facts about channels corrected · RFC 3261 is a Proposed Standard; rsip license is MIT (crates.io field is wrong); WHEP is draft 05; LiveKit's Rust SDK wraps libwebrtc, a C++ library
+- [ ] 21.12. Frontmatter parser: maintained yaml parser (serde_yaml is archived); duplicate-key behaviour to test first
+- [ ] 21.12. Gaps from the ArtCraft inventory added to the overall picture · add a section for presentation (slides), page layout, PDF documents, manufacturing and the CAD core to the overall picture, with a short table of wrapper ratings per program
+- [ ] 21.12. Gate log of the documentation review lacks the return-code line and head SHA · S10: the gate log has no return code line and no head commit hash
+- [ ] 21.12. Generate program documentation from the blueprint (interface, admin, change list)
+- [ ] 21.12. German human docs as generated text data · German of human docs generated into a German folder from text data beside the page; later text objects
+- [ ] 21.12. Hand edits of generated pages: refuse by content hash or by header comment · Lean: content hash in the frontmatter (decision needed)
+- [ ] 21.12. Import and export module for the wiki format · Later: a module for importing and exporting the knowledge format, for the wiki and the writers program
+- [ ] 21.12. Install documentation · name the fingerprint for comparison and state honestly that the release rpm is secured only over HTTPS (dnf asks twice, which is not an error)
+- [ ] 21.12. Knowledge bundle: remaining generated kinds · The seed of the knowledge bundle exists; next come the other generated page kinds and the authored folders (started)
+- [ ] 21.12. Local links: resolve ourselves; external link checking only where needed
+- [ ] 21.12. Manifest sentence "We measure how the server is doing – never what people do." goes into the manifest at the next doc run · Decided 01.12. (question 94); the name is HEALTH, not telemetry.
+- [ ] 21.12. manifesto tone check · The old manifesto section "Frei, für immer" says advertising is the price for everyone else; the tone needs checking; the new "Offen, ohne Werbung" text landed as a149e9a1
+- [ ] 21.12. Mark the pre-release sections of the release-line cut as fallback only · the first sections and the last one read as the rule for all kernel repos; headings must say fallback only
+- [ ] 21.12. Markdown view converts on open and parses on save · Structure is the one truth; markdown is a view that converts on open and parses on save; conditions: stable text after first save, unknown markdown kept as raw part, comments and colours not lost
+- [ ] 21.12. Menu cards in the central checklist · 38 menu cards to check against the owning repos' history and finish if not done
+- [ ] 21.12. Name wave: decisions_v1 in ADR 0087 to become contract "decisions" · Lines 112, 121, 134, 186 and 298; per ADR 0045 no version suffix
+- [ ] 21.12. Naming and gate checks run on a dry-run only · the naming dry run is not a write run: gaps, binary names and the file types the write mode skips are unproven
+- [ ] 21.12. Naming scheme: sounds has no keyword · S11: the sounds package has no keyword in the naming scheme
+- [ ] 21.12. New ADR for the description and runner model (including the compute job and the browser as a runner); the follow-ups to ADRs 0094 and 0105 landed, the own ADR was left out on purpose · Open decision record.
+- [ ] 21.12. OKF tool "fs-okf generate" and the regeneration of 33 interim repo pages · command with the origin heads as key, a workflow spec, a card for the missing module command
+- [ ] 21.12. OKF tool plan · the OKF tool plan was approved; its check and generate parts are interim workflow specs with cards, and the crates.io line still needs work
+- [ ] 21.12. OKF wiki pages for landed repos · OKF pages for the drawing, broadcast, fs-okf, maps, picture, writers, resource modules and the ADR 0051 rule page; regenerate with fs-okf generate when it exists
+- [ ] 21.12. Old feature dossiers: table columns "Function, Seen, Note" turn red with the new gate · Add column "our module for it"
+- [ ] 21.12. Old repo names in documentation and READMEs · about 284 hits in 70 READMEs and 1846 hits in 235 documentation files; the todo and temp folders are delete candidates and must be cleaned before renaming
+- [ ] 21.12. Old-name baseline waits for the rename · the old-name baseline of the OKF check waits for the rename
+- [ ] 21.12. Origin access: gh api as a subprocess, or an HTTP crate with a token · Lean: gh subprocess (CI has gh preinstalled) (decision needed)
+- [ ] 21.12. RAW decoder candidates · find licence-clean RAW decoders not under the LGPL or GPL, record candidates, card stays open
+- [ ] 21.12. Redirect for old German links · Old German links answer 404; accepted for now; a catch-all redirect only if a decision asks for it
+- [ ] 21.12. Replace German-only documentation tools · The German-only tools (document sync, move rules, archive folder) go into the Python inventory and are removed or replaced
+- [ ] 21.12. Replaced points not named in the settings-server amendment · the amendment does not say which earlier text it replaces: the adapter location and the crate location in the header
+- [ ] 21.12. Resolve ADR 0076 against the ADR 0087 addendum · The rule "event goes to fs-history" (ADR 0076) conflicts with the rule that EconomicEvent goes to resources (ADR 0087 addendum); settle it with an addendum as in the PM cut section 4.2
+- [ ] 21.12. Review checklist lines still unticked · the review verdict is NO and no checklist line is ticked; the documents amendment check stays open until the correction
+- [ ] 21.12. Review sections missing in settings-server amendment · the amendment misses the gate rules, the list of what does not go in, the reason for the settings file format, a tense fix, the documents amendment's scope, and the service file name is open
+- [ ] 21.12. Rewrite or translate German documents and move open checklist items into each repo · covers components, decisions, talks, research, todo and temp notes (about 500 files), and the German central checklists
+- [ ] 21.12. Rule page for the Windows MSI install decision (ADR 0051 addendum) · machine-wide install by default, per-user only with a warning; no page names it yet
+- [ ] 21.12. Rule pages checked against the project rules file: anchors check plus sampling of one in ten · Anchors check runs as a local step, not in the public CI (decision needed)
+- [ ] 21.12. Rule, role and term pages · pointers to the rule sections of the main rules file and the role and term pages, no copies
+- [ ] 21.12. Settings slice of the knowledge bundle · Repos for settings and the settings module, the standard settings page and the documentation page "Settings: what you can change and how"
+- [ ] 21.12. signing.md correction and installed.toml · Two cards at the top of the list: correct docs/signing.md and check installed.toml
+- [ ] 21.12. Source code stays character-true · Program source code keeps its exact characters; the structure rule applies to documents only (decision needed)
+- [ ] 21.12. Spelling: unify license and licence · S12: pick one spelling across the docs
+- [ ] 21.12. Standard proposals page · Publish what works as standard proposals on a page "Our standard proposals"
+- [ ] 21.12. Step S13 ADR notes 0009, 0094, 0105: wording done 06.12 in a notes file; open: the work-in step (German, numbers G1 to G5) (started)
+- [ ] 21.12. Stock of the old documentation · about 12,000 markdown pages, mostly under a temporary folder; each page kept, rewritten or deleted, outdated pages deleted
+- [ ] 21.12. Stop recreating German docs output · The decision generator, the folder test script and the git ignore file still refer to the German docs folder; remove that output and prove the strict docs build leaves no German site folder
+- [ ] 21.12. Use the external OKF validator crate behind our own trait; confirm licence (crates.io licence field empty) and a Windows build · Our own checks stay in the tool and run beside it (decision needed)
+- [ ] 21.12. Vault open cards · Open cards for the vault feature list: KDBX specification and its licence, WebAuthn level 3, Passbolt, 1Password, Bitwarden's multiple vaults, menu tree per model, and the leak-check k-anonymity note (not verified against a standard)
+- [ ] 21.12. Weekly digest generated from boards · Wiki page of what was ticked this week, generated from the boards
+- [ ] 21.12. Wiki always current, English version later · The documentation wiki must always be current; the English version of the documentation maybe later
+- [ ] 21.12. Wiki link from the repository page to its board · The generated repository page shows the open count and links to the board
+- [ ] 21.12. Wiki page type conflict · the wiki names AS2 Page, the technical notes name Article; to resolve (decision needed)
+- [ ] 21.12. Workflow flows package page waits for a push · The package page and demo path wait for the first push of the workflow-flows repo (empty on origin)
+- [ ] 21.12. Workflow name fix in the ADR 0107 draft: module is fs-module-workflow, not the older plural name fs-modules-workflow
+- [ ] 21.12. Write path has no ADR · Nothing describes the write path (FormWrite, WriteRefused, fire): write an ADR or a conventions section (from report BERICHT-g1)
+- [ ] 21.12. Wrong reference and stale open item in documents amendment · the amendment points at the wrong rule of an earlier amendment; the open item for the text module names are confirmed and must be stated as confirmed
