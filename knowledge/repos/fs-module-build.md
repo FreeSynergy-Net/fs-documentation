@@ -6,9 +6,9 @@ status: draft
 resource: https://github.com/FreeSynergy-Net/fs-module-build
 tags: [build, queue, mcp, module]
 sources:
-  - resource: https://github.com/FreeSynergy-Net/fs-module-build/blob/main/README.md
-  - resource: https://github.com/FreeSynergy-Net/fs-module-build/blob/main/CHECKLIST.md
-generated: {by: "process:c2-build-queue-b1", at: "2026-12-21T01:30:00Z"}
+  - resource: https://github.com/FreeSynergy-Net/fs-module-build/blob/5da3e4d6/README.md
+  - resource: https://github.com/FreeSynergy-Net/fs-module-build/blob/5da3e4d6/CHECKLIST.md
+generated: {by: "process:c2-build-queue-b1", at: "2026-12-21T03:30:00Z"}
 ---
 
 # fs-module-build
@@ -24,7 +24,7 @@ The build queue. A build or check is a run object that anyone can list. One queu
 
 ## State
 
-Step B1 of the build-queue cut. Work is on the branches `unreviewed/b1a-build-queue` and `unreviewed/b1b-build-mcp` (review open); nothing is released. The runs are stored in a folder behind a trait; the object-host store is a card.
+Step B1 of the build-queue cut is on `main` (5da3e4d6, landed 21.12.2026, both advisors' rows). It is not tagged; nothing is released. The runs are stored in a folder behind a trait; the object-host store is a card.
 
 ## Open items
 

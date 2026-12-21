@@ -19,6 +19,7 @@
 - [fs-lib-tiles](fs-lib-tiles.md) - Library for map tiles in four crates; 0.0.1 tagged (0d3eb5d3), not yet served in the registry.
 - [fs-marketplace](fs-marketplace.md) - Marketplace program: products with groups, members, prices, stock and variants; test program, description only.
 - [fs-module-board](fs-module-board.md) - Module: stored arrangement of objects in columns and lanes; working version, not released.
+- [fs-module-build](fs-module-build.md) - Module: the build queue; every build or check is a run object, N pipes, one answer with every diagnostic, also over MCP; on main, not released.
 - [fs-module-broadcast](fs-module-broadcast.md) - Broadcast module: a live stream as an event with a source and targets; relay moved in from the old program; first slice, lightly tested.
 - [fs-module-capture](fs-module-capture.md) - Module of the capture family for screenshots of screens and windows (library and read-only service).
 - [fs-module-decision](fs-module-decision.md) - Module decision: what was decided, by which kind and procedure; v0.0.2 library only, no service.

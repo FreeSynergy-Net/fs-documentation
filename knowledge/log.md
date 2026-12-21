@@ -1,5 +1,6 @@
 ## 2026-12-21
 
+- Rule 6a (c2): new Repo page fs-module-build (step B1 of the build queue, landed on main 5da3e4d6, not released), read from origin main.
 - Rule 6a: rule page for `conventions/coding.md` section 2b (three roles); term page "synonym" and rule page "names are full words, short forms are synonyms" (planned, in review: not claimed as released).
 - Rule 6a (c3): new Repo pages for fs-installer, fs-lib-appstream, fs-module-packages and fs-module-catalog, read from origin main.
 
