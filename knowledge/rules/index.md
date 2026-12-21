@@ -24,3 +24,7 @@ Pointers to sections of `CLAUDE.md`. The rules stay there; nothing is copied.
 - [A rename moves the thing and fixes every reference](renames.md) - no compatibility symlinks or leftover old names (section 0).
 - [Names are full words, short forms are synonyms](synonyms.md) (user rule 21.12.2026) - The full word is the real name; short forms are synonyms kept as data; only names are case-insensitive, values never. Planned, in review.
 - [Blinc boundary (known gap)](blinc-boundary.md) (section 10) - Until Blinc is on crates.io the starter, forms and components link each other by git tag; accepted for starter 0.7.0 and forms 0.9.0, ends when Blinc is published.
+- [Typed parameters](typed-parameters.md) (user decision 21.12.2026) - `target = <kind>` accepts every kind that extends it, by one is-a check at the edge; not yet in place.
+- [Everything is an object](everything-is-an-object.md) (user decision 21.12.2026) - Special needs are an extension, never an if/else branch; objects are reused everywhere.
+- [Object, value, variant or profile?](object-value-variant-profile.md) (user decision 21.12.2026) - Decide with 2 to 3 users as proof; name the kind; write the why.
+- [Classification](classification.md) (user decision 21.12.2026) - Standard codes on everything; CPC classes are objects; ISBN and GTIN are separate item codes.

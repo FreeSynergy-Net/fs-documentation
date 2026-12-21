@@ -28,7 +28,7 @@ New repo; the first commit is 027ee81 on `main` (README and CHECKLIST only). No 
 
 ## Blocker
 
-`--as <actor>` is self-declared. Before writes are allowed, AI sessions must run under their own OS user, otherwise one running as the person's own user could open its own link to the door. Until then the bridge is attribution and a well-behaved path, not a wall.
+`--as <actor>` is self-declared. Before writes or reads of personal data are allowed, AI sessions must run under their own OS user, otherwise one running as the person's own user could open its own link to the door. Until then the bridge is attribution and a well-behaved path, not a wall.
 
 ## Open items
 
