@@ -61,6 +61,16 @@ Translation itself comes later (ADR 0053), but text must be translatable from no
 - Numbers, dates and plurals are not formatted by hand when a reader sees them, as far as the code can avoid it.
 - Log lines and developer errors stay English and are not translated.
 
+## 2b. Three roles: data, operator, workflow
+
+Every idea is built from the same three roles, so a later idea needs no refactoring.
+
+DATA is the object (task, event, place, class record); its rules and defaults are data, and a default comes from an optional parent (template, prototype, group, a classification such as a CPC class) by inherit / own / empty, never from code.
+
+An OPERATOR decides one question about data and answers yes / no / open with a reason (decision standard `fs-kernel-decision`, released `Condition`); it changes nothing, runs nothing, and its yes is never a permission (rights stay in the door).
+
+A WORKFLOW is the action that follows an answer: descriptive steps over module commands, one per kind of action for all objects (§7a.15); it never decides inline, a step asks an operator and branches (weather on a task: yes continue, no `reschedule`, open keep the date; works without CPC because the condition sits on the task). Open is never yes: the caller does not act on open.
+
 ## 3. Small files, many of them
 - **One concept per file.** Guideline: **≤ 200 lines**, hard limit **300** (tests included —
   split tests by feature into `tests/<feature>.rs`). Generated code is exempt.
