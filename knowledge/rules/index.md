@@ -13,6 +13,7 @@ Pointers to sections of `CLAUDE.md`. The rules stay there; nothing is copied.
 - [Everyone maintains the checklist](checklist.md) (section 6) - Every repo has its own `CHECKLIST.md`; a finished line is ticked in the commit that does the work; new ideas become new repos.
 - [Rust first](rust-first.md) (section 7) - Programs, modules and libraries are Rust; a recurring job is a workflow over module commands; small tools only as short callers.
 - [Design rules](design-rules.md) (section 7a) - Pattern first, objects instead of match chains, logic in the object, no bare primitives, define once, no icons in code, nothing hard-coded, stages are profiles.
+- [Three roles: data, operator, workflow](three-roles.md) (`conventions/coding.md` section 2b) - Data, an operator answering yes / no / open, and a workflow that follows the answer; open is never yes.
 - [The user's principles](principles.md) (section 8) - Use what exists, standards first, one standard one module one source of truth, inside always ActivityStreams 2, never lie.
 - [Technical terms stay English](technical-terms.md) (section 9) - Terms such as worker, reviewer, branch, release, module are never translated; a new term is explained once.
 - [Foreign code: never rebuild, always follow upstream](foreign-code.md) (section 10) - Foreign code is never changed or forked; changes stay in wrappers, adapters and settings in our own crates.
@@ -21,4 +22,5 @@ Pointers to sections of `CLAUDE.md`. The rules stay there; nothing is copied.
 - [Who does what: four levels](who-does-what.md) (section 13) - Every task goes to the lowest level that can do it safely; every agent call names its model.
 - [Windows installers: one MSI per kind, machine-wide by default](windows-msi-per-kind.md) (ADR 0051 addendum) - Each package kind has its own MSI; install is machine-wide with one admin prompt, per-user only as the person's own choice with a weaker-line and digest check.
 - [A rename moves the thing and fixes every reference](renames.md) - no compatibility symlinks or leftover old names (section 0).
+- [Names are full words, short forms are synonyms](synonyms.md) (user rule 21.12.2026) - The full word is the real name; short forms are synonyms kept as data; only names are case-insensitive, values never. Planned, in review.
 - [Blinc boundary (known gap)](blinc-boundary.md) (section 10) - Until Blinc is on crates.io the starter, forms and components link each other by git tag; accepted for starter 0.7.0 and forms 0.9.0, ends when Blinc is published.

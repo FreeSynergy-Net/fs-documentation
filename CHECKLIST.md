@@ -128,3 +128,5 @@ Prepared with the help of an AI assistant (Claude).
 - [ ] 21.12. Workflow name fix in the ADR 0107 draft: module is fs-module-workflow, not the older plural name fs-modules-workflow
 - [ ] 21.12. Write path has no ADR · Nothing describes the write path (FormWrite, WriteRefused, fire): write an ADR or a conventions section (from report BERICHT-g1)
 - [ ] 21.12. Wrong reference and stale open item in documents amendment · the amendment points at the wrong rule of an earlier amendment; the open item for the text module names are confirmed and must be stated as confirmed
+- [ ] 21.12.2026 When `fs-kernel-types` branch `unreviewed/synonyms-1` lands: change the synonym rule and term pages from "planned, in review" to the released version and set `status` after checking them against the code.
+- [ ] 21.12.2026 Rule page `knowledge/rules/three-roles.md` points to `conventions/coding.md` section 2b: decide with the advisors the form of `sources.resource` for convention sections (same open question as for `CLAUDE.md#<section>`).
