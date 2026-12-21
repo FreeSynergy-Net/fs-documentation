@@ -1,3 +1,7 @@
+## 2026-12-21
+
+- Rule 6a (c3): new Repo pages for fs-installer, fs-lib-appstream, fs-module-packages and fs-module-catalog, read from origin main.
+
 ## 2026-12-15
 
 - Round 10 (rule 6a): pages for picture (PI-1a to PI-1d), map (MP-1 to MP-3), writers (main 81c1b204) and resource (main 803a5062) brought to the landed state; each names its head sha.
