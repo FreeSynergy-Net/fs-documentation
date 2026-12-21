@@ -29,6 +29,7 @@ Apache-2.0 per GitHub metadata; `LICENSE-APACHE` and `LICENSE-MIT` at the top le
 - Registry: exactly eight crates carry `publish = ["freesynergy"]` (the ones whose whole dependency closure has no Blinc): `fs-components-contract`, `-catalog`, `-commands`, `-editor`, `-mf2`, `-words`, `fs-notification`, `fs-settings`. Every other crate is `publish = false` (CHANGELOG 0.8.1).
 - Blinc comes from one place, a pinned tag (`fs-blinc-3.5`) in the workspace `Cargo.toml`.
 - The README still says "Latest tag v0.0.28" (out of date against the tags).
+- Status 21.12.2026 (origin): tag `v0.12.1` exists (57d43fa3). `main` has the Secret field (`AskKind::Secret`, the entry `SecretInput`, the port `SecretSink`; the text goes straight to the vault, only an id travels); source: `CHANGELOG.md` section 0.13.0 on `main`, no `v0.13.0` tag yet.
 
 ## Known gap
 

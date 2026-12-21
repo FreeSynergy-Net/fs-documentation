@@ -27,6 +27,7 @@ Apache-2.0 per GitHub metadata; `LICENSE-APACHE` and `LICENSE-MIT` at the top le
 
 - Tag `v0.11.0` (commit ccb39704, 2026-12-16): fs-components 0.10.0, the module form Edit page (first start), shower template 1.1.0 (an action on the empty page), vault words refused at load (reported by the owner). Working version, only lightly tested, may change.
 - No forms crate is in the registry: every crate is `publish = false`. Consumers take forms by tag.
+- Status 21.12.2026 (origin): tag `v0.17.1` exists (d3df705d); a pins-only patch that follows fs-kernel-components `v0.12.1`. Source: `CHANGELOG.md`.
 
 ## Known gap
 

@@ -11,3 +11,6 @@ Authored pages: what was decided, in our words, with the repos it concerns. Stat
 - [AI actors live in the person module as separate sections](ai-actors-in-person-module.md) - A branch (not landed) adds AI actors to the person module: five holder-only commands and a settings record per AI, without secrets.
 - [fs-workflows: a read-only program description](workflows-program-description.md) - The program fs-workflows lists workflows and shows the steps of one as cards; it only reads.
 - [ArtCraft gap table](artcraft-gap-table.md) - Per area: what we take through adapters and which gaps we build, with existing crates checked first.
+- [ai_access: what an AI may see of an object kind](ai-access-on-object.md) - Kind-level word no, view or allowed on the base Object; default no, kinds only stricter, vault is a floor.
+- [classification: a list of scheme and code on the base Object](classification-on-object.md) - Scheme names are data, CPC first, ISBN and GTIN stay separate identifiers.
+- [read_sheet accepted: commands.json is to be retired](read-sheet-retires-commands-json.md) - One sheet parser replaces the committed JSON after object-layer step 1; dimension and old_keys landed.

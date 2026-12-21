@@ -5,7 +5,7 @@ description: "A short form of a name that means exactly the same as the full wor
 status: draft
 sources:
   - resource: "user rule 21.12.2026"
-  - resource: "fs-kernel-types branch unreviewed/synonyms-1 (planned, in review, not landed)"
+  - resource: https://github.com/FreeSynergy-Net/fs-kernel-types/blob/main/CHANGELOG.md
 x-claude-md-section: "none (user rule 21.12.2026)"
 ---
 
@@ -13,7 +13,7 @@ x-claude-md-section: "none (user rule 21.12.2026)"
 
 A synonym is a short form (`elem`) of a full name (`element`) with exactly the same meaning. The full word is the real name; people and AIs may type the synonym.
 
-Planned (in review, not released; branch `unreviewed/synonyms-1` of `fs-kernel-types`):
+Status 21.12.2026: landed in `fs-kernel-types` (tag `v0.1.18`, source `CHANGELOG.md`). The planned shape below is what the catalog does:
 
 - Synonyms are data in ONE shared catalog, `data/synonyms.toml` in `fs-kernel-types`, one table per name kind: field, command, kind. No per-field serde alias in code.
 - The catalog is read through a `Synonyms` object handed to the readers.

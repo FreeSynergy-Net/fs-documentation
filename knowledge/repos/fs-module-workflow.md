@@ -49,6 +49,7 @@ MIT OR Apache-2.0, per `README.md` and `Cargo.toml` (`[workspace.package] licens
 - Default branch: `main`. Last push: 2026-12-14T17:25:47Z (GitHub `pushedAt`).
 - Dev-only `[patch.freesynergy]` block pins fs-kernel-interfaces and fs-kernel-rpc to git revisions (not tags) until 0.7.0 is tagged (`Cargo.toml`, `CHECKLIST.md`).
 - The flow files are not shipped by the module package yet (`README.md`, `CHECKLIST.md`).
+- Status 21.12.2026 (origin `main`, head ebd6e344): `main` holds the workflow runner: the interpreter for `call`, `do` and `switch`, four `object.*` data workflows (create, update, delete, restore; files in `workflows/`), `StoreImporter`, and the port `WriterRole` (install identity). Version 0.0.4 is not released; the last tag is `v0.0.3`. Source: `CHANGELOG.md` section Unreleased.
 
 ## Open items
 

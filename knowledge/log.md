@@ -32,3 +32,4 @@
 - Round 7d (rule 6a): cleaner playbook refreshed to fs-tool-release 8eff63f1 (every cargo target folder covered, thresholds as data, msrv floor).
 - Round 11 (rule 6a): rename rule page: the ideen -> ideas move is done (no symlink).
 - Round 12 (rule 6a, branch okf-round9): Repo pages for fs-kernel-forms, fs-kernel-components, fs-module-survey; rule page blinc-boundary and Known gap sections (starter, forms, components); state updates for delivery, geo, tiles, sun, calendar-systems, picture, drawing, document, recipe at origin heads of 15.12.2026.
+- Round 13 (rule 6a): decisions ai_access, classification, read_sheet; status lines of 21.12.2026 on workflow, components, forms repo pages and the synonym term.
