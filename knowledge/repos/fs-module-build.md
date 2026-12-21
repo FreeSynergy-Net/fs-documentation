@@ -6,8 +6,8 @@ status: draft
 resource: https://github.com/FreeSynergy-Net/fs-module-build
 tags: [build, queue, mcp, module]
 sources:
-  - resource: https://github.com/FreeSynergy-Net/fs-module-build/blob/unreviewed/b1b-build-mcp/README.md
-  - resource: https://github.com/FreeSynergy-Net/fs-module-build/blob/unreviewed/b1b-build-mcp/CHECKLIST.md
+  - resource: https://github.com/FreeSynergy-Net/fs-module-build/blob/main/README.md
+  - resource: https://github.com/FreeSynergy-Net/fs-module-build/blob/main/CHECKLIST.md
 generated: {by: "process:c2-build-queue-b1", at: "2026-12-21T01:30:00Z"}
 ---
 
