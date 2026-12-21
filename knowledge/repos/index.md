@@ -1,6 +1,7 @@
 # Repos
 
 
+- [fs-connection-mcp](fs-connection-mcp.md) - The MCP bridge: serves the declared module commands over MCP on stdio through the starter's McpEntry; off by default; first commit only, no code.
 - [fs-data](fs-data.md) - Program: tables and structured documents in an open format; no code yet.
 - [fs-data-holidays](fs-data-holidays.md) - Data package of public-holiday rules by region under CC BY-SA 3.0; nothing imported yet.
 - [fs-draw](fs-draw.md) - Program: data package over the module drawing (vector drawings); nothing new released.
