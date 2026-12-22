@@ -34,5 +34,6 @@ A cut is a short design note that fixes the shape of one thing before it is buil
 - CUT V0 (vault): the door is GIVEN, never read – who may use a secret, and the sealed value header
 - the module sheet – a kind states its parents and its difference, the rest comes from the base; the admin frontend shows it
 - run stage 2 of the name wave (crate names) – finish it before the new packages
+- shared small values – Revision, PageSize, PageRequest, Clock and Monotonic once in the types crate (see the term page shared-values)
 
 Written by the bundle owner with the help of an AI assistant (Claude); titles taken from the first line of each cut.

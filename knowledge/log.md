@@ -40,3 +40,4 @@
 - Round 13 (rule 6a): decisions ai_access, classification, read_sheet; status lines of 21.12.2026 on workflow, components, forms repo pages and the synonym term (synonyms: on main, unreleased).
 - Round 14 (rule 6a): four Rule pages of 21.12.2026 (typed parameters, everything is an object, object/value/variant/profile, classification); fs-connection-mcp blocker wording.
 - Round 15 (rule 6a): nine Decision pages of 22.12.2026 (shared object words, actor graph, media content, module kit, sheet-only module start, public reach and landing route, rename run, jscalendar); release-state term; rename-wave section for the STRATEGIE-START rename.
+- Round 15 (rule 6a, C9): term page shared-values (types release 0.2.1); design-cuts list line.
