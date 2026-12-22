@@ -1,0 +1,20 @@
+---
+type: Decision
+title: "fs-lib-jscalendar becomes fs-format-jscalendar, one package"
+description: "The JSCalendar library is renamed to the format package fs-format-jscalendar, as one package; the rename is part of the stage 2 crate rename run."
+status: draft
+sources:
+  - resource: https://github.com/FreeSynergy-Net/fs-lib-jscalendar/blob/main/README.md
+---
+
+# fs-lib-jscalendar becomes fs-format-jscalendar, one package
+
+- The JSCalendar library `fs-lib-jscalendar` becomes `fs-format-jscalendar`. The ruling is dated 23.12.2026.
+- The rename makes it one package under the format name. The source does not say what the two formats are; see the gap note in the bundle log.
+- It belongs to batch B8 (chain kernels) of the crate rename run. The map row is a data edit; the test data of the rename self-tests changes in the same commit.
+- Consumers keep the old name until they are next touched, as in the rename run. The interfaces 0.8.0 line moves `fs-jscalendar` from 0.1 to 0.2 (in fs-events and fs-module).
+- Name rule: the format family is `fs-format-*` (compare `fs-format-gltf-draco`).
+
+Sources: `ideas/CUT-rename-run-plan.md` (batch B8) and `ideas/CUT-format-directory.md` (internal cuts, not linked).
+
+Written by the bundle owner with the help of an AI assistant (Claude).

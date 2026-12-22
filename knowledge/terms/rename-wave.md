@@ -16,3 +16,11 @@ sources:
 - **New code** uses the new names at once; a module written before the wave lists every crate by new and old name in its change report.
 
 Written by the bundle owner with the help of an AI assistant (Claude); the cut is an internal working note.
+
+## German scratch file names renamed (round 15)
+
+- `STRATEGIE-START.md` is now `STRATEGY-START.md` in `.scratch`: the old name is no longer there. The strategy handoff is `HANDOFF-strategy-current.md`, with `HANDOFF-strategy-history-*.md` files beside it.
+- Still German in `.scratch` and not renamed in this round: `UEBERGABE-koordinator-aktuell.md`, `UEBERGABE-strategie-2026-11-23.md`, `ABSCHLUSS-strategie-2026-11-20.md`, `AUFRAEUMEN-offen.md`, and the `BERICHT-*` files.
+- The rename rule of the bundle (no symlinks, references fixed in the same go) applies to each file when it is touched.
+
+Written by the bundle owner with the help of an AI assistant (Claude).

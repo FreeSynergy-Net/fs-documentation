@@ -14,3 +14,11 @@ Authored pages: what was decided, in our words, with the repos it concerns. Stat
 - [ai_access: what an AI may see of an object kind](ai-access-on-object.md) - Kind-level word no, view or allowed on the base Object; default no, kinds only stricter, vault is a floor.
 - [classification: AS2 tag links to SKOS concepts](classification-on-object.md) - Typed link (scheme name and notation); scheme tables in their own module, CPC first; ISBN and GTIN stay separate identifiers.
 - [read_sheet accepted: commands.json is to be retired](read-sheet-retires-commands-json.md) - One sheet parser replaces the committed JSON after object-layer step 1; dimension and old_keys landed.
+- [Shared object words: clone, link, unlink, archive, unarchive, merge](shared-object-words.md) - six words on Object, each with floors; every new word states its level (All, Family, Kind).
+- [Actor graph: Person is the parent](actor-graph.md) - Human, AI and LegalPerson extend Person; no User kind; an account is a reference field.
+- [Media content: Document is the base](media-content-document.md) - Image, Audio and Video extend Document; content() replaces blob().
+- [Module kit: one module trait](module-kit.md) - every module is a kind of the standard Parts; owner client and settings client move into the kernel.
+- [Sheet-only modules are started by the shared host](sheet-only-module-start.md) - a signed catalog entry grants the module name; reserved and duplicate names are refused.
+- [Public reach and the landing route](public-reach-and-landing-route.md) - public reach needs a runner proof for the exact commit; CR-2 full run.
+- [Rename run: one release per crate](rename-run.md) - the old name becomes a pointer; no forced consumer pin round.
+- [fs-lib-jscalendar becomes fs-format-jscalendar](jscalendar-one-package.md) - one package under the format name, part of the rename run (batch B8).
