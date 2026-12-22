@@ -1,3 +1,7 @@
+## 2026-12-22
+
+- Rule 6a (c2): new Repo page fs-kernel-objects (renamed from fs-objects; 0.4.0 `activities.command` schema 7; 0.5.0 on fs-types 0.2, tag v0.5.0 on 346de060, in the registry), read from origin main.
+
 ## 2026-12-21
 
 - Rule 6a (c6): new Repo page fs-connection-mcp (new repo, first commit 027ee81, no code); decision ai_access: switch is `fs.mcp.enabled`, the card is on fs-tool-release `main` (e313019e).
