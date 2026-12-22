@@ -17,6 +17,6 @@ sources:
 - A skipped job is never green, and a push run never counts as the full run.
 - The owner allow list is the FreeSynergy-Net organisation only.
 
-Sources: `fs-tool-release` CHANGELOG (Unreleased) and CHECKLIST at origin; `ideas/SCHNITT-wf-werkzeuge-landen-signing.md` and `ideas/CUT-session-verdict.md` (internal cuts, not linked).
+Sources: `fs-tool-release` CHANGELOG (Unreleased) and CHECKLIST at origin; the internal cut on landing and signing tools and `ideas/CUT-session-verdict.md` (internal cuts, not linked).
 
 Written by the bundle owner with the help of an AI assistant (Claude).

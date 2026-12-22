@@ -18,7 +18,7 @@ Decided by both advisors (security rows) and built by C4 on 21 and 22 December 2
 
 - A dialog's Secret field hands the text straight to the vault; only an id travels. The id is a reference, never a value.
 - The entry waits in memory only, is bound to the typing door and the command the host stamped, expires after a short time, and is claimed once. A module that receives the id asks the vault to claim it; a claim by another door, another command, a bot or an AI run is refused.
-- A typing door may have only a few secrets waiting (a cap held as data with a ceiling in code); over it the vault answers with its own word `too-many-inputs` (additive, interfaces 0.8.1).
+- A typing door may have only a few secrets waiting (a cap held as data with a ceiling in code); over it the vault answers with its own word `too-many-inputs` (additive, the next interfaces release).
 - The contract is in fs-kernel-interfaces (`ClaimInput`, `InputTarget`, `PendingInput`); the service half is in fs-module-vault.
 
 ## The prompt

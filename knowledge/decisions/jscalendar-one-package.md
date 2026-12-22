@@ -10,7 +10,7 @@ sources:
 # fs-lib-jscalendar becomes fs-format-jscalendar, one package
 
 - The JSCalendar library `fs-lib-jscalendar` becomes `fs-format-jscalendar`. The ruling is dated 23.12.2026.
-- The rename makes it one package under the format name. The source does not say what the two formats are; see the gap note in the bundle log.
+- The ruling is ONE package, `fs-format-jscalendar`, as the format adapter. The RFC 8984 value types moved to fs-types 0.2.1, and kernel crates depend on no lib.
 - It belongs to batch B8 (chain kernels) of the crate rename run. The map row is a data edit; the test data of the rename self-tests changes in the same commit.
 - Consumers keep the old name until they are next touched, as in the rename run. The interfaces 0.8.0 line moves `fs-jscalendar` from 0.1 to 0.2 (in fs-events and fs-module).
 - Name rule: the format family is `fs-format-*` (compare `fs-format-gltf-draco`).
