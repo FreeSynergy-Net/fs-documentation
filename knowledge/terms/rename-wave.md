@@ -19,8 +19,8 @@ Written by the bundle owner with the help of an AI assistant (Claude); the cut i
 
 ## German scratch file names renamed (round 15)
 
-- `STRATEGIE-START.md` is now `STRATEGY-START.md` in `.scratch`: the old name is no longer there. The strategy handoff is `HANDOFF-strategy-current.md`, with `HANDOFF-strategy-history-*.md` files beside it.
-- Still German in `.scratch` and not renamed in this round: `UEBERGABE-koordinator-aktuell.md`, `UEBERGABE-strategie-2026-11-23.md`, `ABSCHLUSS-strategie-2026-11-20.md`, `AUFRAEUMEN-offen.md`, and the `BERICHT-*` files.
+- The German names of the session working notes (the strategy start file and its handoff files) are renamed to English names when a session touches them; the old name is gone and no symlink stays. The strategy start file and the handoff are named in CLAUDE.md.
+- Working notes that are still German are renamed the same way when they are touched, not in a sweep.
 - The rename rule of the bundle (no symlinks, references fixed in the same go) applies to each file when it is touched.
 
 Written by the bundle owner with the help of an AI assistant (Claude).
