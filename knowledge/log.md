@@ -35,3 +35,4 @@
 - Round 12 (rule 6a, branch okf-round9): Repo pages for fs-kernel-forms, fs-kernel-components, fs-module-survey; rule page blinc-boundary and Known gap sections (starter, forms, components); state updates for delivery, geo, tiles, sun, calendar-systems, picture, drawing, document, recipe at origin heads of 15.12.2026.
 - Round 13 (rule 6a): decisions ai_access, classification, read_sheet; status lines of 21.12.2026 on workflow, components, forms repo pages and the synonym term (synonyms: on main, unreleased).
 - Round 14 (rule 6a): four Rule pages of 21.12.2026 (typed parameters, everything is an object, object/value/variant/profile, classification); fs-connection-mcp blocker wording.
+- Round 15 (rule 6a, C8): Repo pages fs-lib-scene-bevy and fs-format-gltf-draco, decision page for the Draco convert_content shape (22.12.2026).

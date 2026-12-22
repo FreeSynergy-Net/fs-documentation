@@ -14,3 +14,4 @@ Authored pages: what was decided, in our words, with the repos it concerns. Stat
 - [ai_access: what an AI may see of an object kind](ai-access-on-object.md) - Kind-level word no, view or allowed on the base Object; default no, kinds only stricter, vault is a floor.
 - [classification: AS2 tag links to SKOS concepts](classification-on-object.md) - Typed link (scheme name and notation); scheme tables in their own module, CPC first; ISBN and GTIN stay separate identifiers.
 - [read_sheet accepted: commands.json is to be retired](read-sheet-retires-commands-json.md) - One sheet parser replaces the committed JSON after object-layer step 1; dimension and old_keys landed.
+- [Draco models: convert as a stream, selected by required features](draco-format-convert-content.md) - One additive Format method convert_content (default NotOffered) and FormatSpec.reads_features; the plain glTF output is stored behind a file reference.
