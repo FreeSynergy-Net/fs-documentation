@@ -1,6 +1,7 @@
 ## 2026-12-23
 
 - Rule 6a (c12): `conventions/coding.md` sections 2 and 2a and the pages rename-run, rename-wave and jscalendar-one-package now follow CLAUDE.md §7a.2, §7a.8, §7a.12 and §7a.13 (objects for open sets, text objects, replace never wrap, no pointer crates).
+- Rule 6a (c12): `conventions/coding.md` after the reader check of Advisor2: new paragraphs (tell, do not ask; extend by delegation; profiles not level enums; no primitives, nothing hard-coded), the Registry and Factory rows, section 7 in English with the Rust rules gate, section 8 reduced to the current registry rule (the 2026-11 addenda removed), section 9 without the program repo.
 
 ## 2026-12-22
 
