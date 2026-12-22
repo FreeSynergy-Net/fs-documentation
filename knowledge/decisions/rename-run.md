@@ -1,21 +1,24 @@
 ---
 type: Decision
-title: "Rename run: one release per renamed crate, no forced consumer pin round"
-description: "A crate rename costs one release of the owning repo; the old published name becomes a generated pointer, and consumers switch when they are next touched."
+title: "Rename run: a rename is a breaking release; consumers move in the same wave, no pointer crates"
+description: "A rename of a published crate name happens only at a breaking version of the owning repo; every consumer switches in the same wave through the pin-round workflow; no pointer crate and no re-export of the old name is kept (CLAUDE.md section 7a.13)."
 status: draft
 sources:
   - resource: https://github.com/FreeSynergy-Net/fs-tool-release/blob/main/data/rename-stage2-map.toml
 ---
 
-# Rename run: one release per renamed crate, no forced consumer pin round
+# Rename run: a rename is a breaking release; consumers move in the same wave, no pointer crates
 
-- A rename costs ONE release of the owning repo. No consumer has to release again to follow it.
-- The old published name gets a generated pointer (`pub use`) in the same release that introduces the new name. Consumers keep building on the old name and switch when they are next touched.
-- A gate lists the users of old names. A new use of an old name is red; the list may only get shorter.
-- Crates consumed by git tag see the new name when they bump the tag; the bump commit changes the name in the same go.
-- State of 23.12.2026, measured on origin main: 17 pairs done (types and interfaces), 81 pairs open in 20 repos, 67 crates not yet in the map.
+This replaces the earlier plan (one release per renamed crate, a generated pointer for the old name, consumers switch when next touched). The user and Fable decided on 23.12.2026 (CLAUDE.md section 7a.13, "Contract first; no shims"); `CLAUDE.md` is the rule, this page only records what it means for the run.
+
+- **A rename of a published name** (crate, repo, contract word) happens only at a BREAKING version of the owning repo and fixes every reference in that wave. Breaking items are bundled: one breaking release per repo per wave.
+- **No pointer crate, no re-export of the old path, no deprecated wrapper** ships in that release. A pointer crate is a compatibility symlink and is forbidden like one.
+- **Consumers move in the SAME wave**, through the pin-round tool workflow: one commit per consumer repo. Nothing is left "to switch when touched".
+- **Old pointers that already exist are not maintained**: they are deleted at the next breaking release of their repo (pointer crates right after the catch-up pin round). The registry keeps the old versions; nothing is yanked.
+- **A crate or repo with no release yet** may be renamed freely before its first release. A new crate is born with its FINAL name; no rename is planned for later.
+- **A gate** (fs-tool-release) lists the users of old names. A new use of an old name is red; the list may only get shorter. The retired-names count over the live locks closes the move (see the move-6 table of the strategy: repos frozen as sheet-bound modules and legacy repos are not counted).
 - Work runs in batches by owner lane (batch B1 to B8 in the cut).
 
-Sources: `ideas/CUT-rename-run-plan.md` and `ideas/CUT-rename-stage2-run.md` (internal cuts, not linked).
+Sources: `ideas/CUT-rename-run-plan.md` and `ideas/CUT-rename-stage2-run.md` (internal cuts, not linked; the cuts still describe the pointer plan until they are re-cut).
 
 Written by the bundle owner with the help of an AI assistant (Claude).

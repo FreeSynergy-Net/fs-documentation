@@ -14,14 +14,14 @@ module doc (`//! Pattern: Repository over Store (strategy for the backend)`).
 
 | Pattern | Rust form | Typical use here |
 |---------|-----------|------------------|
-| Strategy | trait + `dyn Trait` / generic `T: Trait`; for a closed set an enum with one `match` | storage backends, tile sources, highlighters, key providers |
+| Strategy | trait + `dyn Trait` / generic `T: Trait`, one object per variant (CLAUDE.md §7a.2); a `match` only over a small CLOSED set, in exactly ONE place | storage backends, tile sources, highlighters, key providers |
 | Repository | trait with CRUD/query over a `Store` | contacts, calendar, wiki pages |
 | Adapter | struct wrapping a foreign type, implementing our trait | vCard/ICS/Markdown import, Blinc behind our components, Turso behind `Store` |
 | Facade | one small type that hides a subsystem | `fs-hub-client`, program cores' entry points |
 | Builder | `XBuilder` with `build() -> Result<X>` | complex construction (queries, compiler commands, envelopes) |
-| Command | enum of operations + `apply`/`invert` | undo/redo, activity log |
+| Command | one object per operation behind a trait with `apply`/`invert` (an enum only for a small closed set, one `match`) | undo/redo, activity log |
 | Observer | `tokio::sync::broadcast`/`watch`, listener traits, or closures the caller hands in | subscriptions, change streams |
-| State | enum states + transition fns, or typestate generics | invitations, drafts, connections, delivery state |
+| State | one object per state behind a trait, or typestate generics (an enum only for a small closed set) | invitations, drafts, connections, delivery state |
 | Template method | trait with provided default methods | shared flows (import → validate → store) |
 | Decorator | wrapper implementing the same trait | `CachedSource` over `TileSource`, logging, metrics |
 | Newtype | `struct ObjectId(Uuid)` | ids, units, validated values |
@@ -35,7 +35,7 @@ module doc (`//! Pattern: Repository over Store (strategy for the backend)`).
 | Null object | a type that implements the trait and does nothing, on purpose | no-op listener, empty source |
 | Composite | a tree of the same trait | nested layouts, nested filters |
 | Memento | an opaque snapshot to restore or read from | undo, consistent reads |
-| Visitor | one function per variant, kept outside the data; for a closed enum one `match` outside the data | walking a document or schema |
+| Visitor | one function per variant, kept outside the data; a small closed enum may use one `match` outside the data, a growing set becomes objects | walking a document or schema |
 | Interpreter | evaluate a small language over its tree | recurrence rules, queries |
 | Unit of Work | remembers what was there at the start and writes only what changed | form drafts |
 | View function | a pure function from state to elements (Model–View–Update) | the views of components and workbenches |
@@ -43,6 +43,10 @@ module doc (`//! Pattern: Repository over Store (strategy for the backend)`).
 | Capability object | a type only one place can hand out; holding it is the right | the port of a guard, a local enrolment |
 | Remote Proxy | struct that implements the same trait as the remote object and forwards calls over a transport (socket/RPC) | ports over fs-rpc, e.g. ProposalSource, PersonSource, directories |
 | Pipes and Filters | chain of stages with the same interface (iterator adapters, stream, middleware); each stage knows only its input and output | import pipeline, processing chains, effects on media |
+
+**Closed set or objects (CLAUDE.md §7a.2, 02.12.2026).** Several variants or decisions = several objects behind ONE trait; a new kind is a new object and existing files stay untouched. `if` is not banned. A `match` over a small CLOSED set is allowed in exactly ONE place; if the distinction spreads to several places or the set can grow (routes, formats, legal forms, procedures, price kinds, platforms), it becomes objects. Whoever touches such code moves the logic into the object when that is small, else leaves a card (§7a.12).
+
+**Replace, never wrap (CLAUDE.md §7a.13, 23.12.2026).** A shape that is decided to be replaced is replaced in ONE breaking release of the owning crate, and its consumers move in the same wave. No adapter, no pointer crate, no re-export of an old path, no deprecated wrapper of the old shape. A `#[deprecated]` mark only warns outside users, names its removal release and sits in the same commit as the CHANGELOG line "Removed in X.Y". No new code is written against a shape that is decided to be replaced. (The Adapter row above is for foreign types behind our trait, never for keeping our own old shape alive.)
 
 No pattern for its own sake: pick the one that makes the code reusable and testable, and write why.
 
@@ -55,7 +59,7 @@ made-up name is worse than an honest "none". Anything with behaviour still names
 
 ## 2a. Text a person reads (ADR 0057)
 Translation itself comes later (ADR 0053), but text must be translatable from now on.
-- No sentence a person reads inline in code. It goes in the program's `words.rs` or a component's `labels.rs`.
+- No sentence a person reads inline in code, and no `words.rs` or `labels.rs` file of constants. Every string a person can read is a TEXT OBJECT (CLAUDE.md §7a.8, §7a.12): named, all languages inside the object, defined once, referred to by its name. Whoever touches a file with a bare user-visible string converts it in the same go; a new text is a text object from the first line.
 - A whole sentence with named placeholders, never joined from pieces: word order differs between languages. New text does not use positional `{}`.
 - Code never decides by comparing text. It decides by a type, an id or a problem type.
 - Numbers, dates and plurals are not formatted by hand when a reader sees them, as far as the code can avoid it.

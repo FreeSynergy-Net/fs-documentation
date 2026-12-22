@@ -20,6 +20,6 @@ Authored pages: what was decided, in our words, with the repos it concerns. Stat
 - [Module kit: one module trait](module-kit.md) - every module is a kind of the standard Parts; owner client and settings client move into the kernel.
 - [Sheet-only modules are started by the shared host](sheet-only-module-start.md) - a signed catalog entry grants the module name; reserved and duplicate names are refused.
 - [Public reach and the landing route](public-reach-and-landing-route.md) - public reach needs a runner proof for the exact commit; CR-2 full run.
-- [Rename run: one release per crate](rename-run.md) - the old name becomes a pointer; no forced consumer pin round.
+- [Rename run: a rename is a breaking release](rename-run.md) - consumers move in the same wave; no pointer crates (§7a.13).
 - [fs-lib-jscalendar becomes fs-format-jscalendar](jscalendar-one-package.md) - one package under the format name, part of the rename run (batch B8).
 - [vault: typed secrets for a module, and the prompt the service runs](vault-typed-secret-and-prompt.md) - A typed secret waits in the vault only, bound to door and command, claimed once; the vault service runs its own pinentry process and ends it at the deadline.

@@ -1,3 +1,7 @@
+## 2026-12-23
+
+- Rule 6a (c12): `conventions/coding.md` sections 2 and 2a and the pages rename-run, rename-wave and jscalendar-one-package now follow CLAUDE.md §7a.2, §7a.8, §7a.12 and §7a.13 (objects for open sets, text objects, replace never wrap, no pointer crates).
+
 ## 2026-12-22
 
 - Rule 6a (c2): new Repo page fs-kernel-objects (renamed from fs-objects; 0.4.0 `activities.command` schema 7; 0.5.0 on fs-types 0.2, tag v0.5.0 on 346de060, in the registry), read from origin main.
