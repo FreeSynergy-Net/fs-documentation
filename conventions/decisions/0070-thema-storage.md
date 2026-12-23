@@ -217,3 +217,9 @@ Status: **Entwurf** (Strategie-Entscheid 23.11.2026) · **weicht ab** von „Fol
 Status: accepted as current state (files plan of 2026-11-30) · the text above stays unchanged.
 
 Section 5 ("trees of programs behind an own interface", `StorageProvider`) is not extended by one more storage provider per module. A **gallery** of a module is a `FormSource` of that module and is shown by the files program; saving stays the database (ADR 0042). The module name `fs-modules-file` is `fs-module-file` in the naming scheme of ADR 0087.
+
+## Addendum 2026-12-23: replace by id with an expected revision is an edit, not a name conflict
+
+Status: accepted as current state (paper files.content.get/set, 2026-12-23) · the text above stays unchanged.
+
+"There is no replace" (a write never replaces a name) stays true for names. `StorageProvider::replace(id, expect, src, ctl)` is a different act: it changes the **content** of one existing file by its id; name, id and place stay. The caller says which revision it read (`expect` = `Entry::etag`, an opaque provider string, typed `Revision`, that changes with every content change; the local provider uses the sha256 of the content as lower-case hex, other providers use their own etags). The provider compares it with the current revision and swaps the bytes in one step. Two callers with the same `expect` have exactly one winner; the other gets `RevisionConflict { current }` (problem `storage/revision-conflict`, 409) carrying the revision that is current now, and nothing was written. This is no `NameConflict` and never goes through `OnConflict`. Only a file is replaced; a link or folder is refused. A provider that does not override it answers `Unsupported` (fails closed), and `StorageCaps::replace` says whether it works.
