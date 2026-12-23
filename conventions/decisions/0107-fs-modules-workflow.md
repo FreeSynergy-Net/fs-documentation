@@ -23,7 +23,7 @@ Die Inventur (Teil 2) prüft die Kandidaten Serverless Workflow, BPMN, SCXML, CW
 - Serverless Workflow bleibt die einzige Beschreibungssprache. Version `dsl: 1.0.3`.
 - Ein Wechsel auf 1.1 erfolgt erst, wenn der Crate es liest. Das ist heute **nicht belegt** (Offen 5).
 - BPMN ist nur Sicht und Import/Export (ADR 0105 E2 Nr. 3, Entscheid des Nutzers 20.11.). Kein Speicherformat.
-- SCXML und Arazzo sind **nicht** die Sprache. Der Lauf hat acht Zustände als Daten (`fs-release/workflows/run/rules.yaml`, `STATES.md`), dafür braucht es keinen zweiten Standard.
+- SCXML und Arazzo sind **nicht** die Sprache. Der Lauf hat acht Zustände als Daten (`fs-tool-release/workflows/run/rules.toml`, `STATES.md`), dafür braucht es keinen zweiten Standard.
 
 ### E2. FS-Profil: nur `metadata` und Katalog-Aufruf
 
@@ -57,7 +57,7 @@ Eine Datei mit `call`, dessen Katalog fehlt, ist ungültig. Der Prüfer (`check_
 - Spalten: `workflow` und `version`; Zustand × Station × Wartegrund; `loop.iteration`; `loop.limit`; Akteur und Starter; `$context` als Liste von Verweisen.
 - `loop.limit` ist die Obergrenze der Durchläufe **je Lauf** (Schnitt §2 Nr. 4, gegen A→B→A). Sie ist die Lauf-Seite von ADR 0087 Nachtrag (3) Nr. 4 („jede Schleife mit Obergrenze und Abbruch“). Der Läufer lehnt eine Schleife ohne Obergrenze ab. **Nicht geklärt:** ob die Obergrenze zusätzlich im SW-Dokument an jeder `for`-Schleife steht und wie der Prüfer das für die 60 Bestandsdateien verlangt (Offen 15).
 - **Bedingungen und Ausdrücke, ehrlich:** ADR 0087 Nachtrag (3) Nr. 3 verlangt typisierte Bedingungen aus einer festen Liste; gespeichert und gezeigt wird nie der Ausdruck, ein freier Ausdruck ist ausgeschlossen. Das SW-Dokument, das dieser ADR als Inhalt speichert (nächster Punkt) und mit `jaq-core` ausführt (E7), trägt dagegen `jq`-Ausdrücke (`${ … }` in `switch`/`when`, `for`, `set`). Das ist heute ein **Widerspruch**, den dieser ADR nicht auflöst. Gelesen, nicht erfunden: 0087 Nr. 3 erlaubt „ausgeführt als Serverless-Workflow-Ausdruck, den nur das Werkzeug erzeugt“; die Bestandsdateien in `fs-release` sind aber von Hand geschrieben. Ob typisierte Bedingung gespeichert und der SW-Ausdruck nur abgeleitet wird, ob für Werkzeug-YAML eine Ausnahme gilt, oder ob 0087 Nr. 3 angepasst wird, entscheidet die Strategie (Offen 14). Bis zur Entscheidung ist hier nichts festgelegt.
-- Zustände aus `fs-release/workflows/run/rules.yaml` (acht Stück: offen, läuft, wartet, pausiert, fehlgeschlagen, abgebrochen, erledigt, archiviert).
+- Zustände aus `fs-tool-release/workflows/run/rules.toml` (acht Stück: offen, läuft, wartet, pausiert, fehlgeschlagen, abgebrochen, erledigt, archiviert).
 - Activities je Schritt: Stationswechsel `Move` (origin → target, ADR 0103 Punkt 7); Antwort `Accept`/`Reject`; ein Modulbefehl protokolliert seine eigene Änderung selbst (`Create`/`Update`). Der Lauf hält davon nur den Verweis und einen Kurztext (ADR 0086).
 - Nach außen als CloudEvent (ADR 0081). fs-activity indiziert die Activities.
 - Die Beschreibung (Workflow) ist ein AS2-Objekt `fs:Workflow`; das SW-Dokument liegt als Inhalt in Standardform, wie HTML im Inhalt einer Notiz. **Richtung zugestimmt, Feinschnitt offen** (Offen 3).
