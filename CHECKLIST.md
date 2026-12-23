@@ -130,3 +130,126 @@ Prepared with the help of an AI assistant (Claude).
 - [ ] 21.12. Wrong reference and stale open item in documents amendment · the amendment points at the wrong rule of an earlier amendment; the open item for the text module names are confirmed and must be stated as confirmed
 - [ ] 21.12.2026 When `fs-kernel-types` branch `unreviewed/synonyms-1` lands: change the synonym rule and term pages from "planned, in review" to the released version and set `status` after checking them against the code.
 - [ ] 21.12.2026 Rule page `knowledge/rules/three-roles.md` points to `conventions/coding.md` section 2b: decide with the advisors the form of `sources.resource` for convention sections (same open question as for `CLAUDE.md#<section>`).
+
+## Cards from the old central list (audit 23.12.2026; triage by the owner)
+
+### Board, run, effort (5)
+- [ ] Build in this order: installer, settings, calendar, groups, documents; settings must also install and set up Kanidm, Stalwart and Zentinel.
+- [ ] Build the download page for first installation: a button for freesynergy-release.noarch.rpm, the install command beside it, and the visible key fingerprint.
+
+### Chain forms/scaffold (V0, 1)
+- [ ] Close the rest gap (coarse frequency, same millisecond) using PRF IDs.
+- [ ] M6: Move `docs/worker-protocol.md` to fs-documentation and rewrite it on the M3/M4 commands, with no Python example and no USD.
+- [ ] Close PP-1 to PP-4 of the person service review: installed service beats the dev build, Windows search test, pin fs-trusted-path to a released version, end-to-end restart test.
+
+### Checks before V1 (8b)
+- [ ] Resolve the conflict between ADR 0076 and the ADR 0087 addendum (EconomicEvent moves to fs-resources) as the addendum states.
+- [ ] Add fs-module fake and conformance as dev-dependencies in doors/features.toml for the 0.6.0 bump, landing with branch unreviewed/ib-1-doors-list.
+
+### Components (4)
+- [ ] Do not cite ADRs 0106–0108 as landed in drafts; they exist only on branches or locally.
+
+### Converting every program (blueprint and forms, no own code)
+- [ ] ADR-0105: Write the ADR 0105 addendum: the browser is another runner, but not a launcher (it loads pages by URL); one sentence.
+- [ ] Add an "our module for it" column to the feature dossiers (`Function | Seen | Note`) so that they pass the new gate.
+- [ ] Pin the actions in fs-documentation deploy.yml to full SHAs, as check.yml already does.
+
+### Inventory: objects instead of if (02.12.)
+- [ ] Update the install guide: give the fingerprint 16A4…A1904342 for comparison, state that the release RPM is secured only over HTTPS, and that dnf asking twice is no error.
+
+### Later / parked (9)
+- [ ] Add the backup building block fs-backup based on `rustic_core`, as already planned in ADR 0071 layer 3 and ADR 0097 M6.
+- [ ] Make the backup building block independent of the operating system.
+- [ ] Add the window between daily deletion and weekly key run (up to 7 days, file and key readable) to help chapter 'Wenn Gefahr kommt' per ADR 0108.
+- [ ] VG-0h: Write the help chapter 'Wenn Gefahr kommt' and one-time explanations in German and English (MF2), without a slot.
+- [ ] After real users exist, add data migration for blueprint changes.
+- [ ] S13: Finish ADR addenda 0009, 0094 and 0105: wording is ready; the work-in step with items G1–G5 is still open in stage 2.
+- [ ] Keep the idea of connected worlds (identity, appearance, inventory; weaknesses in assets and trust) as a note only, no work now.
+- [ ] Write one paragraph on push relay and background handling into the iroh and notification cut (R8 of the iOS risk list).
+- [ ] Contact WordCraft/ArtCraft once we have something presentable; take structure only, never code, names, marks or logos.
+- [ ] Owner step: file an issue from your personal profile asking blinc_game_kit to add its missing LICENSE file (Cargo.toml says Apache-2.0).
+- [ ] Give the circuit-board program its own module, with a route-finding lib for wires around obstacles, also reused for lines in workflow sketches and draw.
+
+### Leftovers (11)
+- [ ] Decide: add the patterns 'Queue-based Load Leveling', 'Proxy' and 'Mediator' to coding conventions §2, or keep only 'Data structure' and 'Capability object'.
+- [ ] Decide the topic order without a cut: existing-program match with search, backup, self-update, vault stage 2, translations, tutorials; later items are programs.
+- [ ] Aim: users and AIs work only through our program; later, a GitHub program lets an AI act via MCP with the user's account, never seeing keys.
+- [ ] LLM-module: Decide later: cut the LLM module, linked from the caelum.rs repository; it is a program or module, not a scaffold.
+- [ ] Build lib fs-lib-search after K-B2: a composite over search sources with time, count and cancel budgets, RRF rank merging and duplicate removal by AS2 id.
+- [ ] Decide questions 32–34 first, then build an OpenSearch 1.1 adapter for the open scope (no crate found) and module `search` after K-B4.
+- [ ] Build lib fs-lib-backup: a `BackupEngine` facade over `rustic_core =0.14.0` with local and SFTP targets (russh, port 23), not rustic_backend or opendal, plus a `probe` check.
+- [ ] Build module fs-module-backup after K-: plans, vault-referenced targets, profiles for people, servers and own, RFC 8984 schedule, and run log in AS2.
+- [ ] Write the ADR 0071 addendum: 'each module' instead of 'each program', a logical deduction instead of a DB file, and SFTP port 23 with a sub-account per owner.
+- [ ] Build program fs-backups as a data package after K-: preview, search in backups, restore single objects, cleanup preview; answer questions 36–38 first.
+- [ ] M1: Before pinning, check the searxng-client 0.1.0 crate: dependencies, licences (no GPL or AGPL), Windows build, response fields; otherwise use searxng (slundi).
+- [ ] M2: Check whether a crates.io rank-fusion crate exists for RRF; if not, implement `fuse_rrf` as a pure function in fs-lib-search::merge with k and weight per source.
+- [ ] M3: Build lib fs-lib-search-searxng: an adapter from SearxngSource to the search port, returning AS2 Page results with size and time limits and a recorded-response test.
+- [ ] M4: Build module fs-module-searchsource: a person's internet sources as AS2 services with add, list, update, remove and test; keys only as vault references.
+- [ ] M6: Later, add only official-API adapters: Brave API (own key, no cache), MediaWiki/Wikidata, Nominatim (1 per second, cache required), and OpenSearch (K-B8).
+- [ ] M7: Owner step: file an issue on metasearch-rust from your personal profile, saying its LICENSE file is missing (crates.io says MIT); copy block prepared.
+
+### Leftovers of 16.12. (wind-down)
+- [ ] MAP-10: Build fs-module-track for track recording: person-started only, never auto-sent, encrypted before V1, privacy zones, elevation chart; blocked by position source and MAP-8.
+- [ ] MAP-11: Build fs-module-route for routing: profiles as data, one engine behind a trait as a connection source, GTFS format package for transit; offline routing last; blocked by MAP-1.
+
+### Mandatory parts of every program (3)
+- [ ] Add the data program (spreadsheet) to the connection inventory and program list; do not build it now.
+- [ ] Write the addenda to 10 ADRs (0097, 0086, 0096, 0098, 0099, 0100, 0061, 0024, 0101, default_data_dir) and E8 "facet = frontend".
+
+### New programs (composed of modules)
+- [ ] Re-scope the marketplace as a frontend program over resource data, technology secondary; realign ADR 0075/0087 with the user first.
+- [ ] Add an ADR 0104 addendum: a row's owner is a person or a group, and the planning server driver uses one store per instance.
+- [ ] Write the ADR 0104 addendum on owner (person or group) and one store per instance, together with the vault owner-group point.
+- [ ] For each reference app, write two checklists (module and frontend) covering components, theme, menus with right-click, animation, sound and states, plus a comparison sheet.
+- [ ] Clean up the documentation to the agreed target structure, update README links to the new organisation, and review about 4400 pages.
+
+### Programs (6)
+- [ ] Rename the old `decisions_v1` references in ADR 0087 to the contract name `decisions`, per the naming rule of ADR 0045.
+- [ ] After V1: build the fs-invoices program (invoices and evaluations), first international, then national standards.
+
+### Rules and decisions of 27.11. (8a)
+- [ ] Publish feature checklists: each program's list from its features file is the single source, shown in README and help, generated not duplicated.
+- [ ] Build fs-lib-proxy (transfer resolution by LQFB rules) and fs-lib-sortition (adapter around the `sortition` crate, experimental, not audited); start with k-of-n selection without quotas.
+- [ ] Decide: approve or revert the second ADR 0076 wording change ('decision 8' to 'E8'), and review points S3 (MPL/EPL group in coding.md §4a) and S4 (UCUM).
+- [ ] Add the lint-table check to coding.md §8 (non_exhaustive, line 117), which is missing (review point S9).
+- [ ] Build channel K2 as port `call` in fs-plugin-livekit, with the key only from a vault lease (depends on TS-1); no egress or ingress.
+- [ ] Build channel K3 as fs-lib-call-media inside the media runner, with microphone and camera permission behind ScreenPermit, and Windows CI in the same work package.
+- [ ] Read the LiveKit self-hosting and media E2EE docs, the webrtc-sys and libwebrtc build question, and Element Call linking docs, and note the facts.
+- [ ] Correct the IoT facts file: CSA address, connectedhomeip and mqttbytes licences, TD 2.0 and WoT 1.1 status, and SenML RFC 8428.
+- [ ] Read the CSA terms behind 'I Agree' (Matter/Zigbee spec), the SAREF licence, the SenML wording, and Home Assistant entity-domain and automation-mode docs.
+- [ ] Decide with legal review: GStreamer runner licensing, codec patents (AV1, H.264), GPL plugins, VST3 SDK and MIDI 2.0; agents do not decide these.
+- [ ] Read the Kdenlive and Mixxx manuals and the RTMP 1.0 specification, and fill the gaps in the media-plan facts file.
+- [ ] Check ArtCraft's closed formats (AEP, FLA, INDD, DWG, CDR, Affinity, Figma), codec patents and licences with legal review before any takeover.
+- [ ] Write a new ADR on the description and runners (compute tasks, browser as runner); addenda 0094 and 0105 have landed, the own ADR was left out on purpose.
+- [ ] Build the format packages: each import or export becomes a loadable `fs-format-<name>` package that explains file types, targets and losses.
+- [ ] Propose a table of repo to controller based on the current pipelines, then record it in CONTROLLER-RULES.md.
+- [ ] Decide whether HarmonyOS becomes a further operating system target; it would mean one more adapter set (windows, files, packages).
+- [ ] Add the manifest sentence that we measure how the server is doing, never what people do, and name the feature HEALTH, not telemetry.
+- [ ] Check, unproven so far, whether GitHub redirects survive the repo rename for cargo git dependencies, whether a deb is built, and how often v0.0.14 is installed.
+- [ ] Decide whether one content is shown in many arrangements (document, presentation, table, drawing), split into content, arrangement and layout layers.
+- [ ] Build the presentation first as a sequence of references to what exists, free slides later; for IoT, finished devices and energy first, then self-built ESP/MQTT.
+- [ ] Write the cut for content, arrangement and layout (projection pattern) against draw, data and documents, after market step M1; read-only, 60 minutes.
+
+### Scaffold and blueprint (2)
+- [ ] Use the name `fs-module-workflow` in the ADR 0107 draft; start W-0 and W-2 only after the answer to question 68 (YAML exception).
+- [ ] Write two ADRs: "Program without build" and "Module resolution and signature" (Sigstore from CI).
+- [ ] Decide: how fs-update connects to the one host (ADR 0105, open point 9).
+- [ ] Make the update hook check the exit code, not only the probation time, and read a crash marker at next start.
+- [ ] Write an ADR: any process under a person's uid counts as that person; `mcp --as <name>` never takes the actor from argv.
+- [ ] Clean up the ADR citations after a quote check (G4), e.g. 0069 default setting, 0094/0097 fs-starter location, 0062 vs 0068 packages in git.
+- [ ] Write the ADR "Standard for components" (draft in ENTSCHEID-zeichnen §7) in fs-documentation.
+- [ ] Apply the review changes to the settings-server ADR addenda in fs-documentation, including the 0100 note and a clearer "no longer applies" sentence.
+- [ ] Map each open-features section to its program (read only, with line evidence) as the first tag step.
+- [ ] Order the work: installer and catalog visible first (INST-7 to INST-10), then update (UPD chain), then session, help and MCP; Windows after Linux.
+- [ ] Land the 0.N.x version-scheme docs from branch `unreviewed/versionen-statt-pins` in fs-documentation, for all libraries; tick only after landing.
+- [ ] Keep the paper cuts S1 (local database to server reconciliation) and S2 (saga in a workflow run) as design only; no code yet.
+- [ ] Write the ADR proposal "program = bundle, base contracts, pattern rule" after stage 1, for the user to accept.
+- [ ] Add the note "superseded by ADR 0104 E2/E3" to section D of the program-as-bundle review note.
+- [ ] Decide: whether programs become one host bundle (no repo, binary or client each); for now keep one scaffold and forms per program.
+
+### Up front (8e, 02.12.)
+- [ ] Raise the MSRV floor from 1.89 to 1.95 in one step for all repos, after R-7 and before GT-3; align fs-packages-engine gix with fs-git.
+- [ ] CV-13: Make the 3D catalog choose the component, not the module (fs-kernel-scene-stage, interfaces 0.7.0).
+- [ ] Finish MK-1 `fs-kernel-rights`: full Opus security review, Cargo.lock, push and land after rpc 0.6.0; decide the owner-change question before MK-10.
+- [ ] Build `fs-format-xliff` (XLIFF 2.x) after TA-0 and TA-6 as an Opus-reviewed line; also TA-11 forms and diff component after TA-3 and TA-9.
+- [ ] TA-7 first step: check `bilingua-xliff` 0.10 and `xliff2` 0.0.17 against XLIFF 2 and the OASIS examples, reading and writing, before any own fs-lib-xliff.
