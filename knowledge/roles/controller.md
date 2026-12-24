@@ -2,13 +2,15 @@
 type: Role
 title: "Controller"
 description: "A Sonnet session that owns a lane or pipeline: builds, cuts and distributes work packages, starts helpers and reports upward."
-status: draft
+status: stable
 sources:
-  - resource: "CLAUDE.md#13"
+  - resource: "CLAUDE-3-process.md#6"
+verified:
+  - {by: "process:c8-okf-pointer-check", at: "2026-12-24T15:30:00Z"}
 ---
 
 # Controller
 
 A Sonnet session that owns a lane or pipeline: builds, cuts and distributes work packages, starts helpers and reports upward.
 
-See `CLAUDE.md` section 13 for the rule; this page only names the role.
+See `CLAUDE-3-process.md` section 6 for the rule; this page only names the role.

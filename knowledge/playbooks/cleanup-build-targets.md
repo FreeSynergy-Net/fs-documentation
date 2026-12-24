@@ -4,18 +4,18 @@ title: "Cleaning up build folders, branches and docs"
 description: "The cleaner for throw-away build targets (cleanup-targets, modes dry-run, apply, worktree, auto), what it covers, and its two sibling cleaners."
 status: draft
 sources:
-  - resource: https://github.com/FreeSynergy-Net/fs-tool-release/blob/8eff63f1/workflows/cleanup-targets.yaml
-  - resource: https://github.com/FreeSynergy-Net/fs-tool-release/blob/8eff63f1/data/cleanup-targets.toml
-  - resource: https://github.com/FreeSynergy-Net/fs-tool-release/blob/main/workflows/branches-cleanup.yaml
-  - resource: https://github.com/FreeSynergy-Net/fs-tool-release/blob/main/workflows/docs-cleanup.yaml
-x-verified-scope: "read from fs-tool-release main 8eff63f1 (workflow header and data/cleanup-targets.toml); the interim script is kept outside git and was not re-read here; the delete totals come from the strategy report of 15.12.2026"
+  - resource: https://github.com/FreeSynergy-Net/fs-tool-release/blob/840eba7e/workflows/cleanup-targets.toml
+  - resource: https://github.com/FreeSynergy-Net/fs-tool-release/blob/840eba7e/data/cleanup-targets.toml
+  - resource: https://github.com/FreeSynergy-Net/fs-tool-release/blob/main/workflows/branches-cleanup.toml
+  - resource: https://github.com/FreeSynergy-Net/fs-tool-release/blob/main/workflows/docs-cleanup.toml
+x-verified-scope: "read from fs-tool-release main 840eba7e (workflow header and data/cleanup-targets.toml); the interim script is kept outside git and was not re-read here; the delete totals come from the strategy report of 15.12.2026"
 ---
 
 # Cleaning up build folders, branches and docs
 
 ## The build-target cleaner
 
-Workflow `cleanup-targets` (release line 0.0.18, fs-tool-release main 8eff63f1) removes the throw-away cargo `target` folders of finished runs. Since 15.12.2026 it covers EVERY cargo target folder on the machine, not only the shared build root:
+Workflow `cleanup-targets` (release line 0.0.18, fs-tool-release main 840eba7e) removes the throw-away cargo `target` folders of finished runs. Since 15.12.2026 it covers EVERY cargo target folder on the machine, not only the shared build root:
 
 - **Found by marker:** the topmost folder under the project folder of the machine (same disk only) that holds a `CACHEDIR.TAG` saying "created by cargo".
 - **Found by name:** a folder named like a target folder (data `target_names`, default `target`, `target-*`, `target[0-9]*`) that also has a cargo-like layout (`debug`, `release` or `.rustc_info.json`).
