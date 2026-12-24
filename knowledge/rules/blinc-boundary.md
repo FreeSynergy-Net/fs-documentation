@@ -27,3 +27,5 @@ Blinc, the GUI framework under [fs-kernel-components](../repos/fs-kernel-compone
 - It ends when Blinc is published; then the git-tag links are replaced by registry pins. The card is in the starter's `CHECKLIST.md`: "Blinc boundary: remove the git-tag links" (on the release branch, not on `main`). The forms card for `fs-forms-bind` (registry once `fs-components-commands` comes from the registry) is on forms `main`.
 
 Written with the help of an AI assistant (Claude).
+
+Exception text no longer in the rule files, decision open (keep, deprecate or reword: asked of pair 1, with the page three-roles).
