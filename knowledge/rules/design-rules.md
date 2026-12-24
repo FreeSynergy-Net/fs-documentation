@@ -21,4 +21,6 @@ The 15 rules, by their number in `CLAUDE-2-design.md` (titles only; the text is 
 5. Section 5, Our tools only; small tools (no page of its own yet).
 6. Section 6, Extraction by responsibility (no page of its own yet).
 
+The words these rules rest on (object, module, program, gate, workflow) are in [the definitions](../concepts/model-definitions.md), in the user's own sentences.
+
 The rules themselves stand only in `CLAUDE-2-design.md` sections 1 to 6. This page is a pointer and never a copy; if they ever differ, `CLAUDE-2-design.md` is right.

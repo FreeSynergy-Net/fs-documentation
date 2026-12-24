@@ -4,6 +4,7 @@ Data, not code: this is the list of `type` values and where their pages live (cu
 
 | folder | `type` | authored / generated |
 |---|---|---|
+| `concepts/` | Concept | authored; the user's own definitions in his words, then a plain restatement; the rules that follow stay in the rule files |
 | `rules/` | Rule | authored; points to a section of CLAUDE.md, never copies it |
 | `decisions/` | Decision | authored; the decision in our words, no internal question numbers, no private chat words |
 | `patterns/` | Pattern | authored; the catalog of `conventions/coding.md` section 2 |
