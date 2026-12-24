@@ -44,6 +44,27 @@ A workflow is the bus that carries information to an upper position. Information
 ## 7. No tools, no libraries in the end
 Modules are the tools. A library is an interim place only: it names its future home (the kernel, the frame all programs share, or a named module) and moves there step by step with its users, and it retires at a count of 0. A new library is not started without a named home.
 
+## The word "tool"
+On 18.11.2026 "our own tools" meant our own programs for working (a code editor and the like). Today "no tools" means there are no `fs-tool-*` repositories: modules are the tools. Read the word in that sense once and it does not flip.
+
+## Derived, not his words
+Everything above this line is the user's definition. The lines below are what follows from it and from today's rulings, written so that nothing the definition leaves open is read differently by two people. They are ours and the user's words win if they differ.
+
+1. Kernel: the small compiled floor at the bottom: the door with its guard step, the floor of types and names, the OS contract and the object host. It depends on nothing above it.
+2. Scaffold: the shared frame every program and module is drawn and started in (the starter, the display, the forms runtime, the components). It sits beside the kernel, below the modules, and is used without being named.
+3. Frontend: a description (forms, layout, choice of theme) over components, like a program; it has no code.
+4. Component: scaffold code that shows one kind of form part.
+5. Engine: the drawing backend under the scaffold behind the host bridge, exchangeable; contracts name no engine type.
+6. Theme, icon set, sound, font: data sets stacked by the person's choice; no code.
+7. Format: a module of the format family (reads and writes one file format, installable, pluggable); the shape of its description and its filter is an object kind in the kernel and the filter is data.
+8. Service, daemon, a program without a window: the process of a module is its service; a "server program" is a program whose modules run without a window; there is no third kind.
+9. State: lasting state is objects in the owning module's store (the database); short-lived state (a session, an aggregate held for a moment) lives in the module's process and is never the truth.
+10. Talking to the outside (network, files, other servers, AI providers): only modules do it, through connection modules and the door; the code of an object kind does no input or output; a program never does.
+11. How an object gets its checker: the code of a kind is signed and ships with the kernel (floor kinds) or with its owning module; the host registers it at install from the signed catalog, and an object of a kind with no installed checker is refused on write.
+12. Actors (persons, AIs, bots): not a layer; they act at the door and the guards decide per actor; an AI is its own marked actor, never acting in a person's name.
+13. Data ownership: every kind has exactly one owning module; others read through the door.
+14. Events: an event is what starts a workflow (a change of an object, a time, an outside signal); it names its actor and carries data, never rights.
+
 ## Where this is used
 - [Design rules](../rules/design-rules.md): the rules that follow, in `CLAUDE-2-design.md`.
 - [Programs have zero own code](../rules/programs-zero-code.md).
