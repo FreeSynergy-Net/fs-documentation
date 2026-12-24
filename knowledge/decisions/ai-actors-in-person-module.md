@@ -1,7 +1,7 @@
 ---
 type: Decision
 title: "AI actors live in the person module as separate sections"
-description: "On the 0.7.0 line (not tagged) the person module adds AI actors to the person module: five holder-only commands and a settings record per AI, without secrets."
+description: "In the tag v0.8.0 the person module adds AI actors to the person module: five holder-only commands and a settings record per AI, without secrets."
 status: draft
 x-decided: 2026-12-14
 sources:
@@ -17,4 +17,6 @@ sources:
 - AI lives in the person and group modules as separate sections.
 - State (14.12.2026): `me.create` takes an optional `name` and makes the first profile of "me"; the module forms `ai-settings@1.0.0` and `ai-choices@1.0.0` are shown for one AI actor (holder-only commands); the shared facts text sits in one place. Not landed yet: a layout key per command in fs-kernel-forms.
 
-Written by the bundle owner from the notes of the controller that built it, 14.12.2026; not yet checked against the code on origin.
+State (24.12.2026): the crate `fs-person-ai` and the five commands are on `main` and in the tag `v0.8.0` of `fs-module-person` (CHANGELOG 0.7.0 and 0.8.0 entries; workspace 0.9.0 on main), no longer on `next/0.7.0`.
+
+Written by the bundle owner from the notes of the controller that built it, 14.12.2026; the State paragraph below was checked on 24.12.2026 against the CHANGELOG, the crate list and the tag v0.8.0 of `fs-module-person` at origin/main 9bef5ee; the rest was not re-checked.
