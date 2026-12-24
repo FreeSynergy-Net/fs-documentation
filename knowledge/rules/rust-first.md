@@ -2,10 +2,12 @@
 type: Rule
 title: "Rust first"
 description: "Programs, modules and libraries are Rust; a recurring job is a workflow over module commands; small tools only as short callers."
-status: draft
+status: stable
 sources:
   - resource: "CLAUDE-2-design.md#1"
 x-claude-md-section: "CLAUDE-2-design.md section 1"
+verified:
+  - {by: "process:c8-okf-pointer-check", at: "2026-12-24T14:30:00Z"}
 ---
 
 # Rust first

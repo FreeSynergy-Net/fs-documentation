@@ -2,10 +2,12 @@
 type: Rule
 title: "A rename moves the thing and fixes every reference"
 description: "German names are renamed when a session touches them; a rename fixes every reference in the same go, and no compatibility symlink or old name stays."
-status: draft
+status: stable
 sources:
   - resource: "CLAUDE.md#1"
 x-claude-md-section: "CLAUDE.md section 1"
+verified:
+  - {by: "process:c8-okf-pointer-check", at: "2026-12-24T14:30:00Z"}
 ---
 
 # A rename moves the thing and fixes every reference

@@ -2,11 +2,13 @@
 type: Rule
 title: "Everything is an object"
 description: "Everything we build is an object; special needs are an extension, never an if/else branch; the same object is reused everywhere."
-status: draft
+status: stable
 sources:
   - resource: "CLAUDE-2-design.md#2"
   - resource: "ideas/PLAN-2026-12-21.md section 1 point 9 (internal, not linked)"
 x-claude-md-section: "CLAUDE-2-design.md section 2"
+verified:
+  - {by: "process:c8-okf-pointer-check", at: "2026-12-24T14:30:00Z"}
 ---
 
 # Everything is an object

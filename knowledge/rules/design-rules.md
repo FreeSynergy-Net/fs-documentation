@@ -2,10 +2,12 @@
 type: Rule
 title: "Design rules"
 description: "The 15 design rules and the six sections they sit in: Rust first, pattern and trait and objects, define once and data not code, contract first with no shims, our tools only, extraction by responsibility."
-status: draft
+status: stable
 sources:
   - resource: "CLAUDE-2-design.md#1"
 x-claude-md-section: "CLAUDE-2-design.md section 1 to 6"
+verified:
+  - {by: "process:c8-okf-pointer-check", at: "2026-12-24T14:30:00Z"}
 ---
 
 # Design rules

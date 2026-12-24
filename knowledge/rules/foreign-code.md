@@ -2,10 +2,12 @@
 type: Rule
 title: "Foreign code: never rebuild, always follow upstream"
 description: "Foreign code is never changed or forked; changes stay in wrappers, adapters and settings in our own crates."
-status: draft
+status: stable
 sources:
   - resource: "CLAUDE.md#5"
 x-claude-md-section: "CLAUDE.md section 5"
+verified:
+  - {by: "process:c8-okf-pointer-check", at: "2026-12-24T14:30:00Z"}
 ---
 
 # Foreign code: never rebuild, always follow upstream

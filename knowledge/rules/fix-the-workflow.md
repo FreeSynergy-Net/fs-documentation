@@ -2,10 +2,12 @@
 type: Rule
 title: "When something fails, fix the workflow"
 description: "A failure is closed by improving the workflow (a step or a check) and running it again, not by working around it."
-status: draft
+status: stable
 sources:
   - resource: "CLAUDE-3-process.md#1"
 x-claude-md-section: "CLAUDE-3-process.md section 1"
+verified:
+  - {by: "process:c8-okf-pointer-check", at: "2026-12-24T14:30:00Z"}
 ---
 
 # When something fails, fix the workflow

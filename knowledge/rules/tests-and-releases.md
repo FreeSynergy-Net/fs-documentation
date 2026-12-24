@@ -2,10 +2,12 @@
 type: Rule
 title: "Tests and releases"
 description: "Only `cargo check` during work, one test run per finished module, releases only by CI from a tag, Windows always on."
-status: draft
+status: stable
 sources:
   - resource: "CLAUDE-3-process.md#3"
 x-claude-md-section: "CLAUDE-3-process.md section 3"
+verified:
+  - {by: "process:c8-okf-pointer-check", at: "2026-12-24T14:30:00Z"}
 ---
 
 # Tests and releases

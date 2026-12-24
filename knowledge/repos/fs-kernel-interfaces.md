@@ -9,6 +9,8 @@ sources:
   - resource: https://github.com/FreeSynergy-Net/fs-kernel-interfaces/blob/6277811e/README.md
   - resource: https://github.com/FreeSynergy-Net/fs-kernel-interfaces/blob/6277811e/CHANGELOG.md
 generated: {by: "process:c8-okf-kernel-pages", at: "2026-12-24T13:00:00Z"}
+verified:
+  - {by: "process:c8-okf-measured-at-origin", at: "2026-12-24T14:30:00Z"}
 ---
 
 # fs-kernel-interfaces

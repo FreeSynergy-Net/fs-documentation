@@ -2,10 +2,12 @@
 type: Rule
 title: "The user's principles"
 description: "Use what exists, standards first, one standard one module one source of truth, inside always ActivityStreams 2, never lie."
-status: draft
+status: stable
 sources:
   - resource: "CLAUDE-2-design.md#1"
 x-claude-md-section: "CLAUDE-2-design.md section 1"
+verified:
+  - {by: "process:c8-okf-pointer-check", at: "2026-12-24T14:30:00Z"}
 ---
 
 # The user's principles

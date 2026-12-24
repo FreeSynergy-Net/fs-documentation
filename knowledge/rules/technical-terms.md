@@ -2,10 +2,12 @@
 type: Rule
 title: "Technical terms stay English"
 description: "Terms such as worker, reviewer, branch, release, module are never translated; a new term is explained once."
-status: draft
+status: stable
 sources:
   - resource: "CLAUDE.md#1"
 x-claude-md-section: "CLAUDE.md section 1"
+verified:
+  - {by: "process:c8-okf-pointer-check", at: "2026-12-24T14:30:00Z"}
 ---
 
 # Technical terms stay English

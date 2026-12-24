@@ -2,10 +2,12 @@
 type: Rule
 title: "Develop against local states"
 description: "During work dependencies point to local heads of neighbour repos; tagging happens only at the bundled release."
-status: draft
+status: stable
 sources:
   - resource: "CLAUDE-3-process.md#3"
 x-claude-md-section: "CLAUDE-3-process.md section 3"
+verified:
+  - {by: "process:c8-okf-pointer-check", at: "2026-12-24T14:30:00Z"}
 ---
 
 # Develop against local states
