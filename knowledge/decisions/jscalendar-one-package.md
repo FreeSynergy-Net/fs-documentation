@@ -14,6 +14,7 @@ sources:
 - It belongs to batch B8 (chain kernels) of the crate rename run. The map row is a data edit; the test data of the rename self-tests changes in the same commit.
 - The rename follows the rename run: a breaking release of the owning repo, consumers move in the same wave, no pointer crate. The interfaces 0.8.0 line moves `fs-jscalendar` from 0.1 to 0.2 (in fs-events and fs-module).
 - Name rule: the format family is `fs-format-*` (compare `fs-format-gltf-draco`).
+- State (24.12.2026, checked against the org repo list and the repo at origin/main): the rename has NOT happened yet; the repo is still `fs-lib-jscalendar`, version 0.2.1, newest tag `v0.2.1`, and no repo `fs-format-jscalendar` exists.
 
 Sources: `ideas/CUT-rename-run-plan.md` (batch B8) and `ideas/CUT-format-directory.md` (internal cuts, not linked).
 
