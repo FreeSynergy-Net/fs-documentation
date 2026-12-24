@@ -5,7 +5,6 @@ description: "Every idea is built from data, an operator that answers yes / no /
 status: draft
 sources:
   - resource: "conventions/coding.md#2b"
-x-claude-md-section: "conventions/coding.md 2b"
 ---
 
 # Three roles: data, operator, workflow

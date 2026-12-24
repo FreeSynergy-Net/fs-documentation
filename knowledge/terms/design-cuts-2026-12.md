@@ -4,7 +4,7 @@ title: "Design cuts of December 2026"
 description: "List of the design cuts written in December 2026 (what each one decides, in one line); the cut files are internal working notes."
 status: draft
 sources:
-  - resource: "CLAUDE.md#7a"
+  - resource: "CLAUDE-2-design.md#1"
 ---
 
 # Design cuts of December 2026

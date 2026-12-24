@@ -6,7 +6,6 @@ status: draft
 sources:
   - resource: "user rule 21.12.2026"
   - resource: https://github.com/FreeSynergy-Net/fs-kernel-types/blob/main/CHANGELOG.md
-x-claude-md-section: "none (user rule 21.12.2026)"
 ---
 
 # Synonym

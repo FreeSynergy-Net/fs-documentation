@@ -5,7 +5,7 @@ description: "The small values every module used to write for itself, now ONE ea
 status: draft
 sources:
   - resource: https://github.com/FreeSynergy-Net/fs-kernel-types/blob/main/CHANGELOG.md
-  - resource: "CLAUDE.md#7a"
+  - resource: "CLAUDE-2-design.md#3"
 ---
 
 # Shared small values

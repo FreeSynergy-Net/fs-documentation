@@ -4,8 +4,8 @@ title: "Profile"
 description: "One word for a named value set with an optional template: person profile, permit profile, settings profile; one base kind, the sorts extend it."
 status: draft
 sources:
-  - resource: "CLAUDE.md#7a"
-x-claude-md-section: "7a.11"
+  - resource: "CLAUDE-2-design.md#3"
+x-claude-md-section: "CLAUDE-2-design.md section 3, rule 11"
 ---
 
 # Profile

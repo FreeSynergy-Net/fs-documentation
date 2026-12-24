@@ -11,7 +11,7 @@ sources:
 
 - **Stage 1, repository names:** done. Repositories carry the family words (`fs-kernel-*`, `fs-lib-*`, `fs-module-*`, `fs-tool-*`, program names without a prefix word).
 - **Stage 2, crate names:** the crates follow the family words, for example `fs-types` becomes `fs-kernel-types` and `fs-interfaces` becomes `fs-kernel-interfaces`. The pairs are listed in [Rename map 0.7.0](rename-map-0-7-0.md).
-- **No pointer crates (CLAUDE.md §7a.13, 23.12.2026):** a published name is renamed only at a BREAKING version of the owning repo; the old name is not kept as a pointer or re-export, and every consumer moves in the same wave through the pin-round workflow. Crates that were never published are renamed in place. Existing pointers are deleted at the next breaking release of their repo. See [Rename run](../decisions/rename-run.md).
+- **No pointer crates (CLAUDE-2-design.md section 4, rule 13, 23.12.2026):** a published name is renamed only at a BREAKING version of the owning repo; the old name is not kept as a pointer or re-export, and every consumer moves in the same wave through the pin-round workflow. Crates that were never published are renamed in place. Existing pointers are deleted at the next breaking release of their repo. See [Rename run](../decisions/rename-run.md).
 - **Rules of the run:** binaries keep their names; history (changelogs, released docs) is never rewritten; the list of old users may only get shorter.
 - **New code** uses the new names at once; a module written before the wave lists every crate by new and old name in its change report.
 

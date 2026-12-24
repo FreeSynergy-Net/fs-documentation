@@ -1,7 +1,7 @@
 ---
 okf_version: "0.3"
 title: FreeSynergy knowledge bundle
-description: What sessions (people and AI) need to know about FreeSynergy, one page per concept. Rules stay in CLAUDE.md; this bundle points to them.
+description: What sessions (people and AI) need to know about FreeSynergy, one page per concept. Rules stay in CLAUDE.md, CLAUDE-2-design.md and CLAUDE-3-process.md; this bundle points to them.
 license: MIT OR Apache-2.0
 ---
 
@@ -11,7 +11,7 @@ One page per concept (OKF v0.3). Authored pages are written by the session that 
 
 State: first seed (14.12.2026). Only the folders below exist so far; the others are created with their first page.
 
-- [rules/](rules/index.md) — pointers to sections of CLAUDE.md (authored).
+- [rules/](rules/index.md) — pointers to the sections of the three rule files (authored).
 - [roles/](roles/index.md) — the six session roles (authored).
 - [playbooks/](playbooks/index.md) — how to do one task (authored).
 - [decisions/](decisions/index.md) — what was decided, in our words (authored).
