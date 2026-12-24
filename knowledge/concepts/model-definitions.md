@@ -2,9 +2,11 @@
 type: Concept
 title: "Object, module, program, gate, workflow: the definitions"
 description: "The user's own definitions of the building blocks, in his words first and a plain restatement after each: object, module, program, the direction top to down, operator as gate, workflow as bus, no tools and no libraries in the end."
-status: draft
+status: stable
 sources:
   - resource: "the user's own words of 24.12.2026, relayed by the strategy session"
+verified:
+  - {by: "process:c8-quotes-checked-by-advisor1", at: "2026-12-24T15:00:00Z"}
 ---
 
 # Object, module, program, gate, workflow: the definitions
@@ -25,7 +27,7 @@ On tools and libraries (the same day):
 An object is a thing a module works with: a weight, a physical value (liter, length), a datatype, a coordinate, a picture. It has no process of its own, but it has data that can be stored. It is the next smaller unit after a module. Code that an object kind needs (a checker, an operator kind) runs inside the process of whoever uses it: the kernel or the module that owns the kind.
 
 ## 2. Module
-A module is a bundle of objects, or objects that extend the functions of other objects. A module has its own process and is installed on its own.
+A module is a bundle of objects, or objects that extend their functions (the user's words; whose functions is left open). A module has its own process and is installed on its own.
 
 ## 3. Program
 A program is a bundle of modules. A program has zero code of its own: it is only descriptions, manifest, texts, icons, sample data and packaging (see [programs have zero own code](../rules/programs-zero-code.md)).
