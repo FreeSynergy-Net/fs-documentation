@@ -23,3 +23,4 @@ Authored pages: what was decided, in our words, with the repos it concerns. Stat
 - [Rename run: a rename is a breaking release](rename-run.md) - consumers move in the same wave; no pointer crates (`CLAUDE-2-design.md` section 4, rule 13).
 - [fs-lib-jscalendar becomes fs-format-jscalendar](jscalendar-one-package.md) - one package under the format name, part of the rename run (batch B8).
 - [vault: typed secrets for a module, and the prompt the service runs](vault-typed-secret-and-prompt.md) - A typed secret waits in the vault only, bound to door and command, claimed once; the vault service runs its own pinentry process and ends it at the deadline.
+- [Kernel diet and the three waves](kernel-diet-and-waves.md) - the kernel is mechanism only; kernel, format and display waves first; the type roots move in their own breaking release after them.

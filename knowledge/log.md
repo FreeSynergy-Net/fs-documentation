@@ -47,3 +47,4 @@
 - Round 15 (rule 6a): nine Decision pages of 22.12.2026 (shared object words, actor graph, media content, module kit, sheet-only module start, public reach and landing route, rename run, jscalendar); release-state term; rename-wave section for the STRATEGIE-START rename.
 - Round 15 (rule 6a, C9): term page shared-values (types release 0.2.1); design-cuts list line.
 - Round 16 (rule 6a, C4): decision vault-typed-secret-and-prompt (typed secret contract, own pinentry session and its ending).
+- Round 17 (rule 6a, C8): decision kernel-diet-and-waves (draft; decided in principle, nothing moved yet).
