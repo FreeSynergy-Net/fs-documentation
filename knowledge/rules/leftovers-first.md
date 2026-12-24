@@ -7,7 +7,7 @@ sources:
   - resource: "CLAUDE.md#7"
 x-claude-md-section: "CLAUDE.md section 7"
 verified:
-  - {by: "process:c8-okf-pointer-check", at: "2026-12-24T14:30:00Z"}
+  - {by: "process:c8-okf-pointer-check", at: "2026-12-24T13:52:36Z"}
 ---
 
 # Before anything new: leftovers first

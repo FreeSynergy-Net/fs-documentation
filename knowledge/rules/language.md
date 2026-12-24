@@ -7,7 +7,7 @@ sources:
   - resource: "CLAUDE.md#1"
 x-claude-md-section: "CLAUDE.md section 1"
 verified:
-  - {by: "process:c8-okf-pointer-check", at: "2026-12-24T14:30:00Z"}
+  - {by: "process:c8-okf-pointer-check", at: "2026-12-24T13:52:36Z"}
 ---
 
 # Language: English, always

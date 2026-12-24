@@ -6,7 +6,7 @@ status: stable
 sources:
   - resource: "the user's own words of 24.12.2026, relayed by the strategy session"
 verified:
-  - {by: "process:c8-quotes-checked-by-advisor1", at: "2026-12-24T15:00:00Z"}
+  - {by: "process:c8-quotes-checked-by-advisor1", at: "2026-12-24T14:17:43Z"}
 ---
 
 # Object, module, program, gate, workflow: the definitions

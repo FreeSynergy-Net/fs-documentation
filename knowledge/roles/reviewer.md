@@ -6,7 +6,7 @@ status: stable
 sources:
   - resource: "CLAUDE-3-process.md#6"
 verified:
-  - {by: "process:c8-okf-pointer-check", at: "2026-12-24T15:30:00Z"}
+  - {by: "process:c8-okf-pointer-check", at: "2026-12-24T14:23:49Z"}
 ---
 
 # Reviewer

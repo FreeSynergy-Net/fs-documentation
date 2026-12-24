@@ -7,7 +7,7 @@ sources:
   - resource: https://github.com/FreeSynergy-Net/fs-kernel-types/blob/main/CHANGELOG.md
   - resource: "CLAUDE-2-design.md#3"
 verified:
-  - {by: "process:c8-okf-checked-at-origin", at: "2026-12-24T16:00:00Z"}
+  - {by: "process:c8-okf-checked-at-origin", at: "2026-12-24T14:24:10Z"}
 ---
 
 # Shared small values

@@ -8,9 +8,9 @@ tags: [object-host, kernel, kinds]
 sources:
   - resource: https://github.com/FreeSynergy-Net/fs-kernel-object-host/blob/b8c2fd7/README.md
   - resource: https://github.com/FreeSynergy-Net/fs-kernel-object-host/blob/b8c2fd7/CHANGELOG.md
-generated: {by: "process:c8-okf-kernel-pages", at: "2026-12-24T13:00:00Z"}
+generated: {by: "process:c8-okf-kernel-pages", at: "2026-12-24T13:43:04Z"}
 verified:
-  - {by: "process:c8-okf-measured-at-origin", at: "2026-12-24T14:30:00Z"}
+  - {by: "process:c8-okf-measured-at-origin", at: "2026-12-24T13:52:36Z"}
 ---
 
 # fs-kernel-object-host
