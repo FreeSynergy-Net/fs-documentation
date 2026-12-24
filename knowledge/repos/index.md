@@ -32,16 +32,20 @@
 - [fs-module-document](fs-module-document.md) - Module document: documents and pages as AS2 objects; module, store and service, v0.0.1 released.
 - [fs-module-drawing](fs-module-drawing.md) - Module drawing: Drawing kind, shapes, store, service and SVG format on main; tag-prep branches not landed, no tag.
 - [fs-module-files](fs-module-files.md) - Module files: folders, rename, trash and restore through a storage provider; first slice on main.
+- [fs-module-group](fs-module-group.md) - The module group: groups of people and their memberships as the one source of truth; workspace 0.4.1, no tag yet.
 - [fs-module-log](fs-module-log.md) - Planned module: errors and events stored as log entries with a seen mark and retention as settings; idea and checklist only.
 - [fs-module-map](fs-module-map.md) - Module map: saved maps with layers as objects and offline regions with states as objects; slices MP-1 to MP-3 on main, no tag.
 - [fs-module-movie](fs-module-movie.md) - Module movie: Movie and Credit kinds with person references; first read-only slice, working version, lightly tested.
 - [fs-module-observance](fs-module-observance.md) - Module for holidays, feasts, rest times and food rules by region and tradition; nothing built yet.
+- [fs-module-person](fs-module-person.md) - The module person: the one person of an installation (anchor and JSContact profiles) as a service; workspace 0.9.0, tag v0.8.0.
 - [fs-module-picture](fs-module-picture.md) - Module picture: Photograph and Painting with image records; tag prep on main, tag gate K1 on an unlanded branch, no tag.
 - [fs-module-recipe](fs-module-recipe.md) - Recipes with ingredient lines and exact scaling of servings; slice R1 on main, v0.0.1 released.
 - [fs-module-resource](fs-module-resource.md) - Module resource: the one stock authority with the port Stock (hold, release, held, sweep); service crate on main, no tag.
 - [fs-module-rest](fs-module-rest.md) - Module rest: break reminders from active time on the device; idea and open items, no code yet.
+- [fs-module-setting](fs-module-setting.md) - The module setting: settings and profiles of one person in the database, served under the contract settings; tag v0.12.0.
 - [fs-module-survey](fs-module-survey.md) - Module survey: typed tables, eight question kinds, ballot box; on main with a dev patch, no tag; tag prep not landed.
 - [fs-module-table](fs-module-table.md) - Module table: records of person-defined kinds with typed fields; service slice on main, store and packaging open.
+- [fs-module-vault](fs-module-vault.md) - The module vault: a personal store for secrets as a service, values only to doors the person agreed to, audit log first; 0.0.2.
 - [fs-module-weather](fs-module-weather.md) - Module for weather facts at coarsened places and times; nothing built yet.
 - [fs-module-workflow](fs-module-workflow.md) - Workflow module: workflows and steps as objects, read-only slice over Serverless Workflow files.
 - [fs-movies](fs-movies.md) - Movies program: a movie catalog as import and export in open standards; test program, description only.
