@@ -9,8 +9,12 @@
 - [fs-frontend-builder](fs-frontend-builder.md) - Program to build your own frontends from modules and blocks; data only, nothing built yet.
 - [fs-kernel-components](fs-kernel-components.md) - Shared UI components on Blinc; 0.8.1 tagged, only eight Blinc-free crates go to the registry (Blinc boundary).
 - [fs-kernel-forms](fs-kernel-forms.md) - Forms: declarative frontend descriptions, the runner and the survey engine; 0.11.0 tagged, no crate in the registry (Blinc boundary).
+- [fs-kernel-interfaces](fs-kernel-interfaces.md) - The contracts everything agrees on: one crate and one version per contract (OS, module, events, storage, guard ...); fs-kernel-os 0.9.0 tagged.
+- [fs-kernel-object-host](fs-kernel-object-host.md) - The one host that serves any object kind described as data: create, edit, delete, restore and list written once; v0.5.1 tagged.
 - [fs-kernel-objects](fs-kernel-objects.md) - The object store every program embeds: objects, activity log with undo and the command key of a unit; 0.5.0 on fs-types 0.2.
+- [fs-kernel-rpc](fs-kernel-rpc.md) - The runtime of the one way programs talk to each other: the door fs-rpc 0.17.0 and eight shared crates (way, rights, service kit and shell, trusted path).
 - [fs-kernel-starter](fs-kernel-starter.md) - Starter host that opens a program from its blueprint package without compiling it; 0.7.0 release branch not landed, Blinc boundary known gap.
+- [fs-kernel-types](fs-kernel-types.md) - The small exact values every program shares (e-mail, phone, name, place, date, language ...), their wire schema and zone type; 0.2.6 tagged.
 - [fs-lib-calendar-systems](fs-lib-calendar-systems.md) - Library converting days between calendar systems over ICU4X and computing Western and Orthodox Easter; first slice on main, no tag.
 - [fs-lib-delivery](fs-lib-delivery.md) - Library for outside sources and what they allow and the rules of a remote request; 0.0.1 tagged (d65a2f78) and served.
 - [fs-lib-document](fs-lib-document.md) - Library: one text model from Markdown to HTML and to a static website, in three crates.
