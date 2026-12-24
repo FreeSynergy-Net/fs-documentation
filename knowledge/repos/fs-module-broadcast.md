@@ -40,6 +40,6 @@ MIT OR Apache-2.0 (`Cargo.toml`); both licence files at the top level.
 
 A new card on `main` (15.12.2026), verbatim:
 
-- [ ] After CN-1: a platform channel or mailing list as a broadcast TARGET kind (one more kind behind the target trait, limits as a profile per `CONTRACT-connection.md`; plan `PLAN-cooperation-platforms.md` rev 9)
+- [ ] After CN-1: a platform channel or mailing list as a broadcast TARGET kind (one more kind behind the target trait, limits as a profile per the connection contract of fs-kernel-interfaces; the plan is in internal working papers, not public)
 
 So a platform channel becomes one more kind behind the target trait once the common connection base exists. Other open lines include the vault door for the key store, stage 2 after `fs-kernel-types` 0.1.13 (the kind `BroadcastEvent`, the licence check, the media kinds) and the Windows runner steps; see the file.
