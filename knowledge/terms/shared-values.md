@@ -2,10 +2,12 @@
 type: Term
 title: "Shared small values (Revision, PageSize, PageRequest, Clock, Monotonic)"
 description: "The small values every module used to write for itself, now ONE each in the types crate: the revision counter, the page size and request, the wall clock and the monotonic clock."
-status: draft
+status: stable
 sources:
   - resource: https://github.com/FreeSynergy-Net/fs-kernel-types/blob/main/CHANGELOG.md
   - resource: "CLAUDE-2-design.md#3"
+verified:
+  - {by: "process:c8-okf-checked-at-origin", at: "2026-12-24T16:00:00Z"}
 ---
 
 # Shared small values
