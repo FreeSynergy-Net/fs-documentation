@@ -69,7 +69,7 @@ Unchecked lines of `CHECKLIST.md` on branch `unreviewed/wb2b-read-scope` (the la
 
 - [ ] A conversion command between placement kinds (the kind of a board that holds cards is fixed today, `placement-kind-fixed`).
 - [ ] Form `cards-on-canvas` (the canvas component is built by [role]): shows the `free` places and the connectors; not in this repo yet.
-- [ ] The hard-coded level set (`OWNER`, `OWNER_BOT`, `STRANGER`) in `crates/fs-module-board-service/src/rules.rs` against profiles (CLAUDE.md section 7a.11): the rights come from a permit profile of the settings module.
+- [ ] The hard-coded level set (`OWNER`, `OWNER_BOT`, `STRANGER`) in `crates/fs-module-board-service/src/rules.rs` against profiles (`CLAUDE-2-design.md` section 3, rule 11): the rights come from a permit profile of the settings module.
 - [ ] `card.move` becomes an alias of `place.set` (card) for the kind `column-rank` later.
 - [ ] A person-level list of the cards that are on a board for anybody (to tell "hidden" from "gone" exactly): until then an unplaced card the asker does not see reads as gone, without an id.
 - [ ] The contract `board.capnp` (repo fs-kernel-interfaces, `schema/board.capnp`, additive step there, not here): `struct Board` needs `placement @6 :Text`, `free @7 :List(FreePlace)` (card id, x, y, width, height as decimal text, z as rank text) and `connectors @8 :List(Connector)` (id, from, to, label, style); `Boards::editColumns` and `moveCard` are the calls the new commands are declared against.

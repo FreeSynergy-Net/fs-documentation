@@ -33,7 +33,7 @@ Apache-2.0 per GitHub metadata; `LICENSE-APACHE` and `LICENSE-MIT` at the top le
 
 ## Known gap
 
-Blinc boundary: Blinc is not on crates.io, and a published crate would lose its git source (cargo would take a different crate of the same name), so every crate that reaches Blinc stays unpublished and the crates above take it by git tag. Accepted for the first release; ends when Blinc is published. See [Blinc boundary](../rules/blinc-boundary.md). A card in `CHECKLIST.md` asks to split the Blinc-free part out of `fs-components-form` and `-sound` so forms can take them from the registry.
+Blinc boundary: this repo is part of the known gap that ends when Blinc is on crates.io; the state, the pins and the end condition are on the page [Blinc boundary](../references/blinc-boundary.md), which wins over this page. A card in `CHECKLIST.md` asks to split the Blinc-free part out of `fs-components-form` and `-sound` so forms can take them from the registry.
 
 ## Open items
 

@@ -31,7 +31,7 @@ Apache-2.0 per GitHub metadata; `LICENSE-APACHE` and `LICENSE-MIT` at the top le
 
 ## Known gap
 
-Blinc boundary: forms draws through the Blinc git dependency (`fs-forms-run`, `fs-forms-simple`) and `fs-forms-bind` takes `fs-components-commands` by git tag, so nothing is published until Blinc is on crates.io. The CHANGELOG names it the exception "Blinc boundary". Accepted for the first release; ends when Blinc is published. See [Blinc boundary](../rules/blinc-boundary.md).
+Blinc boundary: this repo is part of the known gap that ends when Blinc is on crates.io; the state, the pins and the end condition are on the page [Blinc boundary](../references/blinc-boundary.md), which wins over this page.
 
 ## Open items
 
