@@ -19,6 +19,6 @@ sources:
 - A file that extends a kit object names its pattern and its parent in its header.
 - Six modules without the module trait (vault, guard, message, build, place, text) get it, or a sheet declaration, in a later step.
 
-Sources: `ideas/CUT-module-kit.md` (part 1) and `ideas/CUT-module-kit-owner-settings.md` (part 2); both internal cuts, not linked.
+Source: internal working papers (not public).
 
 Written by the bundle owner with the help of an AI assistant (Claude).

@@ -16,7 +16,7 @@ sources:
 
 The MCP bridge for module commands. It is an adapter that implements the `McpEntry` of the starter ([fs-kernel-starter](fs-kernel-starter.md)), so `fs-starter mcp --as <actor>` serves the Model Context Protocol over stdio. The tools are the declared commands of the installed modules. Every call goes through the shared door, the same road a gesture takes; the door checks rights, rules, human-only commands and the kind ceiling `ai_access` ([decision](../decisions/ai-access-on-object.md)) again. The bridge adds no rights and is never trusted by the door.
 
-The protocol comes from the official Rust SDK `rmcp`, unchanged. The design is the cut `CUT-mcp-bridge` (in the FreeSynergy planning notes, `ideas/CUT-mcp-bridge.md`; internal, not linked).
+The protocol comes from the official Rust SDK `rmcp`, unchanged. The design is in internal working papers (not public).
 
 ## Off by default
 

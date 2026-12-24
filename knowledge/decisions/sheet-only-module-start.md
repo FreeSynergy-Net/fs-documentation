@@ -16,6 +16,6 @@ sources:
 - The sheet's `host` line states the host version it needs (for example `>= 0.2`). The package's `Requires` line is generated from it, never typed twice. The host refuses a sheet that needs a newer host.
 - Restart with back-off; a sheet that is gone (uninstall) stops its host.
 
-Sources: `ideas/CUT-installer-catalog.md` section 10 (internal cut, not linked).
+Source: internal working papers (not public).
 
 Written by the bundle owner with the help of an AI assistant (Claude).

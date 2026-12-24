@@ -20,6 +20,6 @@ sources:
 - A kind is chosen by data: the `claims` field of its sheet. No `match` and no second kind mechanism.
 - Order: one `MediaType` first; then the `Document` sheet and `content()`; then `Image` and `Audio`. Until `content()` exists there is no flat-bytes API.
 
-Sources: `ideas/CUT-media-content.md` (internal cut, not linked).
+Source: internal working papers (not public).
 
 Written by the bundle owner with the help of an AI assistant (Claude).

@@ -18,6 +18,6 @@ sources:
 - **Standing level rule:** every new word on `Object` states its level. All = on `Object` for every kind. Family = a function set a group of kinds joins by data (for example `links@1`, `items@1`). Kind = one kind's sheet, extending a shared word where one exists.
 - First search the existing words and sets, then decide the level. A new row in the level table needs a level-3 line in the cut.
 
-Sources: `ideas/CUT-object-layer.md` section 15 (internal cut, not linked).
+Source: internal working papers (not public).
 
 Written by the bundle owner with the help of an AI assistant (Claude).

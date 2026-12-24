@@ -18,6 +18,6 @@ sources:
 - A written-down contact is a profile. It attaches to a `Person` through the `describes` reference and never merges with a real person.
 - Today's actor kinds become sheets in this graph. The actor-kinds crate becomes an actor view (an adapter), not a second graph.
 
-Sources: `ideas/CUT-object-layer.md` section 2 (internal cut, not linked). The profile attach rule is in section 15 of the same cut.
+Source: internal working papers (not public).
 
 Written by the bundle owner with the help of an AI assistant (Claude).

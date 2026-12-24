@@ -11,7 +11,7 @@ sources:
 
 # read_sheet accepted: commands.json is to be retired
 
-- The cut `CUT-read-sheet` (in the strategy's ideas folder, not public) is accepted by both advisors. Target: one `read_sheet` in fs-kernel-module; `fs-blueprint commands --check` means "the sheet reads clean"; services embed the sheet; no generated JSON is committed. The sheet stays TOML.
+- The cut on reading the sheet (internal working papers, not public) is accepted by both advisors. Target: one `read_sheet` in fs-kernel-module; `fs-blueprint commands --check` means "the sheet reads clean"; services embed the sheet; no generated JSON is committed. The sheet stays TOML.
 - Order: nothing starts before object-layer step 1 has landed; until then a new sheet key is added in all three places (sheet words, JSON writer, JSON reader).
 - Landed on fs-tool-release `main` (21.12.2026): the sheet key `dimension` (a measure field) and the sheet key `old_keys` (per kind, deprecated command keys, checked for shape and duplicates). The remaining checks for `old_keys` are open cards in the CHECKLIST.
 

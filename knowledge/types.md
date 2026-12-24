@@ -1,6 +1,6 @@
 # Types and folders
 
-Data, not code: this is the list of `type` values and where their pages live (cut `CUT-okf-wiki-and-docs.md` section 2). `type` is the only key OKF requires; its values are free, so this list is ours.
+Data, not code: this is the list of `type` values and where their pages live (internal working papers, not public). `type` is the only key OKF requires; its values are free, so this list is ours.
 
 | folder | `type` | authored / generated |
 |---|---|---|

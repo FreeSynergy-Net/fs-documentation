@@ -19,6 +19,6 @@ This replaces the earlier plan (one release per renamed crate, a generated point
 - **A gate** (fs-tool-release) lists the users of old names. A new use of an old name is red; the list may only get shorter. The retired-names count over the live locks closes the move (see the move-6 table of the strategy: repos frozen as sheet-bound modules and legacy repos are not counted).
 - Work runs in batches by owner lane (batch B1 to B8 in the cut).
 
-Sources: `ideas/CUT-rename-run-plan.md` and `ideas/CUT-rename-stage2-run.md` (internal cuts, not linked; the cuts still describe the pointer plan until they are re-cut).
+Source: internal working papers (not public); they still describe the pointer plan until they are re-cut.
 
 Written by the bundle owner with the help of an AI assistant (Claude).
