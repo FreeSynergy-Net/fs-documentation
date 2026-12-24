@@ -33,7 +33,7 @@ The shared server and client side of every interface contract of fs-kernel-inter
 ## State
 
 - The newest tag is `fs-kernel-service-shell-v0.16.2`; the README still says "Current version 0.12.0" (stale).
-- A split is decided and in preparation (OS code leaves for `fs-os-linux` and `fs-os-windows`, the rest is renamed to the guards: `fs-kernel-guards` 0.18.0 with `fs-kernel-guards-client`); until it lands and is tagged this page keeps the current names. Plan: `ideas/PAPER-rpc-split-c8-2026-12-23.md` and `ideas/PAPER-gate-rename-consumers-2026-12-24.md` (internal, not linked).
+- A split is decided and in preparation (OS code leaves for `fs-os-linux` and `fs-os-windows`, the rest is renamed to the guards: `fs-kernel-guards` 0.18.0 with `fs-kernel-guards-client`); until it lands and is tagged this page keeps the current names. Both are decided; this page changes with the release.
 
 ## Open items
 

@@ -23,7 +23,7 @@ Keeps the settings and profiles of one person (or of one instance) in the object
 
 - `fs-setting`: the settings database (object-store setting tables) behind the store ports of the `fs-settings` library.
 - `fs-setting-service`: the settings service (the contract `settings` and the form source on one seat, the owner from the module's own place).
-- `fs-settings-rpc`: the client side `RpcSettingsStore` (the port `SettingsStore` over the contract) and the server side. This crate and its `Rpc*` types are on the retired list of the rpc to guards rename (internal paper `ideas/PAPER-gate-rename-consumers-2026-12-24.md`) and die with that wave.
+- `fs-settings-rpc`: the client side `RpcSettingsStore` (the port `SettingsStore` over the contract) and the server side. This crate and its `Rpc*` types are on the retired list of the rpc to guards rename and die with that wave (decided).
 
 ## State
 
