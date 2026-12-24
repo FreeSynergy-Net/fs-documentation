@@ -4,12 +4,12 @@ title: "Timebox and visibility"
 description: "Every order has at most 60 minutes and a budget; visible progress or a named blocker every 60 minutes; no idle waiting."
 status: draft
 sources:
-  - resource: "CLAUDE.md#4a"
-x-claude-md-section: "4a"
+  - resource: "CLAUDE-3-process.md#4"
+x-claude-md-section: "CLAUDE-3-process.md section 4"
 ---
 
 # Timebox and visibility
 
 Every order has at most 60 minutes and a budget; visible progress or a named blocker every 60 minutes; no idle waiting.
 
-The rule itself stands only in `CLAUDE.md` section 4a. This page is a pointer and never a copy; if they ever differ, `CLAUDE.md` is right.
+The rule itself stands only in `CLAUDE-3-process.md` section 4. This page is a pointer and never a copy; if they ever differ, `CLAUDE-3-process.md` is right.

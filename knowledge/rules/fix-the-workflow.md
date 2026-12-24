@@ -4,12 +4,12 @@ title: "When something fails, fix the workflow"
 description: "A failure is closed by improving the workflow (a step or a check) and running it again, not by working around it."
 status: draft
 sources:
-  - resource: "CLAUDE.md#2"
-x-claude-md-section: "2"
+  - resource: "CLAUDE-3-process.md#1"
+x-claude-md-section: "CLAUDE-3-process.md section 1"
 ---
 
 # When something fails, fix the workflow
 
 A failure is closed by improving the workflow (a step or a check) and running it again, not by working around it.
 
-The rule itself stands only in `CLAUDE.md` section 2. This page is a pointer and never a copy; if they ever differ, `CLAUDE.md` is right.
+The rule itself stands only in `CLAUDE-3-process.md` section 1. This page is a pointer and never a copy; if they ever differ, `CLAUDE-3-process.md` is right.

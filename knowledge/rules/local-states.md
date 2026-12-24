@@ -4,12 +4,12 @@ title: "Develop against local states"
 description: "During work dependencies point to local heads of neighbour repos; tagging happens only at the bundled release."
 status: draft
 sources:
-  - resource: "CLAUDE.md#4b"
-x-claude-md-section: "4b"
+  - resource: "CLAUDE-3-process.md#3"
+x-claude-md-section: "CLAUDE-3-process.md section 3"
 ---
 
 # Develop against local states
 
 During work dependencies point to local heads of neighbour repos; tagging happens only at the bundled release.
 
-The rule itself stands only in `CLAUDE.md` section 4b. This page is a pointer and never a copy; if they ever differ, `CLAUDE.md` is right.
+The rule itself stands only in `CLAUDE-3-process.md` section 3. This page is a pointer and never a copy; if they ever differ, `CLAUDE-3-process.md` is right.

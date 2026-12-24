@@ -4,8 +4,8 @@ title: "A rename moves the thing and fixes every reference"
 description: "German names are renamed when a session touches them; a rename fixes every reference in the same go, and no compatibility symlink or old name stays."
 status: draft
 sources:
-  - resource: "CLAUDE.md#0"
-x-claude-md-section: "0"
+  - resource: "CLAUDE.md#1"
+x-claude-md-section: "CLAUDE.md section 1"
 ---
 
 # A rename moves the thing and fixes every reference
