@@ -19,4 +19,4 @@ sources:
 
 State (24.12.2026): the crate `fs-person-ai` and the five commands are on `main` and in the tag `v0.8.0` of `fs-module-person` (CHANGELOG 0.7.0 and 0.8.0 entries; workspace 0.9.0 on main), no longer on `next/0.7.0`.
 
-Written by the bundle owner from the notes of the controller that built it, 14.12.2026; the State paragraph below was checked on 24.12.2026 against the CHANGELOG, the crate list and the tag v0.8.0 of `fs-module-person` at origin/main 9bef5ee; the rest was not re-checked.
+Written by the bundle owner from the notes of the controller that built it, 14.12.2026; the State paragraph above was checked on 24.12.2026 against the CHANGELOG, the crate list and the tag v0.8.0 of `fs-module-person` at origin/main 9bef5ee; the rest was not re-checked.

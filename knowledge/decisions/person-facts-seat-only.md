@@ -16,4 +16,4 @@ sources:
 
 State (24.12.2026): the decision is NOT met on `main` yet. In the 0.9.0 entry of the CHANGELOG `person.facts` answers ONLY the owner in person (not through a run); every other caller, the module seat `seat.group` included, is refused `forbidden` (403) until the seat and permit wiring of the next commits: the group module cannot call it yet.
 
-Written by the bundle owner from the notes of the controller that built it, 14.12.2026; the State paragraph below was checked on 24.12.2026 against the CHANGELOG, the crate list and the tag v0.8.0 of `fs-module-person` at origin/main 9bef5ee; the rest was not re-checked.
+Written by the bundle owner from the notes of the controller that built it, 14.12.2026; the State paragraph above was checked on 24.12.2026 against the CHANGELOG, the crate list and the tag v0.8.0 of `fs-module-person` at origin/main 9bef5ee; the rest was not re-checked.
