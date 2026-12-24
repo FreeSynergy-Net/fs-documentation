@@ -23,11 +23,19 @@ On tools and libraries (the same day):
 
 > "our modules are the tools"
 
+On modules, contracts and commands (his answers of 24.12.2026):
+
+> "modules can have other modules - that was a lack of information and I didn't know how to name it. Now we name it OBJECTS. Objects can share the information, so we can use them in both or more modules. A person is an object that can be stored in the module; in the module you can save the address too (place object)."
+
+> "that was a lack of names too; now we know how they communicate. The CONTRACT is the OBJECT."
+
+> "no values - the commands are text, they get interpreted by the modules, the operators, the kernel etc. I correct myself: everything should be an object that holds data."
+
 ## 1. Object
 An object is a thing a module works with: a weight, a physical value (liter, length), a datatype, a coordinate, a picture. It has no process of its own, but it has data that can be stored. It is the next smaller unit after a module. Code that an object kind needs (a checker, an operator kind) runs inside the process of whoever uses it: the kernel or the module that owns the kind.
 
 ## 2. Module
-A module is a bundle of objects, or objects that extend their functions (the user's words; whose functions is left open). A module has its own process and is installed on its own.
+A module is a bundle of objects, or objects that extend their functions (the user's words; whose functions is left open). A module has its own process and is installed on its own. A module contains and shares objects, never other modules. One object kind (a person, a place) can be stored in several modules.
 
 ## 3. Program
 A program is a bundle of modules. A program has zero code of its own: it is only descriptions, manifest, texts, icons, sample data and packaging (see [programs have zero own code](../rules/programs-zero-code.md)).
@@ -43,6 +51,12 @@ A workflow is the bus that carries information to an upper position. Information
 
 ## 7. No tools, no libraries in the end
 Modules are the tools. A library is an interim place only: it names its future home (the kernel, the frame all programs share, or a named module) and moves there step by step with its users, and it retires at a count of 0. A new library is not started without a named home.
+
+## 8. Contract
+Modules talk to each other through a contract, and the contract is itself an object.
+
+## 9. Command
+A command is text; the modules, the operators and the kernel interpret it. Everything is an object that holds data.
 
 ## The word "tool"
 On 18.11.2026 "our own tools" meant our own programs for working (a code editor and the like). Today "no tools" means there are no `fs-tool-*` repositories: modules are the tools. Read the word in that sense once and it does not flip.
@@ -62,7 +76,7 @@ Everything above this line is the user's definition. The lines below are what fo
 10. Talking to the outside (network, files, other servers, AI providers): only modules do it, through connection modules and the door; the code of an object kind does no input or output; a program never does.
 11. How an object gets its checker: the code of a kind is signed and ships with the kernel (floor kinds) or with its owning module; the host registers it at install from the signed catalog, and an object of a kind with no installed checker is refused on write.
 12. Actors (persons, AIs, bots): not a layer; they act at the door and the guards decide per actor; an AI is its own marked actor, never acting in a person's name.
-13. Data ownership: every kind has exactly one owning module; others read through the door.
+13. Data ownership: a kind has one definer (the kernel for floor kinds, otherwise one module that publishes the kind's pure code); an object belongs to the module whose store holds it, so a person or a place can be stored in several modules. Guards bind to the kind, so they apply wherever the object is stored.
 14. Events: an event is what starts a workflow (a change of an object, a time, an outside signal); it names its actor and carries data, never rights.
 
 ## Where this is used
