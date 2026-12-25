@@ -28,8 +28,8 @@ Decided by the user: every object, component and setting uses these seven words 
 - **Disabled needs a reason**; locked needs reason, who and when. A state without them is incomplete.
 - **Locked versus read-only.** Read-only comes from the kind and holds for every object of it; a lock is set on one object or value and can be lifted.
 
-## Recorded clash (not fixed here)
+## Clash with the components contract (ruled)
 
-In fs-components-commands, `State::is_locked()` today means "disabled or unsupported". That is a different meaning from "locked" above. The card C14 renames it so that "locked" has one meaning; this is an interface change of the components contract, and Advisor2 rules the new name. Until then the old name stays.
+In fs-components-commands, `State::is_locked()` meant "disabled or unsupported", a different meaning from "locked" above. Ruling: `State::is_locked` becomes `State::is_disabled`; an unsupported command counts as disabled, and it carries a reason. A follow-up card folds the `Unsupported` variant into `Disabled`. `Mode::Locked` keeps its name. After the change the word "locked" has one meaning in the interfaces.
 
-Written by the bundle owner (C6 worker) on 25.12.2026 from the user's decision; Written with the help of an AI assistant (Claude).
+Written on 25.12.2026 from the user's decision; written with the help of an AI assistant (Claude).
