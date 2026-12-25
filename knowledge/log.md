@@ -49,3 +49,4 @@
 - Round 16 (rule 6a, C4): decision vault-typed-secret-and-prompt (typed secret contract, own pinentry session and its ending).
 - Round 17 (rule 6a): decision kernel-diet-and-waves (draft; decided in principle, nothing moved yet).
 - Round 18 (rule 6a): decision object-state-words (the seven standard state words; the clash with State::is_locked ruled: it becomes is_disabled).
+- Round 19 (rule 6a): decision profile-and-variant (profile = same object with other values, linked; variant = a different object of its own; the test; the person structure).
