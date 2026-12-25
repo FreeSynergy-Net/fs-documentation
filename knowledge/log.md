@@ -50,3 +50,4 @@
 - Round 17 (rule 6a): decision kernel-diet-and-waves (draft; decided in principle, nothing moved yet).
 - Round 18 (rule 6a): decision object-state-words (the seven standard state words; the clash with State::is_locked ruled: it becomes is_disabled).
 - Round 19 (rule 6a): decision profile-and-variant (profile = same object with other values, linked; variant = a different object of its own; the test; the person structure).
+- Round 20 (rule 6a): pattern page registry-pattern (the five words, revision, entry log, write rule as data, live view; draft).

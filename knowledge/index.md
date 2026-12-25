@@ -12,6 +12,7 @@ One page per concept (OKF v0.3). Authored pages are written by the session that 
 State: first seed (14.12.2026). Only the folders below exist so far; the others are created with their first page.
 
 - [concepts/](concepts/model-definitions.md) — the user's definitions of object, module, program, gate and workflow (authored; today one page).
+- [patterns/](patterns/registry-pattern.md) — the registry pattern: one shape for every list of items (authored; today one page).
 - [rules/](rules/index.md) — pointers to the sections of the three rule files (authored).
 - [roles/](roles/index.md) — the six session roles (authored).
 - [playbooks/](playbooks/index.md) — how to do one task (authored).
