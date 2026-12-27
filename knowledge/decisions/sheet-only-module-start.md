@@ -14,6 +14,7 @@ sources:
 - The signed catalog entry grants the module names (manifest words `module` and `served-by = "fs-object-host"`). The sheet's `module` must equal that grant.
 - Refused, each with a visible reason: a name mismatch; two sheets claiming the same module (neither starts, there is no first-wins); a reserved name (vault, account, person and every native module; the list is data).
 - The sheet's `host` line states the host version it needs (for example `>= 0.2`). The package's `Requires` line is generated from it, never typed twice. The host refuses a sheet that needs a newer host.
+- State (27.12.2026, checked at origin/main): decided, not built: the starter rule for `module` and `served-by`, the object host's start of sheet-only modules and the generated `Requires` line are open cards in their repos; `fs-object-host --module <name>` itself exists.
 - Restart with back-off; a sheet that is gone (uninstall) stops its host.
 
 Source: internal working papers (not public).

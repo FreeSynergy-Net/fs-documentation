@@ -11,7 +11,7 @@ sources:
 
 # Foreign core crates are used through unpublished adapters
 
-- The adapters are workspace members with `publish = false` inside the module repo that ships the service (for example `fs-module-table`, `fs-module-drawing`, `fs-module-document`), built only into that module's service.
+- The adapters are workspace members with `publish = false` inside the module repo that ships the service (`fs-module-drawing` has them today; `fs-module-table` and `fs-module-document` follow when their adapters are built), built only into that module's service.
 - The library and contract crates of the module stay free of foreign types and stay publishable.
 - Reason: the foreign crates are git dependencies, not on crates.io, and a published crate cannot depend on a git source.
 - Foreign code is never changed or forked (see the rule on foreign code); we pin an exact revision and follow upstream.

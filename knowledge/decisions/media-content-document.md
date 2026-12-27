@@ -10,9 +10,9 @@ sources:
 
 # Media content: Document is the base; Image, Audio, Video are kinds; content() replaces blob()
 
-- The base is the ActivityStreams 2 `Document`, an object-layer kind that extends `Object`. It is not a store.
+- The base is the ActivityStreams 2 `Document`, an object-layer kind (in the released types it extends `CreativeWork`, see the page on the base kinds). It is not a store.
 - A `Document` holds one part, `content` (a `FileRef`), plus the facts measured at store time: size and the media type sniffed from the bytes, never the claimed one.
-- The object host's `blob()` is renamed `content()` before it exists in code. It returns the `FileRef` and opens the bytes with the caller's door stamp.
+- The object host's `blob()` is renamed `content()` before it is built (today `blob()` is only an unsupported stub of the object host). It returns the `FileRef` and opens the bytes with the caller's door stamp.
 - Kinds extend `Document` and add only their difference: `Image`, `Audio`, `Video` first; `Texture`, `Model` and `Archive` when their programs need them.
 - Several objects may point to the same content. Content is never copied into an object.
 - Variants a person keeps live inside the one object as several references with their axis. Thumbnails and waveforms are a rebuildable cache.
