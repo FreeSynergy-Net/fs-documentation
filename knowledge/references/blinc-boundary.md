@@ -22,7 +22,7 @@ Blinc, the GUI framework under [fs-kernel-components](../repos/fs-kernel-compone
 
 ## Status and end
 
-- Accepted as a known gap; C4's weekly Blinc check watches it (follow upstream in a short rhythm, never stay on an old state: `CLAUDE.md` section 5).
+- Accepted as a known gap; the weekly Blinc check watches it (follow upstream in a short rhythm, never stay on an old state: `CLAUDE.md` section 5).
 - It ends when Blinc is published: the git-tag links are then replaced by registry pins and the `[patch]` goes. The cards are in the `CHECKLIST.md` of forms (`fs-forms-bind` to the registry once `fs-components-commands` comes from the registry) and of the starter ("Release pins": drop the `[patch]` and move to registry versions when forms and components are served).
 
 Facts re-checked against `origin/main` on 24.12.2026.

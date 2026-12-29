@@ -17,4 +17,4 @@ sources:
 - ISBN and GTIN are not classifications: they identify one item and stay separate identifiers. The basic type `gtin` already exists in fs-kernel-types.
 - Status: a card; the joint advisor answer of 21.12.2026 is folded in. Nothing is built yet.
 
-Written by the bundle owner (C6 worker) on 21.12.2026; Written with the help of an AI assistant (Claude).
+Written by the bundle owner on 21.12.2026; Written with the help of an AI assistant (Claude).

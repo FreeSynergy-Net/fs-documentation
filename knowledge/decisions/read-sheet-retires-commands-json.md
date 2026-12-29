@@ -15,4 +15,4 @@ sources:
 - Order: nothing starts before object-layer step 1 has landed; until then a new sheet key is added in all three places (sheet words, JSON writer, JSON reader).
 - Landed on fs-tool-release `main` (21.12.2026): the sheet key `dimension` (a measure field) and the sheet key `old_keys` (per kind, deprecated command keys, checked for shape and duplicates). The remaining checks for `old_keys` are open cards in the CHECKLIST.
 
-Written by the bundle owner (C6 worker) on 21.12.2026 from the cut and the checklist named in the sources; Written with the help of an AI assistant (Claude).
+Written by the bundle owner on 21.12.2026 from the cut and the checklist named in the sources; Written with the help of an AI assistant (Claude).

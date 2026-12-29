@@ -17,4 +17,4 @@ sources:
 - State words (sensitive, secret, locked and the rest): [object-state-words](object-state-words.md).
 - Status: a card, not step 1 of the object layer. The card is on `main` of fs-tool-release (commit e313019e, checked 21.12.2026). The bridge that uses it is [fs-connection-mcp](../repos/fs-connection-mcp.md).
 
-Written by the bundle owner (C6 worker) on 21.12.2026 from the cut and the checklist named in the sources; Written with the help of an AI assistant (Claude).
+Written by the bundle owner on 21.12.2026 from the cut and the checklist named in the sources; Written with the help of an AI assistant (Claude).

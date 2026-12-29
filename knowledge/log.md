@@ -1,18 +1,18 @@
 ## 2026-12-23
 
-- Rule 6a (c12): `conventions/coding.md` sections 2 and 2a and the pages rename-run, rename-wave and jscalendar-one-package now follow CLAUDE.md §7a.2, §7a.8, §7a.12 and §7a.13 (objects for open sets, text objects, replace never wrap, no pointer crates).
-- Rule 6a (c12): `conventions/coding.md` after the reader check of Advisor2: new paragraphs (tell, do not ask; extend by delegation; profiles not level enums; no primitives, nothing hard-coded), the Registry and Factory rows, section 7 in English with the Rust rules gate, section 8 reduced to the current registry rule (the 2026-11 addenda removed), section 9 without the program repo.
+- Rule 6a: `conventions/coding.md` sections 2 and 2a and the pages rename-run, rename-wave and jscalendar-one-package now follow CLAUDE.md §7a.2, §7a.8, §7a.12 and §7a.13 (objects for open sets, text objects, replace never wrap, no pointer crates).
+- Rule 6a: `conventions/coding.md` after the reader check: new paragraphs (tell, do not ask; extend by delegation; profiles not level enums; no primitives, nothing hard-coded), the Registry and Factory rows, section 7 in English with the Rust rules gate, section 8 reduced to the current registry rule (the 2026-11 addenda removed), section 9 without the program repo.
 
 ## 2026-12-22
 
-- Rule 6a (c2): new Repo page fs-kernel-objects (renamed from fs-objects; 0.4.0 `activities.command` schema 7; 0.5.0 on fs-types 0.2, tag v0.5.0 on 346de060, in the registry), read from origin main.
+- Rule 6a: new Repo page fs-kernel-objects (renamed from fs-objects; 0.4.0 `activities.command` schema 7; 0.5.0 on fs-types 0.2, tag v0.5.0 on 346de060, in the registry), read from origin main.
 
 ## 2026-12-21
 
-- Rule 6a (c6): new Repo page fs-connection-mcp (new repo, first commit 027ee81, no code); decision ai_access: switch is `fs.mcp.enabled`, the card is on fs-tool-release `main` (e313019e).
-- Rule 6a (c2): new Repo page fs-module-build (step B1 of the build queue, landed on main 5da3e4d6, not released), read from origin main.
+- Rule 6a: new Repo page fs-connection-mcp (new repo, first commit 027ee81, no code); decision ai_access: switch is `fs.mcp.enabled`, the card is on fs-tool-release `main` (e313019e).
+- Rule 6a: new Repo page fs-module-build (step B1 of the build queue, landed on main 5da3e4d6, not released), read from origin main.
 - Rule 6a: rule page for `conventions/coding.md` section 2b (three roles); term page "synonym" and rule page "names are full words, short forms are synonyms" (planned, in review: not claimed as released).
-- Rule 6a (c3): new Repo pages for fs-installer, fs-lib-appstream, fs-module-packages and fs-module-catalog, read from origin main.
+- Rule 6a: new Repo pages for fs-installer, fs-lib-appstream, fs-module-packages and fs-module-catalog, read from origin main.
 
 ## 2026-12-15
 
@@ -45,12 +45,13 @@
 - Round 13 (rule 6a): decisions ai_access, classification, read_sheet; status lines of 21.12.2026 on workflow, components, forms repo pages and the synonym term (synonyms: on main, unreleased).
 - Round 14 (rule 6a): four Rule pages of 21.12.2026 (typed parameters, everything is an object, object/value/variant/profile, classification); fs-connection-mcp blocker wording.
 - Round 15 (rule 6a): nine Decision pages of 22.12.2026 (shared object words, actor graph, media content, module kit, sheet-only module start, public reach and landing route, rename run, jscalendar); release-state term; rename-wave section for the STRATEGIE-START rename.
-- Round 15 (rule 6a, C9): term page shared-values (types release 0.2.1); design-cuts list line.
-- Round 16 (rule 6a, C4): decision vault-typed-secret-and-prompt (typed secret contract, own pinentry session and its ending).
+- Round 15 (rule 6a): term page shared-values (types release 0.2.1); design-cuts list line.
+- Round 16 (rule 6a): decision vault-typed-secret-and-prompt (typed secret contract, own pinentry session and its ending).
 - Round 17 (rule 6a): decision kernel-diet-and-waves (draft; decided in principle, nothing moved yet).
 - Round 18 (rule 6a): decision object-state-words (the seven standard state words; the clash with State::is_locked ruled: it becomes is_disabled).
 - Round 19 (rule 6a): decision profile-and-variant (profile = same object with other values, linked; variant = a different object of its own; the test; the person structure).
 - Round 20 (rule 6a): pattern page registry-pattern (the five words, revision, entry log, write rule as data, live view; draft).
-- Round 21 (rule 6a, C6): pattern page trunk-and-branches (root contract fs-core-<family> in the core, one branch repo per real family, root answers away fail-closed; names fs-core-os, fs-core-connections, fs-core-operator; the object family repo is fs-core-object, its root crate rename is still open); a search of the repo found no page that still names fs-os-root, fs-os-contract, fs-connection-root or fs-operator.
-- Round 22 (rule 6a, C6): five decision pages for the facts since 27.12.2026: crate-registry-sparse-index, trunk-family-names, module-unit-one-transaction, guard-human-only-words, not-built-notice-kind.
-- Round 23 (rule 6a, C6): four decision pages of 29.12.2026: one-name-repo-crate-object, no-migration-musts-stays, fs-os-linux-cut, os-fake-ci-gap; trunk-family-names and the trunk-and-branches pattern updated (trunk names plural, state of each rename).
+- Round 21 (rule 6a): pattern page trunk-and-branches (root contract fs-core-<family> in the core, one branch repo per real family, root answers away fail-closed; names fs-core-os, fs-core-connections, fs-core-operator; the object family repo is fs-core-object, its root crate rename is still open); a search of the repo found no page that still names fs-os-root, fs-os-contract, fs-connection-root or fs-operator.
+- Round 22 (rule 6a): five decision pages for the facts since 27.12.2026: crate-registry-sparse-index, trunk-family-names, module-unit-one-transaction, guard-human-only-words, not-built-notice-kind.
+- Round 23 (rule 6a): four decision pages of 29.12.2026: one-name-repo-crate-object, no-migration-musts-stays, fs-os-linux-cut, os-fake-ci-gap; trunk-family-names and the trunk-and-branches pattern updated (trunk names plural, state of each rename).
+- Round 24 (rule 6a): decisions format-characters-one-list and release-protection (what protects a release now that the click gate is gone); the session labels are dropped from all rounds of this log and from five older pages.

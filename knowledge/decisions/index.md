@@ -35,3 +35,5 @@ Authored pages: what was decided, in our words, with the repos it concerns. Stat
 - [No migration musts stays](no-migration-musts-stays.md) - also after V1, until the user says otherwise.
 - [fs-os-linux is cut](fs-os-linux-cut.md) - what stays (package kinds, repo sources, process query, privilege, tool list) and what goes.
 - [CI gap: fs_os_fake rows never run](os-fake-ci-gap.md) - the cfg is not set by the shared check workflow.
+- [Format characters: one list](format-characters-one-list.md) - fs-core-characters holds the one Cf list; person text refuses only bidirectional controls, a standard name every Cf.
+- [What protects a release](release-protection.md) - two tag rows, CI, signing, the additions-only index check, a post-release row; the click gate is gone.

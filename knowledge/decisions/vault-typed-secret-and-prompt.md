@@ -12,7 +12,7 @@ sources:
 
 # vault: typed secrets for a module, and the prompt the service itself runs
 
-Decided by both advisors (security rows) and built by C4 on 21 and 22 December 2026. The pages point to origin; the sources above are the truth.
+Decided by both advisors (security rows) and built on 21 and 22 December 2026. The pages point to origin; the sources above are the truth.
 
 ## A secret typed for a module
 
