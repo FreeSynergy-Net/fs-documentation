@@ -13,7 +13,7 @@ These are the open items for this repo.
 - [ ] Rules and roles pages are drafts: check each Rule page against CLAUDE.md (every one, per the cut) before `verified`; term pages (glossary, rename map) wait for the generator.
 - [ ] `sources.resource` of Rule and Role pages is `CLAUDE.md#<section>`, not a URI: decide with the advisors where CLAUDE.md is published (the bundle is public) and fix the form.
 - [ ] Capture slice: decision pages and the doc page "Take a screenshot" (English; German as text data).
-- [ ] Settings slice: repos fs-settings and fs-module-setting, standard `settings`, doc page "Settings: what you can change and how".
+- [ ] Settings slice: repos fs-settings and fs-module-settings, standard `settings`, doc page "Settings: what you can change and how".
 - [ ] Stock of the old documentation: keep, rewrite or delete per page (outdated is deleted).
 - [ ] Later: an OKF import/export format module for the wiki and writers programs.
 - [ ] Findings from the bundle pages, for the owning repos (a card in each repo's own checklist): `fs-files` and `fs-draw` hold Rust crates (replaced by the new description-only programs); `fs-data` has a `CLAUDE.md` at its root; `fs-files` says version 0.0.11 in Cargo.toml, 0.0.10 in the README and tag v0.0.9; checklists of `fs-module-workflow` and `fs-kernel-starter` contain internal words (question numbers) in a public file.

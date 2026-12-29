@@ -141,7 +141,7 @@ bleibt byte-gleich; Sperre scheitert geschlossen; Index der Profile unter Dateis
 ## Nachtrag 02.12.2026: Deklaration von Einstellungen – ein Format, ein Ort je Art, Pflicht „leer erlaubt“
 Status: Entwurf (Entscheide 1–3 der Strategie vom 01.12.2026 angenommen) · der Text oben bleibt unverändert · Quelle: interner Schnitt zur Deklaration (§2–§4).
 
-**Ändert:** Der Kopf-Hinweis „Programm-Crates fs-settings-bin/-server/-app“ und Nachtrag Frage 18 Nr. 2 („Der Adapter `DbSettingsStore` liegt im Programm fs-settings (`fs-settings-server`)“) gelten nicht mehr: Adapter, Code und Tests liegen im module `fs-module-setting`, das Programm `fs-settings` besteht nur aus Beschreibung (siehe Nachtrag (2) und CLAUDE.md §12). Der Port `SettingsStore` bleibt in der Bibliothek.
+**Ändert:** Der Kopf-Hinweis „Programm-Crates fs-settings-bin/-server/-app“ und Nachtrag Frage 18 Nr. 2 („Der Adapter `DbSettingsStore` liegt im Programm fs-settings (`fs-settings-server`)“) gelten nicht mehr: Adapter, Code und Tests liegen im module `fs-module-settings`, das Programm `fs-settings` besteht nur aus Beschreibung (siehe Nachtrag (2) und CLAUDE.md §12). Der Port `SettingsStore` bleibt in der Bibliothek.
 
 **Pattern: Registry + Adapter** – die Paketdatei ist der Adapter auf `Declares`, `Catalog` bleibt die Registry (das vorhandene Pattern von `CatalogFile`; nichts Neues erfunden).
 
@@ -168,7 +168,7 @@ Status: Entwurf (Entscheide 1–3 der Strategie vom 01.12.2026 angenommen) · de
 |---|---|---|
 | crate `fs-settings` (fs-components) | Format, Leser, Ortstabelle, owner-Prüfung | Lesen von Platte, Packen, Texte |
 | `fs-blueprint` | Gate und Packen | Bedeutung der keys |
-| module `fs-module-setting` | installierte Dateien einsammeln, Katalog des Dienstes | Zeichnen, Packen |
+| module `fs-module-settings` | installierte Dateien einsammeln, Katalog des Dienstes | Zeichnen, Packen |
 | `fs-starter` | eigene `fs.*`-Deklarationen liefern | Deklarationen anderer, Zeichnen |
 | `fs-forms` | zeichnen | Daten halten, Logik |
 
@@ -179,23 +179,23 @@ Status: Entwurf · Quelle: interner Schnitt zu settings und server (§7–§10).
 
 **Ersetzt und ergänzt (die Texte oben bleiben stehen):**
 - ADR 0079 Z. 17/20 („`fs-server` ist ein Programm … besitzt Server-Inventar“; „Programm `fs-server`, Befehl `fs-server`“): Es gibt **kein eigenes Server-Programm**; Server-Fähigkeiten sind ein **Server-Tab je module** in den Einstellungen (Form `server-tab`), bedient über den Vertrag `server`. `fs-server` bleibt nur als Repo der Python-Betreiberwerkzeuge. Siehe Nachtrag in ADR 0079.
-- ADR 0082 Z. 20–21 („Einstellungen eines Programms: das Programm ist Quelle der Wahrheit“; „Verbindung … gehört `fs-server`“): Quelle der Wahrheit für Einstellungen und Adressen (instance settings) ist das module `fs-module-setting`; die Verbindung Programm ↔ Dienst/Route/Domain bedient das module `server`. Siehe Nachtrag in ADR 0082.
+- ADR 0082 Z. 20–21 („Einstellungen eines Programms: das Programm ist Quelle der Wahrheit“; „Verbindung … gehört `fs-server`“): Quelle der Wahrheit für Einstellungen und Adressen (instance settings) ist das module `fs-module-settings`; die Verbindung Programm ↔ Dienst/Route/Domain bedient das module `server`. Siehe Nachtrag in ADR 0082.
 - ADR 0047: Die Domain ist ein setting; `tls_key` bleibt im vault. Siehe Nachtrag in ADR 0047.
 - Dieser Nachtrag ändert damit zusätzlich Nachtrag Frage 18 Nr. 2 und den Kopf-Hinweis zu den Programm-Crates (siehe Nachtrag vom 02.12.2026 oben).
 
 **Pattern: Facade + Adapter** (Vertrag `server`) und **Service Locator** (`module_service(name)`) – Abweichung: Die Facade hält eigene Daten nur für Adressen (instance settings); alles andere reicht sie an Adapter und packages durch.
 
-1. **Neue Repos in Einzahl** (neu bauen, rauskopieren, CLAUDE.md §12): `fs-module-setting` (Code und Tests aus `fs-settings` kopiert) und `fs-module-server`. **Namensausnahme des Nutzers (Kopf, 17.11.2026: „fs-setting mit s bitte!“) bleibt für das PROGRAMM** `fs-settings` bestehen (nackter Programmname, wird reine Beschreibung); sie gilt nicht für die module, deren Namen nach Entscheid der Strategie vom 02.12.2026 in der Einzahl `fs-module-setting` und `fs-module-server` lauten (Namensregel für module). Gilt nicht mehr: „Bibliothek und Programm heißen beide fs-settings“ für den Code im Programm; der Code dort wird erst entfernt, wenn das module grün ist. `fs-server` wird nicht umbenannt (nur Python-Betreiberwerkzeuge, bis zur Inventur nach CLAUDE.md §7).
+1. **Neue Repos in Einzahl** (neu bauen, rauskopieren, CLAUDE.md §12): `fs-module-settings` (Code und Tests aus `fs-settings` kopiert) und `fs-module-server`. **Namensausnahme des Nutzers (Kopf, 17.11.2026: „fs-setting mit s bitte!“) bleibt für das PROGRAMM** `fs-settings` bestehen (nackter Programmname, wird reine Beschreibung); sie gilt nicht für die module, deren Namen nach Entscheid der Strategie vom 02.12.2026 in der Einzahl `fs-module-settings` und `fs-module-server` lauten (Namensregel für module). Gilt nicht mehr: „Bibliothek und Programm heißen beide fs-settings“ für den Code im Programm; der Code dort wird erst entfernt, wenn das module grün ist. `fs-server` wird nicht umbenannt (nur Python-Betreiberwerkzeuge, bis zur Inventur nach CLAUDE.md §7).
 2. **Auffinden:** ein module wird über `module_service(name)` gefunden (Service-Locator-Pattern).
 3. **Vertrag `server`** wird in `fs-interfaces` angemeldet (Befehle `server.describe`, `server.health`, `server.start`, `server.stop`; Records als AS2; Form `server-tab`); jeder fremde Server steckt unverändert hinter einem Adapter `fs-module-server-<name>` (Regel „fremde Bibliotheken nie umbauen“ aus CLAUDE.md §10; Spiegel: ADR 0068); die Adapter nutzen vorhandene `capabilities.toml` (fs-kanidm, fs-zentinel) statt einer neuen `catalog/server.toml`; eigene Dienste behalten fs-rpc-Herzschlag und `Control.stop`; Installieren ist ein Befehl an packages (`package.find`/`package.install`), kein Code in settings. `health` misst nur den Server, keine Personen-Felder, keine Zugriffslogs. Start/Stop nur Person + Admin über das Rechte-module. `instance.set` aus der GUI und `server.start/stop` sind Rechte-Pfade: vor V1 voller Test und Opus-review (CLAUDE.md §4, Harte Grenze 2).
 4. **Einstellungen in JEDEM Programm:** Das scaffold liefert Deklarationen und Werte als Daten (Antwort auf `app.settings`) und den Menüpunkt; **Forms zeichnet** die Settings-Form; das scaffold zeichnet nie. Programme deklarieren nur (Nachtrag 02.12.2026, Pflicht „leer erlaubt“).
-5. **Eine Quelle:** dieselben Deklarationen erscheinen später im Programm `fs-settings`, Speichern/Prüfen/Wirken liegt allein im module `fs-module-setting`, keine Kopie.
+5. **Eine Quelle:** dieselben Deklarationen erscheinen später im Programm `fs-settings`, Speichern/Prüfen/Wirken liegt allein im module `fs-module-settings`, keine Kopie.
 
 **Zuständigkeit je module (CLAUDE.md §12):**
 
 | Teil | EINE Zuständigkeit | gehört NICHT hinein |
 |---|---|---|
-| `fs-module-setting` | Einstellungen speichern, deklarierte keys prüfen, Wirkung melden | Server-Betrieb, Installieren, Zeichnen, Rechte-Entscheid, Programm-Verzeichnis |
+| `fs-module-settings` | Einstellungen speichern, deklarierte keys prüfen, Wirkung melden | Server-Betrieb, Installieren, Zeichnen, Rechte-Entscheid, Programm-Verzeichnis |
 | `fs-module-server` | Facade `server` (describe/health/start/stop), systemd-Zustand, Port-Probe | server-spezifische Konfiguration, Installieren, Rechte-Entscheid, DNS-Verwaltung, Nutzermessung |
 | `fs-module-server-<name>` | EIN Fremdserver: Vorlage rendern, probe, Adressen eintragen | andere Server, Start/Stop-Logik, Rechte |
 | Vertrag `server` (fs-interfaces) | Befehle, Records, Form-Name, Fake, Konformität | Implementierung, Adapter-Code |

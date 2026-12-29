@@ -1,17 +1,17 @@
 ---
 type: Repo
-title: "fs-module-build"
+title: "fs-module-builds"
 description: "The build queue module: every build or check is a run object; one queue runs N pipes; one answer with every diagnostic; also served over MCP."
 status: draft
-resource: https://github.com/FreeSynergy-Net/fs-module-build
+resource: https://github.com/FreeSynergy-Net/fs-module-builds
 tags: [build, queue, mcp, module]
 sources:
-  - resource: https://github.com/FreeSynergy-Net/fs-module-build/blob/5da3e4d6/README.md
-  - resource: https://github.com/FreeSynergy-Net/fs-module-build/blob/5da3e4d6/CHECKLIST.md
+  - resource: https://github.com/FreeSynergy-Net/fs-module-builds/blob/5da3e4d6/README.md
+  - resource: https://github.com/FreeSynergy-Net/fs-module-builds/blob/5da3e4d6/CHECKLIST.md
 generated: {by: "process:okf-build-queue-b1", at: "2026-12-21T03:30:00Z"}
 ---
 
-# fs-module-build
+# fs-module-builds
 
 ## What it is
 

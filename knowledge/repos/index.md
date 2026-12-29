@@ -26,7 +26,7 @@
 - [fs-marketplace](fs-marketplace.md) - Marketplace program: products with groups, members, prices, stock and variants; test program, description only.
 - [fs-module-board](fs-module-board.md) - Module: stored arrangement of objects in columns and lanes; working version, not released.
 - [fs-module-broadcast](fs-module-broadcast.md) - Broadcast module: a live stream as an event with a source and targets; relay moved in from the old program; first slice, lightly tested.
-- [fs-module-build](fs-module-build.md) - Module: the build queue; every build or check is a run object, N pipes, one answer with every diagnostic, also over MCP; on main, not released.
+- [fs-module-builds](fs-module-builds.md) - Module: the build queue; every build or check is a run object, N pipes, one answer with every diagnostic, also over MCP; on main, not released.
 - [fs-module-capture](fs-module-capture.md) - Module of the capture family for screenshots of screens and windows (library and read-only service).
 - [fs-module-decision](fs-module-decision.md) - Module decision: what was decided, by which kind and procedure; v0.0.2 library only, no service.
 - [fs-module-document](fs-module-document.md) - Module document: documents and pages as AS2 objects; module, store and service, v0.0.1 released.
@@ -42,7 +42,7 @@
 - [fs-module-recipe](fs-module-recipe.md) - Recipes with ingredient lines and exact scaling of servings; slice R1 on main, v0.0.1 released.
 - [fs-module-resource](fs-module-resource.md) - Module resource: the one stock authority with the port Stock (hold, release, held, sweep); service crate on main, no tag.
 - [fs-module-rest](fs-module-rest.md) - Module rest: break reminders from active time on the device; idea and open items, no code yet.
-- [fs-module-setting](fs-module-setting.md) - The module setting: settings and profiles of one person in the database, served under the contract settings; tag v0.12.0.
+- [fs-module-settings](fs-module-settings.md) - The module setting: settings and profiles of one person in the database, served under the contract settings; tag v0.12.0.
 - [fs-module-survey](fs-module-survey.md) - Module survey: typed tables, eight question kinds, ballot box; on main with a dev patch, no tag; tag prep not landed.
 - [fs-module-table](fs-module-table.md) - Module table: records of person-defined kinds with typed fields; service slice on main, store and packaging open.
 - [fs-module-vault](fs-module-vault.md) - The module vault: a personal store for secrets as a service, values only to doors the person agreed to, audit log first; 0.0.2.

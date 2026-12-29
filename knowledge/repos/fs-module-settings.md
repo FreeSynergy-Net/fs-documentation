@@ -1,19 +1,19 @@
 ---
 type: Repo
-title: "fs-module-setting"
+title: "fs-module-settings"
 description: "The module setting: keeps the settings and profiles of one person or instance in the database and serves them under the contract settings; meant to be the only place that writes settings to disk; workspace 0.12.0, tag v0.12.0."
 status: draft
-resource: https://github.com/FreeSynergy-Net/fs-module-setting
+resource: https://github.com/FreeSynergy-Net/fs-module-settings
 tags: [module, setting, profiles]
 sources:
-  - resource: https://github.com/FreeSynergy-Net/fs-module-setting/blob/7a99378/README.md
-  - resource: https://github.com/FreeSynergy-Net/fs-module-setting/blob/7a99378/CHANGELOG.md
+  - resource: https://github.com/FreeSynergy-Net/fs-module-settings/blob/7a99378/README.md
+  - resource: https://github.com/FreeSynergy-Net/fs-module-settings/blob/7a99378/CHANGELOG.md
 generated: {by: "process:okf-module-pages", at: "2026-12-24T13:49:34Z"}
 verified:
   - {by: "process:okf-measured-at-origin", at: "2026-12-24T13:52:36Z"}
 ---
 
-# fs-module-setting
+# fs-module-settings
 
 ## What it is
 

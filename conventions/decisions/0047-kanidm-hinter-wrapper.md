@@ -27,4 +27,4 @@ Status: **Entwurf** (Strategie-Entscheid 23.11.2026; Nutzerentscheid: `kanidm_cl
 
 Status: Entwurf · der Text oben bleibt unverändert.
 
-Die Domain (und andere Adressen der Kanidm-Anbindung) ist ein deklariertes **setting** im module `fs-module-setting`, nicht Teil eines Server-Programms. Der `tls_key` bleibt im vault. Einstellungen und Server-Tab: ADR 0100, Nachtrag 02.12.2026 (2).
+Die Domain (und andere Adressen der Kanidm-Anbindung) ist ein deklariertes **setting** im module `fs-module-settings`, nicht Teil eines Server-Programms. Der `tls_key` bleibt im vault. Einstellungen und Server-Tab: ADR 0100, Nachtrag 02.12.2026 (2).
