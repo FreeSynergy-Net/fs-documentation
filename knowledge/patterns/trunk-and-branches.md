@@ -27,6 +27,8 @@ The picture: the core is the **trunk**. Everything that other parts must agree o
 
 Plural and singular follow one rule: **modules are plural, objects are singular**.
 
+Whether the other trunk names (`fs-core-os`, `fs-core-operator`) also become plural is still open with the user.
+
 ## Why
 
 1. A contract in one place cannot drift: two branches cannot each invent a slightly different version of the same word.
