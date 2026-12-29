@@ -52,3 +52,4 @@
 - Round 19 (rule 6a): decision profile-and-variant (profile = same object with other values, linked; variant = a different object of its own; the test; the person structure).
 - Round 20 (rule 6a): pattern page registry-pattern (the five words, revision, entry log, write rule as data, live view; draft).
 - Round 21 (rule 6a, C6): pattern page trunk-and-branches (root contract fs-core-<family> in the core, one branch repo per real family, root answers away fail-closed; names fs-core-os, fs-core-connections, fs-core-operator; the object family repo is fs-core-object, its root crate rename is still open); a search of the repo found no page that still names fs-os-root, fs-os-contract, fs-connection-root or fs-operator.
+- Round 22 (rule 6a, C6): five decision pages for the facts since 27.12.2026: crate-registry-sparse-index, trunk-family-names, module-unit-one-transaction, guard-human-only-words, not-built-notice-kind.

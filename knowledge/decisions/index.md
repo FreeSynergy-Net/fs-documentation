@@ -26,3 +26,8 @@ Authored pages: what was decided, in our words, with the repos it concerns. Stat
 - [Kernel diet and the three waves](kernel-diet-and-waves.md) - the kernel is mechanism only; kernel, format and display waves first; the type roots move in their own breaking release after them.
 - [Standard state words: enabled, disabled, locked, hidden, sensitive, secret, read-only](object-state-words.md) - Seven fixed state words; "lock" never "protect"; a lock is set and lifted by a human only; sensitive and secret are two levels.
 - [Profile and variant: two different things](profile-and-variant.md) - A profile is the same object with other values and goes with the original; a variant is a different object of its own and stays; the person structure from kind to program.
+- [Crate registry: the sparse index in the Repository](crate-registry-sparse-index.md) - the registry freesynergy lives in crates/ of the Repository repo; the old fs-crates index is frozen.
+- [Trunk and branch names](trunk-family-names.md) - fs-core-os, fs-core-connections, fs-core-operator; fs-core-object repo; what is still open.
+- [module_unit: one transaction for a module's writes](module-unit-one-transaction.md) - all-or-nothing writes with read-guards; module_list_owned.
+- [Guard: human-only, device-proven words](guard-human-only-words.md) - eleven words change the AI guard; state on branches.
+- [NoticeKind: what is not built yet](not-built-notice-kind.md) - one closed notice kind with a feature key; a log row per use.
