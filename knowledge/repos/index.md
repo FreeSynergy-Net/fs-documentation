@@ -36,7 +36,7 @@
 - [fs-module-log](fs-module-log.md) - Planned module: errors and events stored as log entries with a seen mark and retention as settings; idea and checklist only.
 - [fs-module-map](fs-module-map.md) - Module map: saved maps with layers as objects and offline regions with states as objects; slices MP-1 to MP-3 on main, no tag.
 - [fs-module-movie](fs-module-movie.md) - Module movie: Movie and Credit kinds with person references; first read-only slice, working version, lightly tested.
-- [fs-module-observance](fs-module-observance.md) - Module for holidays, feasts, rest times and food rules by region and tradition; nothing built yet.
+- [fs-module-occasions](fs-module-occasions.md) - Module for holidays, feasts, rest times and food rules by region and tradition; nothing built yet.
 - [fs-module-person](fs-module-person.md) - The module person: the one person of an installation (anchor and JSContact profiles) as a service; workspace 0.9.0, tag v0.8.0.
 - [fs-module-picture](fs-module-picture.md) - Module picture: Photograph and Painting with image records; tag prep on main, tag gate K1 on an unlanded branch, no tag.
 - [fs-module-recipe](fs-module-recipe.md) - Recipes with ingredient lines and exact scaling of servings; slice R1 on main, v0.0.1 released.

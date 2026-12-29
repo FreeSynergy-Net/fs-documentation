@@ -1,22 +1,22 @@
 ---
 type: Repo
-title: "fs-module-observance"
-description: "Observance module: holidays, feasts, rest times and food rules by region and tradition; nothing built yet."
+title: "fs-module-occasions"
+description: "Occasions module: holidays, feasts, rest times and food rules by region and tradition; nothing built yet."
 status: draft
-resource: https://github.com/FreeSynergy-Net/fs-module-observance
-tags: [observance, module, holidays]
+resource: https://github.com/FreeSynergy-Net/fs-module-occasions
+tags: [occasions, module, holidays]
 sources:
-  - resource: https://github.com/FreeSynergy-Net/fs-module-observance/blob/main/README.md
-  - resource: https://github.com/FreeSynergy-Net/fs-module-observance/blob/main/scaffold.toml
-  - resource: https://github.com/FreeSynergy-Net/fs-module-observance/blob/main/CHECKLIST.md
+  - resource: https://github.com/FreeSynergy-Net/fs-module-occasions/blob/main/README.md
+  - resource: https://github.com/FreeSynergy-Net/fs-module-occasions/blob/main/scaffold.toml
+  - resource: https://github.com/FreeSynergy-Net/fs-module-occasions/blob/main/CHECKLIST.md
 generated: {by: "process:okf-seed-interim", at: "2026-12-14T21:12:03Z"}
 ---
 
-# fs-module-observance
+# fs-module-occasions
 
 ## What it is
 
-The observance module: the one source of truth for what is observed where and when, namely public holidays by region, feasts and fasts by tradition, rest times and food rules. Date rules are objects and rule sets are named data. It holds no person and no practice; a person's own practice lives in the person module under strict rules. Nothing is built yet.
+The occasions module: the one source of truth for what is observed where and when, namely public holidays by region, feasts and fasts by tradition, rest times and food rules. Date rules are objects and rule sets are named data. It holds no person and no practice; a person's own practice lives in the person module under strict rules. Nothing is built yet.
 
 ## Contents
 

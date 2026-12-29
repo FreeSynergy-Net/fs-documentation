@@ -16,7 +16,7 @@ A cut is a short design note that fixes the shape of one thing before it is buil
 - ArtCraft libraries behind our traits – small pieces, one adapter each
 - quantities and money on the released Measure – octofhir-ucum (exact UCUM) inside, UCUM and ISO 4217 on the wire, one vocabulary for every module
 - weather (program fs-weather, module weather, sources, conditions, preferences, suggestions)
-- observance – holidays, food rules and rest times by region and tradition
+- occasions – holidays, personal celebrations and other secular occasions, free time and bonus periods; holidays, food rules and rest times by region and tradition
 - rest breaks (module rest, out of the box in Scaffold, switchable off)
 - frontend builder + component swap
 - two test programs – fs-recipes (units, objects, ingredients) and fs-marketplace (product-group members, GTIN, price, stock, 2D/3D) – on the new shapes
