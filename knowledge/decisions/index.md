@@ -31,3 +31,7 @@ Authored pages: what was decided, in our words, with the repos it concerns. Stat
 - [module_unit: one transaction for a module's writes](module-unit-one-transaction.md) - all-or-nothing writes with read-guards; module_list_owned.
 - [Guard: human-only, device-proven words](guard-human-only-words.md) - eleven words change the AI guard; state on branches.
 - [NoticeKind: what is not built yet](not-built-notice-kind.md) - one closed notice kind with a feature key; a log row per use.
+- [One name for repo, crate and object](one-name-repo-crate-object.md) - the user's rule; the store crate name is open.
+- [No migration musts stays](no-migration-musts-stays.md) - also after V1, until the user says otherwise.
+- [fs-os-linux is cut](fs-os-linux-cut.md) - what stays (package kinds, repo sources, process query, privilege, tool list) and what goes.
+- [CI gap: fs_os_fake rows never run](os-fake-ci-gap.md) - the cfg is not set by the shared check workflow.

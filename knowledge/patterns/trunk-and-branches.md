@@ -4,7 +4,7 @@ title: "Trunk and branches: one root contract in the core, one branch repo per r
 description: "The core is the trunk. Every object family has its root contract in the core as fs-core-<family>; each real family is its own branch repo that implements it. A branch never defines a contract of its family, and the root node answers away, fail-closed."
 status: draft
 sources:
-  - resource: "user decision 29.12.2026 (names fs-core-os, fs-core-connections, fs-core-operator)"
+  - resource: "user decision 29.12.2026 (names fs-core-os, fs-core-connections, fs-core-operators, fs-core-objects)"
 ---
 
 # Trunk and branches
@@ -22,12 +22,12 @@ The picture: the core is the **trunk**. Everything that other parts must agree o
 
 1. `fs-core-os`: the root contract of the operating-system family (before: `fs-os-root`, with the contract crate `fs-os-contract`). The real families (Linux and the others) are branch repos that implement it.
 2. `fs-core-connections`: the root contract of the connection family. It is plural (user, 29.12.2026). Before: `fs-connection-root`.
-3. `fs-core-operator`: the root contract of the operator family. Before: `fs-operator`.
-4. The object family: the REPO is `fs-core-object` (kinds, the host, the kit). Its root contract CRATE is `fs-object` today; renaming that crate to `fs-core-object` is still an open question for the user (now or at 0.11), so this page does not state it as decided.
+3. `fs-core-operators`: the root contract of the operator family (plural, user, 29.12.2026). Before: `fs-operator`.
+4. `fs-core-objects`: the root contract of the object family (kinds, the host, the kit; plural, user, 29.12.2026). Today the repo is `fs-core-object` and the root contract crate is `fs-object`; the rename is one wave.
 
-Plural and singular follow one rule: **modules are plural, objects are singular**.
+The trunk names are plural (user, 29.12.2026: all plural).
 
-Whether the other trunk names (`fs-core-os`, `fs-core-operator`) also become plural is still open with the user.
+Only whether `fs-core-os` also becomes plural is still open with the user.
 
 ## Why
 
