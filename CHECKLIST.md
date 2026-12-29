@@ -2,6 +2,7 @@
 
 These are the open items for this repo.
 
+- [ ] 29.12. `docs/en/start/stability-promise.md` is a draft. Open: (a) the owner's confirmation of section 5 (no migration required before V1, a migration with every major after V1); (b) every repository's CHANGELOG head links to the page (the tool's release check can demand the link); (c) after V1 the draft mark comes off.
 - [ ] ADR 0011: add the same one-line English status as ADR 0002 ("docs/de removed on 14.12.2026 (PR #2); English is the only documentation language").
 - [ ] `scripts/gen_decisions.py` (lines 21 and 25) still writes `docs/de/decisions`, `scripts/test_folder_indexes.sh` (line 33) copies it, and `.gitignore` (line 35) lists it: drop the German output so `docs/de` is never recreated, then re-prove that `mkdocs build --strict` after `gen_decisions.py` leaves no `site/de`.
 - [ ] German-only tools (`scripts/doc_sync.py`, the move rules, `scripts/_archive`): list them in the Python inventory and remove or replace them.
