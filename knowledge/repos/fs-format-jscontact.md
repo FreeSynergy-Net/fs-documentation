@@ -8,7 +8,7 @@ tags: [format, contacts, object-layer]
 sources:
   - resource: https://github.com/FreeSynergy-Net/fs-format-jscontact/blob/f9b127b/README.md
   - resource: https://github.com/FreeSynergy-Net/fs-format-jscontact/blob/f9b127b/CHECKLIST.md
-generated: {by: "process:c2-manual", at: "2026-12-21T00:00:00Z"}
+generated: {by: "process:okf-manual", at: "2026-12-21T00:00:00Z"}
 ---
 
 # fs-format-jscontact

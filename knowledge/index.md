@@ -9,6 +9,8 @@ license: MIT OR Apache-2.0
 
 One page per concept (OKF v0.3). Authored pages are written by the session that receives a decision. Generated pages are produced from origin by `okf-generate` and never edited by hand. The list of types and folders is in [types.md](types.md); the history is in [log.md](log.md).
 
+Provenance (`generated: {by, at}` and the `by` of a check line) names a process or a role, never a session: for example `process:okf-pointer-check` or `claude-sonnet-5-5 (repo page writer)`. The generator and a hand-written page both follow this.
+
 State: first seed (14.12.2026). Only the folders below exist so far; the others are created with their first page.
 
 - [concepts/](concepts/model-definitions.md) — the user's definitions of object, module, program, gate and workflow (authored; today one page).

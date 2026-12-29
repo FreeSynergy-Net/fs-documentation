@@ -8,7 +8,7 @@ sources:
   - resource: "internal working papers (not public)"
 x-claude-md-section: "CLAUDE-2-design.md section 2"
 verified:
-  - {by: "process:c8-okf-pointer-check", at: "2026-12-24T13:52:36Z"}
+  - {by: "process:okf-pointer-check", at: "2026-12-24T13:52:36Z"}
 ---
 
 # Everything is an object

@@ -8,9 +8,9 @@ tags: [module, setting, profiles]
 sources:
   - resource: https://github.com/FreeSynergy-Net/fs-module-setting/blob/7a99378/README.md
   - resource: https://github.com/FreeSynergy-Net/fs-module-setting/blob/7a99378/CHANGELOG.md
-generated: {by: "process:c8-okf-module-pages", at: "2026-12-24T13:49:34Z"}
+generated: {by: "process:okf-module-pages", at: "2026-12-24T13:49:34Z"}
 verified:
-  - {by: "process:c8-okf-measured-at-origin", at: "2026-12-24T13:52:36Z"}
+  - {by: "process:okf-measured-at-origin", at: "2026-12-24T13:52:36Z"}
 ---
 
 # fs-module-setting

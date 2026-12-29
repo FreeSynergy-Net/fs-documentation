@@ -8,7 +8,7 @@ tags: [objects, store, undo, log, kernel]
 sources:
   - resource: https://github.com/FreeSynergy-Net/fs-kernel-objects/blob/346de060/README.md
   - resource: https://github.com/FreeSynergy-Net/fs-kernel-objects/blob/346de060/CHANGELOG.md
-generated: {by: "process:c2-objects-050", at: "2026-12-22T04:50:00Z"}
+generated: {by: "process:okf-objects-050", at: "2026-12-22T04:50:00Z"}
 ---
 
 # fs-kernel-objects

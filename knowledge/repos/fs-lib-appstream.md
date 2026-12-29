@@ -8,7 +8,7 @@ tags: [lib, appstream]
 sources:
   - resource: https://github.com/FreeSynergy-Net/fs-lib-appstream/blob/main/README.md
   - resource: https://github.com/FreeSynergy-Net/fs-lib-appstream/blob/main/CHECKLIST.md
-generated: {by: "claude-sonnet-5-5 (c3), read from origin", at: "2026-12-21T12:00:00Z"}
+generated: {by: "claude-sonnet-5-5 (repo page writer), read from origin", at: "2026-12-21T12:00:00Z"}
 ---
 
 # fs-lib-appstream

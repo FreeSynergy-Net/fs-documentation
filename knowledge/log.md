@@ -55,3 +55,4 @@
 - Round 22 (rule 6a): five decision pages for the facts since 27.12.2026: crate-registry-sparse-index, trunk-family-names, module-unit-one-transaction, guard-human-only-words, not-built-notice-kind.
 - Round 23 (rule 6a): four decision pages of 29.12.2026: one-name-repo-crate-object, no-migration-musts-stays, fs-os-linux-cut, os-fake-ci-gap; trunk-family-names and the trunk-and-branches pattern updated (trunk names plural, state of each rename).
 - Round 24 (rule 6a): decisions format-characters-one-list and release-protection (what protects a release now that the click gate is gone); the session labels are dropped from all rounds of this log and from five older pages.
+- Round 25 (rule 6a): provenance sweep: the session labels in the `by` of generated pages and check lines are renamed to processes and roles (44 pages), one rule line in the index; no branch name in a decision page.

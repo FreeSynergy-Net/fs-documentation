@@ -8,7 +8,7 @@ tags: [build, queue, mcp, module]
 sources:
   - resource: https://github.com/FreeSynergy-Net/fs-module-build/blob/5da3e4d6/README.md
   - resource: https://github.com/FreeSynergy-Net/fs-module-build/blob/5da3e4d6/CHECKLIST.md
-generated: {by: "process:c2-build-queue-b1", at: "2026-12-21T03:30:00Z"}
+generated: {by: "process:okf-build-queue-b1", at: "2026-12-21T03:30:00Z"}
 ---
 
 # fs-module-build

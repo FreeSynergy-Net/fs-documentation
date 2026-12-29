@@ -61,7 +61,7 @@ MIT OR Apache-2.0, per `README.md` and `Cargo.toml` (`license`). `LICENSE-APACHE
 
 Blinc boundary: this repo is part of the known gap that ends when Blinc is on crates.io; the state, the pins and the end condition are on the page [Blinc boundary](../references/blinc-boundary.md), which wins over this page.
 
-Origin check, 2026-12-15: the branch `unreviewed/starter-release-070-r2` named by C1 was NOT found on origin. `unreviewed/starter-release-070` (head f186231, "release: 0.7.0 (CHANGELOG, dev patch still in)", not an ancestor of `main`) carries version 0.7.0 and git-revision pins, but no Blinc card in its `CHECKLIST.md`. So the wording above is C1's, not yet verified on origin.
+Origin check, 2026-12-15: the branch `unreviewed/starter-release-070-r2` named by the starter owner was NOT found on origin. `unreviewed/starter-release-070` (head f186231, "release: 0.7.0 (CHANGELOG, dev patch still in)", not an ancestor of `main`) carries version 0.7.0 and git-revision pins, but no Blinc card in its `CHECKLIST.md`. So the wording above is C1's, not yet verified on origin.
 
 ## Open items
 
