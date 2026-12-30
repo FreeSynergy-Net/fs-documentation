@@ -8,7 +8,7 @@ below are the board view. Function analysis only, own wording, nothing copied.
 
 **Owners (ADR 0050).** `fs-tasks` owns the JSCalendar `Task` and the board model. Everything else is reached through the
 owner's interface and not repeated here: events and calendar views by `fs-calendars`, files by `fs-files`, people by
-`fs-people`, groups, members and rights by [`fs-groups`](../../platform/groups.md), history by
+`fs-contacts`, groups, members and rights by [`fs-groups`](../../platform/groups.md), history by
 [`fs-activities`](../activities/index.md), places by `fs-maps`, messages by `fs-messages`, sign-in by the
 [identity wrapper](../../platform/identity.md).
 
@@ -58,7 +58,7 @@ Data references: [projects index](../../../data/projects/index.md) ·
 | Edit title and description of a card (`card.edit`) | Tr, We, Pl, Ta, Ji, As, Op, Re | JSCalendar `title`, `description` | implemented (core, as `task.edit`) |
 | Move a card to another column or position (`card.move`) | Tr, We, Pl, Ta, Ji, As, Op | `Update` on `task_link`, not on the task (technical.md); AS2 `Move` (origin/target) is a candidate ⚠️ open; envelope event `task.moved` | proposed |
 | Set the status of a card (`card.setStatus`) ⚠️ column vs. status is not settled: in Ta, Ji columns are statuses, in Tr, Pl free lists | Ta, Ji, Op, Re | JSCalendar `progress`; RFC 10051 `PENDING`/`FAILED`, `VSTATUS` (vendor property until JSCalendar has it) | proposed |
-| Assign people to a card (`card.assign`) | Pl, As, Op, Re | JSCalendar `participants` (role); the person comes from the `fs-people` interface | implemented (core, as `task.assign`) |
+| Assign people to a card (`card.assign`) | Pl, As, Op, Re | JSCalendar `participants` (role); the person comes from the `fs-contacts` interface | implemented (core, as `task.assign`) |
 | Set a due date (`card.setDue`) | Tr, We, Pl, As, Op, Re | JSCalendar `due` | implemented (core; queries by due range too) |
 | Show cards with a due date in the calendar, without copying (`card.setDue` effect) | Tr, Pl, As, Op, Re (calendar views); We (iCal feed); *arch.* | same `Task`; `fs-calendars` reads it through the `fs-tasks` interface (ADR 0050) | proposed |
 | Label cards with name and colour (`label.assign`) | Tr, We, Pl, As (tags) | JSCalendar `keywords` on the task; label name and colour defined on the board: gap → own | partly: keyword implemented (core, as `label.assign`); board colours not started |

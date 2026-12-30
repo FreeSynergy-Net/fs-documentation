@@ -11,8 +11,8 @@ Every app you see in FreeSynergy stands on a strong engine that knows its topic 
                 (several programs put together for one purpose)
                         │ uses
   ┌─────────────────────┴──────────────────────────────────────────────┐
-  │ Program  fs-people                       Program  fs-messages     │  ← owns the data and one open standard
-  │   Facets   Contacts · Users · AIs · …      Facets   Mail · Chat    │  ← look like apps of their own
+  │ Program  fs-contacts                     Program  fs-messages      │  ← owns the data and one open standard
+  │   Facets   Users · AIs · Partners · …      Facets   Mail · Chat    │  ← look like apps of their own
   │     Frontends  simple · classic · full …     Frontends  …          │  ← how it looks; switch any time
   │     Admin frontend (every setting)           Admin frontend        │  ← the safety net
   └─────────────────────┬──────────────────────────────────────────────┘
@@ -26,8 +26,8 @@ FreeSynergy sorts everything by **purpose**, not by what a tool looks like. To p
 
 | Kind | What it is | Has its own data? | Example |
 |------|------------|-------------------|---------|
-| **Program** | The engine for one topic. It owns the data and the rules, and one open standard. | Yes | `fs-people`, `fs-messages`, `fs-tasks` |
-| **Facet** | A part of a program that looks like an app of its own: own name, own logo, own menu entry, a fixed filter on the program's data. The program defines its facets. | No | Contacts, Users, AIs and Partners in `fs-people`; Mail and Chat in `fs-messages` |
+| **Program** | The engine for one topic. It owns the data and the rules, and one open standard. | Yes | `fs-contacts`, `fs-messages`, `fs-tasks` |
+| **Facet** | A part of a program that looks like an app of its own: own name, own logo, own menu entry, a fixed filter on the program's data. The program defines its facets. | No | Users, AIs and Partners in `fs-contacts`; Mail and Chat in `fs-messages` |
 | **Frontend** | One way of looking at a program or a facet: very simple, classic, familiar, or complete. Many per program and per facet; you can switch. | No | A simple contact list; a full contact manager |
 | **Admin frontend** | The frontend with *every* setting. Each program and each facet has one. | No | "Contacts – Settings" |
 | **Component, workbench** | A piece of screen that shows something without knowing what the data means. Frontends are built from them. | No | A calendar grid, a file manager |
@@ -39,7 +39,7 @@ A facet is the opposite of a suite: a suite brings several programs together; a 
 
 **People look for what they need, not for how it is built.** Someone wants their contacts, not "people records with the role contact". Someone wants e-mail, and does not need to know that the same engine also carries chats from Matrix. Facets give each need its own app, with a name that says what it is.
 
-**One engine keeps everything together.** Because Contacts and Users are both `fs-people`, a person you know and the account they sign in with are the same record. Because Mail and Chat are both `fs-messages`, a conversation can move from one to the other. Separate programs would copy the data and drift apart.
+**One engine keeps everything together.** Because a contact and a user account are both kept by `fs-contacts`, a person you know and the account they sign in with are the same record. Because Mail and Chat are both `fs-messages`, a conversation can move from one to the other. Separate programs would copy the data and drift apart.
 
 **Frontends let everyone choose.** The engine can do far more than any one screen shows. One person wants three buttons, another wants every detail, a third wants something that feels like the program they already know. All of them work on the same data, and can switch at any time.
 
@@ -53,7 +53,7 @@ A facet is the opposite of a suite: a suite brings several programs together; a 
 
 | Program | Facets (proposed) |
 |---------|-------------------|
-| `fs-people` | Contacts, Users, AIs, Partners (leads, customers, suppliers), Team, Members |
+| `fs-contacts` | Contacts, Users, AIs, Partners (leads, customers, suppliers), Team, Members |
 | `fs-messages` | Mail, Chat, possibly Forum |
 | `fs-files` | Gallery, Music, Videos, Documents |
 | `fs-tasks` | To-dos, Tickets |
@@ -96,8 +96,8 @@ How each category's well-known programs are analysed (functions only, nothing co
 
 ## The decisions behind this page, in simple words
 
-- **Facets** ([ADR 0061](../decisions/0061-facetten.md)). People look for "Contacts", not for "people records". So a program can show parts of itself as apps of their own, with their own name and icon. You install Contacts; the program `fs-people` comes along. Every program and every facet also has an **admin frontend** with every setting, as a safety net.
-- **One command** ([ADR 0063](../decisions/0063-ein-programm-ein-befehl.md)). Every program is one command with the program's name, `fs-tasks`, `fs-people`, and subcommands like `git` has them. Without arguments it opens the window. A facet has a command of its own that is a link to its program, for example `fs-contacts`.
+- **Facets** ([ADR 0061](../decisions/0061-facetten.md)). People look for "Contacts", not for "people records". So a program can show parts of itself as apps of their own, with their own name and icon. You install Contacts; the program `fs-contacts` comes along. Every program and every facet also has an **admin frontend** with every setting, as a safety net.
+- **One command** ([ADR 0063](../decisions/0063-ein-programm-ein-befehl.md)). Every program is one command with the program's name, `fs-tasks`, `fs-contacts`, and subcommands like `git` has them. Without arguments it opens the window. A facet has a command of its own that is a link to its program, for example `fs-users`.
 - **Packages live in Git** ([ADR 0062](../decisions/0062-paket-repos-in-git.md)). Programs are not tied to one website. A catalog lists them, each version is a Git tag, everything is signed, and anyone who can host Git can mirror it. You trust the signatures, not the place.
 - **Version numbers** ([ADR 0064](../decisions/0064-versionen-ab-0-0-1.md)). Everything starts at `0.0.1` and counts up in the last place. `0.1.0` is given when a person can use a program and it passes the owner's hands-on test, `1.0.0` when two independent users use its interface. A high number should not promise more than we can show.
 - **The same window everywhere** ([ADR 0065](../decisions/0065-standard-fensterhuelle.md), accepted in principle, details still a proposal). Every window has the same basics: a standard menu with fixed shortcuts, an "About" with the version one click away, help on F1 (from the wiki if it is installed, otherwise from this documentation), messages that belong to their cause and never linger in the wrong view, errors that are never silent, and a restart after an update.

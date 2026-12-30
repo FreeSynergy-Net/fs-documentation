@@ -70,7 +70,7 @@ In the window, or on the command line:
 
 ```bash
 fs-packages install fs-tasks
-fs-packages install fs-people
+fs-packages install fs-contacts
 fs-packages installed
 ```
 

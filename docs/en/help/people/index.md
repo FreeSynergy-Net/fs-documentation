@@ -10,8 +10,8 @@ FreeSynergy People holds the people in your life. Each person is one card, and a
 
 ## How to start
 
-1. Open the program with `fs-people`. If no people server is running, the program starts one for you.
+1. Open the program with `fs-contacts`. If no people server is running, the program starts one for you.
 2. Press **New** to add the first person.
 3. Type a name and press **Save**.
 
-If you want your people to stay inside the one window and not be shared, start with `fs-people --local`.
+If you want your people to stay inside the one window and not be shared, start with `fs-contacts --local`.

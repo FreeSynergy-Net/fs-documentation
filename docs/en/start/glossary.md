@@ -4,9 +4,9 @@ Short explanations of the words we use. Behind the words are decisions you can r
 
 **App.** What people see and install. Everything is called an app on the outside, whether it is a program, a facet or a frontend. "Facet" and "program" are words for us and for this documentation.
 
-**Program.** The engine for one topic: people, tasks, files, messages. It owns the data, the rules and one open standard. Example: `fs-people`. See [Programs](../programs/index.md).
+**Program.** The engine for one topic: people, tasks, files, messages. It owns the data, the rules and one open standard. Example: `fs-contacts`. See [Programs](../programs/index.md).
 
-**Facet.** A part of a program that looks like an app of its own, with its own name, logo and menu entry, and a fixed filter on the program's data. It has no data of its own. Example: Contacts and Users are facets of `fs-people`. A facet is the opposite of a suite. Each facet also has a command of its own, for example `fs-contacts` ([ADR 0061](../decisions/0061-facetten.md), [ADR 0063](../decisions/0063-ein-programm-ein-befehl.md)).
+**Facet.** A part of a program that looks like an app of its own, with its own name, logo and menu entry, and a fixed filter on the program's data. It has no data of its own. Example: Users and AIs are facets of `fs-contacts`. A facet is the opposite of a suite. Each facet also has a command of its own, for example `fs-users` ([ADR 0061](../decisions/0061-facetten.md), [ADR 0063](../decisions/0063-ein-programm-ein-befehl.md)).
 
 **Frontend.** One way of looking at a program or a facet: very simple, classic, familiar, or complete. There are many for each; you can switch at any time and your data stays where it is.
 

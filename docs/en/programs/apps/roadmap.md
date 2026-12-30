@@ -18,7 +18,7 @@ Everything is sorted by purpose, not by what a tool looks like. Four questions d
 Every topic has one [interface](../../interfaces/index.md), the same for every provider. **Each standard has exactly one
 owning program, so there is one point of truth,** and other programs reach it through that interface.
 
-Stand-alone apps without their own data are **facets** (ADR 0061): the gallery is a facet of `fs-files`, Contacts a facet of `fs-people`. See [what is what](../index.md#how-it-is-built).
+Stand-alone apps without their own data are **facets** (ADR 0061): the gallery is a facet of `fs-files`, Users a facet of `fs-contacts`. See [what is what](../index.md#how-it-is-built).
 
 ## Programs
 
@@ -28,7 +28,7 @@ Stand-alone apps without their own data are **facets** (ADR 0061): the gallery i
 | Sign in, system access | [identity wrapper](../platform/identity.md) over Kanidm | Planned |
 | Belong together, decide who may do what | [`fs-groups`](../platform/groups.md) | Draft interface, code in progress, **new** |
 | Keep and find anything | [`fs-files`](files/design.md) | Provisional draft interface, code in progress |
-| Know who someone is, with roles | [`fs-people`](https://github.com/FreeSynergy/fs-people) | Core with roles and draft interface, no GUI |
+| Know who someone is, with roles | [`fs-contacts`](https://github.com/FreeSynergy/fs-contacts) | Core with roles and draft interface, no GUI |
 | Be somewhere at some time | [`fs-calendars`](https://github.com/FreeSynergy/fs-calendar) | Core exists, no GUI |
 | Know where | [`fs-maps`](https://github.com/FreeSynergy/fs-maps) | Core exists, no GUI |
 | Write and know together | [`fs-texts`](https://github.com/FreeSynergy/fs-wiki) (crate `fs-texts`) | Core exists; first workbench in [`fs-components`](https://github.com/FreeSynergy/fs-components) v0.0.1, app not finished |
@@ -97,14 +97,14 @@ The closed-source products were checked only partly; each note lists what was ve
 ## Open decisions
 
 - **Connecting without a server (ADR 0059).** Every client becomes a node, so that people in one room can vote or share a whiteboard, keep the data, and carry on if the moderator drops out. `iroh` is the candidate, behind an interface. Nothing is built; anonymous votes without a server and a room with no network at all are open.
-- **Contacts are profiles (ADR 0058).** A contact is a profile that I wrote, or that someone shows me. Whoever stands behind it and takes part has keys and rights, and those are never part of a profile. `fs-people` stays one program. Details open, not built.
+- **Contacts are profiles (ADR 0058).** A contact is a profile that I wrote, or that someone shows me. Whoever stands behind it and takes part has keys and rights, and those are never part of a profile. `fs-contacts` stays one program. Details open, not built.
 
 | # | Question | Recommendation |
 |---|----------|----------------|
 | 1 | Should views also be stand-alone programs? | **Decided (2026-11-07):** yes, as their own starters without data of their own; technically they stay frontends. Named **facets** in ADR 0061 ([what is what](../index.md#how-it-is-built)) |
 | 2 | Prompt for export on leaving? | **Decided (2026-11-07):** ask once, with "remember my answer"; everything is saved anyway, this is only about export to a file ([details](files/design.md#saving-and-exporting)) |
 
-**Decided on 2026-11-06:** one `fs-people`, each person with several [roles](../../interfaces/roles.md); codecs are outsourced, open ones first; every existing core is reworked against the interface catalogue, and all interfaces live in
+**Decided on 2026-11-06:** one `fs-contacts`, each person with several [roles](../../interfaces/roles.md); codecs are outsourced, open ones first; every existing core is reworked against the interface catalogue, and all interfaces live in
 [`fs-interfaces`](https://github.com/FreeSynergy/fs-interfaces). Live collaboration merges properties with a logical clock and uses a CRDT only for shared text (`loro` and
 `yrs` to be compared when needed).
 

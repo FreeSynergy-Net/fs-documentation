@@ -22,6 +22,6 @@ Decided by the user. The two words are not interchangeable.
 2. **Instances**: real people, and "me".
 3. **Profiles**: linked instances that show a selection of the values of the original.
 4. The module **person**: stores and serves all of them and adds the functions.
-5. The program **fs-people**: shows them. It holds no data and no code.
+5. The program **fs-contacts**: shows them. It holds no data and no code.
 
 Written on 25.12.2026 from the user's decision; written with the help of an AI assistant (Claude).

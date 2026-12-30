@@ -11,7 +11,7 @@ Status: **pre-release, early.** See "Where it stands today" below before you try
 - **Signed, or not at all.** Every package must carry a valid OpenPGP signature from a trusted key, or it cannot be installed. This is not a warning you can click away: in the code, an unsigned package cannot even be handed to the installer. A checksum alone does not count as a signature.
 - **Packages live in Git** ([ADR 0062](../../decisions/0062-paket-repos-in-git.md)). A catalog repository holds the list of apps in the open AppStream format, with signed metadata following the TUF specification (The Update Framework). Each version of a package is a Git tag with the finished packages and their signatures. The Store fetches only that one tag, never the whole history. Any place that can host Git can be a mirror; trust hangs on the signatures, not on the place. HTTPS stays a second way, for example GitHub releases.
 - **Facets are apps of their own** ([ADR 0061](../../decisions/0061-facetten.md)). The catalog lists every facet, such as Contacts, as an app with its own logo. Installing it installs the program behind it, here People. Installing a second facet of the same program adds only its menu entry and frontends.
-- **One program, one command** ([ADR 0063](../../decisions/0063-ein-programm-ein-befehl.md)). The Store is the command `fs-packages`. Without arguments it opens the window. With subcommands it works like `git`: `fs-packages sources`, `fs-packages available`, `fs-packages install <package>`, `fs-packages update`, `fs-packages installed`. Each facet gets a command of its own, a link to its program (`fs-contacts` for `fs-people`), which the Store creates on install.
+- **One program, one command** ([ADR 0063](../../decisions/0063-ein-programm-ein-befehl.md)). The Store is the command `fs-packages`. Without arguments it opens the window. With subcommands it works like `git`: `fs-packages sources`, `fs-packages available`, `fs-packages install <package>`, `fs-packages update`, `fs-packages installed`. Each facet gets a command of its own, a link to its program (`fs-users` for `fs-contacts`), which the Store creates on install.
 - **Your list of sources.** Packages come from a list of Git sources. You can add your own. The built-in FreeSynergy source can be switched off but never removed, so the way back always stays.
 
 ## Where it stands today
@@ -26,7 +26,7 @@ Status: **pre-release, early.** See "Where it stands today" below before you try
 
 - The full catalog: [Catalog](https://github.com/FreeSynergy/fs-catalog) offers only the Store, Tasks and People so far. What exists of the TUF metadata is in the Store's DESIGN.md.
 - Replacing the running Store by itself.
-- Facet commands (`fs-contacts` and the like): the format is provisional and not built.
+- Facet commands (`fs-users` and the like): the format is provisional and not built.
 - Windows, and checks for key expiry.
 - The name and the crate names are provisional.
 

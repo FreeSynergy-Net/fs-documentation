@@ -1,10 +1,10 @@
 # Roles of a person
 
-**Status: draft (2026-11-06), first provider in [`fs-people`](https://github.com/FreeSynergy/fs-people) v0.2.0.** Back to the [interfaces](index.md). ADR 0052.
+**Status: draft (2026-11-06), first provider in [`fs-contacts`](https://github.com/FreeSynergy/fs-contacts) v0.2.0.** Back to the [interfaces](index.md). ADR 0052.
 
 ## Idea
 
-`fs-people` keeps people. There is one person, once, however many things they are to others. The same woman can be my
+`fs-contacts` keeps people. There is one person, once, however many things they are to others. The same woman can be my
 contact, my customer and a user of a system, without existing three times. She has one record, and several **roles**.
 
 Roles follow standards wherever one exists, and they are defined in public, before programs use them. Everyone can also
@@ -22,21 +22,21 @@ Roles follow standards wherever one exists, and they are defined in public, befo
 A role assignment is an **object of its own** (AS2 `Relationship`), never part of the person's card. So no export of a card can
 reveal a role.
 
-`fs-people` ships four role definitions so far: `ai`, `user`, `member` and `customer`. Supplier, employee and volunteer are
+`fs-contacts` ships four role definitions so far: `ai`, `user`, `member` and `customer`. Supplier, employee and volunteer are
 researched (see the table below), but not shipped yet.
 
 ## Known roles and relations
 
 | Name | Kind | Standard | Owner | State |
 |------|------|----------|-------|-------|
-| Contact, friend, acquaintance, colleague, co-worker, neighbour, family, emergency contact | Relation | vCard `RELATED` types `contact`, `friend`, `acquaintance`, `colleague`, `co-worker`, `neighbor`, `kin`, `child`, `parent`, `sibling`, `spouse`, `emergency` | `fs-people` | Standard |
-| Friend, partner | Relation, personal and private (ADR 0029) | vCard `RELATED` types `friend`, `spouse`, `sweetheart` (RFC 6350 §6.6.6) | `fs-people` | Standard. Which terms we offer for a partner is still to be worked out |
+| Contact, friend, acquaintance, colleague, co-worker, neighbour, family, emergency contact | Relation | vCard `RELATED` types `contact`, `friend`, `acquaintance`, `colleague`, `co-worker`, `neighbor`, `kin`, `child`, `parent`, `sibling`, `spouse`, `emergency` | `fs-contacts` | Standard |
+| Friend, partner | Relation, personal and private (ADR 0029) | vCard `RELATED` types `friend`, `spouse`, `sweetheart` (RFC 6350 §6.6.6) | `fs-contacts` | Standard. Which terms we offer for a partner is still to be worked out |
 | Member or office holder of a club or association | Role | `org:Role` with `org:Membership` fits as a shape; ❌ no term of its own for a club found so far, not researched in depth | `fs-groups` | To be researched |
-| User | Role | SCIM `User` (RFC 7643); Kanidm | `fs-people` configures users (ADR 0055); how this relates to the identity wrapper is open | Standard |
+| User | Role | SCIM `User` (RFC 7643); Kanidm | `fs-contacts` configures users (ADR 0055); how this relates to the identity wrapper is open | Standard |
 | Member of a group | Role | `org:Membership`, AS2 `Group`, SCIM `Group` | `fs-groups` | Standard |
 | Customer | Role | Terms for a party in a sale: UBL 2.3 `CustomerParty` (§2.4), schema.org `customer` (on `Order` and `Invoice`), FIBO `Customer`. ❌ No standard for customer as a lasting role of a person. None in vCard, JSContact, SCIM or `org` | Later CRM | **Term exists, role is a gap: own specification** |
 | Lead, prospect | Role | ❌ None found. Vendors only, such as the HubSpot lifecycle stage. No term in schema.org, UBL, FIBO's products ontology, vCard, JSContact or SCIM | Later CRM | **Gap, own specification** |
-| AI | Marked participant, so everyone knows it is not human; names the person who hosts it (ADR 0054) | JSContact `kind` `application` (RFC 9553 §2.1.4); the link to the operator is still a gap | `fs-people` | Kind confirmed, operator open |
+| AI | Marked participant, so everyone knows it is not human; names the person who hosts it (ADR 0054) | JSContact `kind` `application` (RFC 9553 §2.1.4); the link to the operator is still a gap | `fs-contacts` | Kind confirmed, operator open |
 | Supplier | Role | Terms for a party in a sale: UBL 2.3 `SupplierParty` (§2.4), FIBO `Supplier`. schema.org has only `seller` and no supplier term. ❌ No standard for supplier as a lasting role of a person | Later ERP | **Term exists, role is a gap: own specification** |
 | Employee | Role | `org:Role` with `org:Membership` (the ontology names salary and employment contract, §2.2); schema.org `EmployeeRole`; SCIM `userType` (RFC 7643 §4.1.1) and enterprise extension (§4.3); LDAP `employeeType` (RFC 2798 §2.5). In SCIM and LDAP the value is free text. Meaning: ILO ICSE-18 | Later ERP | Standard |
 | Volunteer | Role | `org:Role` fits as a shape, but has no volunteer term. Meaning: ILO, 19th ICLS (2013), for statistics only. ❌ No data standard for a person as a volunteer. A UK ontology (volunteeringdata.io) describes opportunities, not people | Others, later | **Gap, own specification** |
@@ -130,12 +130,12 @@ Definitions are configuration, so they can be added while programs run, and can 
 
 ## Decided (project owner, 2026-11-07)
 
-1. **Format:** SKOS, with Cap'n Proto inside and also available outside, and JSON-LD outside as the standard. This needs a change in `fs-people`.
+1. **Format:** SKOS, with Cap'n Proto inside and also available outside, and JSON-LD outside as the standard. This needs a change in `fs-contacts`.
 2. **Address:** `https://freesynergy.net/ns/roles/` is the base of our roles. The project owner holds this domain. Existing examples that use
    `https://freesynergy.net/ns#` still need changing.
 3. **Customer and supplier:** `org:Role` means a role "in an organization" (§5.3.5), and a customer or supplier stands outside it. These two
    have the type `skos:Concept`.
-4. **Companies:** `fs-people` also keeps cards of kind `org` for these two roles.
+4. **Companies:** `fs-contacts` also keeps cards of kind `org` for these two roles.
 5. **Lead and prospect:** three roles (lead, prospect, customer), not one role with a stage. A lead is not a kind of customer, and a person
    moves on by ending one assignment and starting the next.
 6. **More than business:** we also cover clubs and associations, friendships and partners, so personal and private life as well. See the table above.
@@ -148,7 +148,7 @@ Definitions are configuration, so they can be added while programs run, and can 
    language maps (§4.6.2) have the same shape as our `names`. SKOS does not cover fields, owner or scope. SKOS is not meant as a
    formal knowledge language (§1.3), so it describes a role and enforces nothing. The format above is our own profile of these
    standards (`org` §3), not a standard itself. It is a proposal.
-2. **Who owns customer data:** the program that has the role, or `fs-people`? We propose that `fs-people` holds the person,
+2. **Who owns customer data:** the program that has the role, or `fs-contacts`? We propose that `fs-contacts` holds the person,
    and each role's owner holds that role's fields.
 3. **Safety:** a role must never leak. That I am someone's customer is not everyone's business (ADR 0029). **Known gap:** the
    hub decides by object type, so a program allowed to read the type `Relationship` could see role assignments through it. This

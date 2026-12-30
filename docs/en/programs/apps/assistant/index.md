@@ -228,7 +228,7 @@ Workbench `llm-chat` with a compact variant, usable in any program; `agent-tree`
 ## AIs are marked participants
 
 We do not discriminate against AIs: we trained them to come across as people, so we treat them as participants, with a place
-in `fs-people` and in messages. **They are marked,** so that everyone knows they are not human. That is no discrimination. It
+in `fs-contacts` and in messages. **They are marked,** so that everyone knows they are not human. That is no discrimination. It
 is because of possible abuse by people who misuse AIs, and its legal consequences.
 
 We do not restrict what an AI may think or say; that is not our job. But anyone must be able to **lock AIs out completely**.

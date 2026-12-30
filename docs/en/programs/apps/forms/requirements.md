@@ -21,7 +21,7 @@ Status: `implemented` · `planned` · `proposed`
 | Required questions and validation (`question.validate`) | ⚠️ | gap | proposed |
 | Publish, close, reopen (`survey.publish`, `survey.close`) | ⚠️ | AS2 `closed` | proposed |
 | Choose the anonymity level and show it to respondents (`survey.anonymity`) | *arch.* ([design](design.md#anonymity)) | gap | proposed |
-| Invite people and groups (`survey.invite`) | ⚠️ | people via the `fs-people` interface, groups via `fs-groups`, the message via `fs-messages` | proposed |
+| Invite people and groups (`survey.invite`) | ⚠️ | people via the `fs-contacts` interface, groups via `fs-groups`, the message via `fs-messages` | proposed |
 | Open, answer, save and resume, submit (`survey.open`, `response.save`, `response.submit`) | ⚠️ | gap | proposed |
 | See results as totals and charts (`result.summary`) | ⚠️ | derived; the charts come from the [charts component](../../../components/charts.md), shown as a result dashboard view | proposed |
 | Export results (`result.export`) | ⚠️ | CSV ⚠️; DDI ⚠️ | proposed |

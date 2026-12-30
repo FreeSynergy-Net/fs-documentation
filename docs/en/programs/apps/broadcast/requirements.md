@@ -8,7 +8,7 @@ page only names what a call program would reuse (WHIP/WHEP ingest and playback) 
 
 **Owners (ADR 0050).** `fs-broadcast` owns the topic "live media" (WHIP, WHEP, enhanced RTMP; see the
 [interface catalogue](../../../interfaces/index.md)). Recordings and videos are kept by [`fs-files`](../files/design.md);
-events by `fs-calendars`; people and sign-in by `fs-people` and the [identity wrapper](../../platform/identity.md);
+events by `fs-calendars`; people and sign-in by `fs-contacts` and the [identity wrapper](../../platform/identity.md);
 chats by `fs-messages`. Those are reached through their interfaces and are not specified here.
 
 Status: `implemented` · `planned` · `proposed`

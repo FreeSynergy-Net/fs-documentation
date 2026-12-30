@@ -72,7 +72,7 @@ the top admin (ADR 0056). Giving admin status to people by how much they take pa
 
 ## Who gets rights
 
-Someone gets rights only if an admin allows it. Kanidm only lists people who really have the rights. Everyone in Kanidm is also in `fs-people`, but not everyone in `fs-people` is in Kanidm (ADR 0056).
+Someone gets rights only if an admin allows it. Kanidm only lists people who really have the rights. Everyone in Kanidm is also in `fs-contacts`, but not everyone in `fs-contacts` is in Kanidm (ADR 0056).
 
 ## What we keep, what Kanidm keeps
 

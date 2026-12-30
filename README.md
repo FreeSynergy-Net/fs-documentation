@@ -24,7 +24,7 @@ Tags are as of 2026-11-17 (checked against GitHub); the status wording is as of 
 
 | Program | Purpose | Repo | Status |
 |---------|---------|------|--------|
-| People | know who someone is | [fs-people](https://github.com/FreeSynergy-Net/fs-people) | Core and a first window, `v0.0.14` |
+| People | know who someone is | [fs-contacts](https://github.com/FreeSynergy-Net/fs-contacts) | Core and a first window, `v0.0.14` |
 | Calendar | be somewhere at some time | [fs-calendars](https://github.com/FreeSynergy-Net/fs-calendars) | Core and a first window, `v0.0.5` |
 | Tasks | know what to do next | [fs-tasks](https://github.com/FreeSynergy-Net/fs-tasks) | Core and a first window (list and status view, no real boards), `v0.0.10` |
 | Files | keep and find anything | [fs-files](https://github.com/FreeSynergy-Net/fs-files) | Core and server, no window, `v0.0.11` |

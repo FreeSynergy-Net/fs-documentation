@@ -50,7 +50,7 @@ Capacity and baselines belong to [`fs-resources`](../resources/index.md).
 | `Boards` (placeholder) | `board.open`, `board.create`, `column.create`, `column.limit`, `card.move` |
 | `subscribe` | Live changes |
 
-Attachments go through `fs-files`, people through `fs-people`, groups through `fs-groups`.
+Attachments go through `fs-files`, people through `fs-contacts`, groups through `fs-groups`.
 
 ## Views
 

@@ -96,7 +96,7 @@ No Linux program is a template. Measures and sources: `docs/en/components/styles
 
 | Program | Owns (standard) | Uses | Facets (proposed) | Suites | Analysed programs (functions) |
 |---------|-----------------|------|-------------------|--------|-------------------------------|
-| `fs-people` | `Person` (JSContact `Card`) | groups, files | Contacts, Users, AIs, Partners, Team, Members | Groupware, CRM, Democracy | GNOME Contacts, KAddressBook, Monica, Nextcloud Contacts |
+| `fs-contacts` | `Person` (JSContact `Card`) | groups, files | Contacts, Users, AIs, Partners, Team, Members | Groupware, CRM, Democracy | GNOME Contacts, KAddressBook, Monica, Nextcloud Contacts |
 | `fs-groups` | `Group`, membership (AS2, SCIM) | people | Groups | all | **none analysed** |
 | identity (`fs-identity`) | account, sign-in (Kanidm wrapper) | people | Users (with people) | all | **none analysed** |
 | `fs-vault` | secret: password, passkey, TOTP, keys (CXF, Secret Service) | people, groups | Passwords, Keys | all | to research: 1Password, Apple Passwords, Bitwarden, KeePassXC (ADR 0067) |
