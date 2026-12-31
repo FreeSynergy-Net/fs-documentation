@@ -1,12 +1,12 @@
 # Glossary
 
-Short explanations of the words we use. Behind the words are decisions you can read in [Decisions](../decisions/index.md).
+Short explanations of the words we use. Behind the words are decisions you can read in Decisions.
 
 **App.** What people see and install. Everything is called an app on the outside, whether it is a program, a facet or a frontend. "Facet" and "program" are words for us and for this documentation.
 
 **Program.** The engine for one topic: people, tasks, files, messages. It owns the data, the rules and one open standard. Example: `fs-contacts`. See [Programs](../programs/index.md).
 
-**Facet.** A part of a program that looks like an app of its own, with its own name, logo and menu entry, and a fixed filter on the program's data. It has no data of its own. Example: Users and AIs are facets of `fs-contacts`. A facet is the opposite of a suite. Each facet also has a command of its own, for example `fs-users` ([ADR 0061](../decisions/0061-facetten.md), [ADR 0063](../decisions/0063-ein-programm-ein-befehl.md)).
+**Facet.** A part of a program that looks like an app of its own, with its own name, logo and menu entry, and a fixed filter on the program's data. It has no data of its own. Example: Users and AIs are facets of `fs-contacts`. A facet is the opposite of a suite. Each facet also has a command of its own, for example `fs-users` (ADR 0061, ADR 0063).
 
 **Frontend.** One way of looking at a program or a facet: very simple, classic, familiar, or complete. There are many for each; you can switch at any time and your data stays where it is.
 
@@ -24,6 +24,6 @@ Short explanations of the words we use. Behind the words are decisions you can r
 
 **Store.** FreeSynergy.Packages, the app from which you install, update and extend everything else. See [the Store](../programs/platform/packages.md).
 
-**Catalog.** The list of packages a source offers: name, logo, description, versions and facets, in the open AppStream format, with signatures. See [ADR 0062](../decisions/0062-paket-repos-in-git.md).
+**Catalog.** The list of packages a source offers: name, logo, description, versions and facets, in the open AppStream format, with signatures. See ADR 0062.
 
 **Pre-release.** A first version for trying and testing, published openly and labelled honestly. It can be wrong.

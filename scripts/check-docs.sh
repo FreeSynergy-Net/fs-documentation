@@ -22,8 +22,7 @@ MKDOCS="$(command -v mkdocs || true)"
 [ -n "$MKDOCS" ] && ! "$MKDOCS" --version >/dev/null 2>&1 && MKDOCS=""
 [ -z "$MKDOCS" ] &&[ -x /srv/FreeSynergy/.scratch/venv-mkdocs/bin/mkdocs ] && MKDOCS=/srv/FreeSynergy/.scratch/venv-mkdocs/bin/mkdocs
 if [ -n "$MKDOCS" ]; then
-  echo "== gen_decisions.py + mkdocs build --strict"
-  python3 scripts/gen_decisions.py >/dev/null || { echo "FAILED: gen_decisions.py" >&2; fail=1; }
+  echo "== mkdocs build --strict"
   site="$(mktemp -d)"
   "$MKDOCS" build --strict -d "$site" >"$site.log" 2>&1 || { echo "FAILED: mkdocs build --strict" >&2; grep -E "^(WARNING|ERROR)|Aborted" "$site.log" | head -15; fail=1; }
   rm -rf "$site" "$site.log"

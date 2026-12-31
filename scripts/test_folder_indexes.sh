@@ -30,7 +30,6 @@ python3 scripts/gen_folder_indexes.py --root "$t/g" >/dev/null
 if [ -x "$MKDOCS" ] || command -v "$MKDOCS" >/dev/null; then
   for case in broken folder; do
     rm -rf "$t/w"; mkdir "$t/w"; cp -r mkdocs.yml docs "$t/w/"
-    python3 scripts/gen_decisions.py >/dev/null; cp -r docs/en/decisions "$t/w/docs/en/"; cp -r docs/de/decisions "$t/w/docs/de/"
     if [ "$case" = broken ]; then printf '\n[kaputt](gibt-es-nicht.md)\n' >> "$t/w/docs/en/index.md"
     else mkdir -p "$t/w/docs/en/zz-leer"; printf '# Leer\n' > "$t/w/docs/en/zz-leer/seite.md"
          printf '\n[ordner](zz-leer/)\n' >> "$t/w/docs/en/index.md"; fi

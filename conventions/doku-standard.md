@@ -1,7 +1,7 @@
 # FreeSynergy Documentation System
 
 Authoring standard for the documentation. Durable rules and decisions live in
-[`CONVENTIONS.md`](CONVENTIONS.md) and `decisions/`. This file describes the concrete
+[`CONVENTIONS.md`](CONVENTIONS.md) and [`product-decisions.md`](product-decisions.md). This file describes the concrete
 file sets and layout agents must follow when writing docs.
 
 ## 📚 Project Structure and Conventions
@@ -17,7 +17,7 @@ fs-documentation/
 │   │   ├── interactions/   # gestures/ + animations/  (Querschnitt)
 │   │   └── data/           # standardisierte Daten (standards, mappings, formate, modelle, felder, konventionen, api)
 │   └── de/                 # Deutsch (zweite Sprache, wird mitgezogen)
-├── conventions/            # Regeln + Gedaechtnis (CONVENTIONS.md, decisions/, doku-standard.md)
+├── conventions/            # Regeln + Gedaechtnis (CONVENTIONS.md, product-decisions.md, doku-standard.md)
 ├── todo/                   # Aufgaben je Modell (qwen / translator / opus)
 ├── temp/                   # unsortiert
 ├── scripts/                # Generatoren/Pruefer (Schattenbaum)
@@ -449,7 +449,7 @@ Every area has an `index.md` that lists all entries in a table and documents the
 
 Superseded the old "6-File-Per-Program" structure (2026-11-05). The binding rules:
 
-- **File set and paths:** `conventions/decisions/0012-frontends-mit-versionen.md`
+- **File set and paths:** ADR 0012 (frontends with versions, in git history)
   (`programs/<level>/<category>/frontends/<program>/<version>/`, required vs. if-needed files,
   `themes/`, suites with `shared/` and `apps.md`).
 - **Templates to copy:** `conventions/templates/frontend/` and `conventions/templates/suite/`.

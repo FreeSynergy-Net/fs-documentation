@@ -132,9 +132,9 @@ search = [
 
 | Place | Statement [B] |
 |-------|---------------|
-| `conventions/decisions/0070-thema-storage.md`, line 145 ("Huge trees") | `list` only one level with a cursor; search in the provider (flag `search`) |
-| `conventions/decisions/0067-tresor-und-verschluesselung.md`, lines 23-43 | search over encrypted data is the device's task; blind index (HMAC) for exact search |
-| `conventions/decisions/0086-gespeichert-wird-typisiert.md`, line 52 | search and queries run on the tables (`text`, `text_mark`); the index is never searched |
+| ADR 0070 (in git history), "Huge trees" ("Huge trees") | `list` only one level with a cursor; search in the provider (flag `search`) |
+| ADR 0067 (in git history) | search over encrypted data is the device's task; blind index (HMAC) for exact search |
+| ADR 0086 (in git history) | search and queries run on the tables (`text`, `text_mark`); the index is never searched |
 
 The PLAN files mentioning JMAP and search (`PLAN-angleichung-teil2/3`, `PLAN-insel-module`, `katalog-plan/ANFORDERUNGEN-baukasten`) match by text; their content has not been evaluated [B: hits only].
 

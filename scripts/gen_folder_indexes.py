@@ -12,7 +12,6 @@ heading). No invented text. Works on docs/en and docs/de separately.
 - Idempotent: a second run changes nothing. Stale generated pages (folder no longer linked,
   or a real index.md appeared next to it) are removed.
 - Committed (like gen_frontend_indexes.py / gen_component_indexes.py), checked in CI with --check.
-  (gen_decisions.py is different: it copies files from another place, so its output is ignored.)
 
 Options: --check  exit 1 if anything would change     --dry-run  report only
 """

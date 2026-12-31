@@ -4,7 +4,7 @@
 
 Tasks keeps what you, or your group, have to do. Each task can have a due date, a status, labels and links to other tasks. It answers one question: what do I, or we, do next?
 
-**Command:** `fs-tasks`, one command per program with subcommands ([ADR 0063](../../../decisions/0063-ein-programm-ein-befehl.md); programs are switched over when they are next touched, so not every one is yet).
+**Command:** `fs-tasks`, one command per program with subcommands (ADR 0063; programs are switched over when they are next touched, so not every one is yet).
 
 ## What is different here
 
@@ -22,7 +22,7 @@ Not there yet: real boards (the status view is not a board; moving a card change
 
 ## Planned facets
 
-Facets are parts of a program that look like apps of their own ([ADR 0061](../../../decisions/0061-facetten.md)). Each gets its own command, a link to `fs-tasks` ([ADR 0063](../../../decisions/0063-ein-programm-ein-befehl.md)).
+Facets are parts of a program that look like apps of their own (ADR 0061). Each gets its own command, a link to `fs-tasks` (ADR 0063).
 
 Proposed, not built:
 

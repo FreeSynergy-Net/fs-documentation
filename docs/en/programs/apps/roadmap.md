@@ -110,4 +110,4 @@ The closed-source products were checked only partly; each note lists what was ve
 
 ## What is decided
 
-ADR 0044 to 0054 in [`conventions/decisions`](https://github.com/FreeSynergy/fs-documentation/tree/main/conventions/decisions).
+ADR 0044 to 0054 (in git history).

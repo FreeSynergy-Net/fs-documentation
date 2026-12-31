@@ -45,9 +45,6 @@ jobs:
           python scripts/gen_folder_indexes.py --check
           bash scripts/test_folder_indexes.sh
 
-      - name: Publish the decision records (copied from conventions/decisions)
-        run: python scripts/gen_decisions.py
-
       - name: Build MkDocs site
         run: |
           mkdocs build --strict

@@ -20,7 +20,7 @@ Why we do this is written down in the [manifesto](https://freesynergy.github.io/
 
 ## The programs
 
-Tags are as of 2026-11-17 (checked against GitHub); the status wording is as of 2026-11-08 and has not been re-checked. "Core" means the engine works and is tested, but there is nothing to click yet. "First window" means a provisional window exists. Version numbers start at `0.0.1` and count up in the last place; `0.1.0` is given only when a person can use the program and it passes the owner's hands-on test, `1.0.0` only when two independent users use its interface ([ADR 0064](https://github.com/FreeSynergy-Net/fs-documentation/blob/main/conventions/decisions/0064-versionen-ab-0-0-1.md)).
+Tags are as of 2026-11-17 (checked against GitHub); the status wording is as of 2026-11-08 and has not been re-checked. "Core" means the engine works and is tested, but there is nothing to click yet. "First window" means a provisional window exists. Version numbers start at `0.0.1` and count up in the last place; `0.1.0` is given only when a person can use the program and it passes the owner's hands-on test, `1.0.0` only when two independent users use its interface (ADR 0064).
 
 | Program | Purpose | Repo | Status |
 |---------|---------|------|--------|
@@ -51,7 +51,7 @@ Building blocks, which matter because everything above stands on them:
 | Components | one look, one feel | [fs-components](https://github.com/FreeSynergy-Net/fs-kernel-components) | Working, partly provisional, `v0.0.29` |
 | Types | the values every program shares and the type description of their data (layer 0) | [fs-types](https://github.com/FreeSynergy-Net/fs-kernel-types) | Library, `v0.0.1` |
 | Rpc | talk between programs (`fs-rpc`); starting programs (`fs-starter`) and the connection to the outside (`fs-connect`) are planned in the same repository (ADR 0097) | [fs-rpc](https://github.com/FreeSynergy-Net/fs-kernel-rpc) | Library, `v0.0.2` |
-| Access | SCIM provider and OAuth/OIDC for every program; a repository of its own, below `fs-rpc` ([ADR 0097](https://github.com/FreeSynergy-Net/fs-documentation/blob/main/conventions/decisions/0097-standardgeruest-module-arbeitsweise.md), addendum 17 Nov) | not public yet (planned) | Planned |
+| Access | SCIM provider and OAuth/OIDC for every program; a repository of its own, below `fs-rpc` (ADR 0097, addendum 17 Nov) | not public yet (planned) | Planned |
 | Capnpc | build the contracts with Rust alone | [fs-capnpc](https://github.com/FreeSynergy-Net/fs-tool-capnpc) | Working, `v0.0.1` |
 | Release | one way to ship, free of charge | [fs-release](https://github.com/FreeSynergy-Net/fs-tool-release) | In use, `v0.0.10` |
 
@@ -111,14 +111,14 @@ All documentation is maintained in multiple languages to ensure global accessibi
 | Path | Purpose | Published |
 |------|---------|-----------|
 | `docs/en/` | documentation (source) | yes |
-| `conventions/` | rules, decisions (ADRs), templates; the ADRs are published on the site by `scripts/gen_decisions.py` | partly |
+| `conventions/` | rules, `product-decisions.md` (the product decisions that stay), templates | partly |
 | `todo/` | task lists per AI / role | no |
 | `temp/` | inbox, drafts, research notes | no |
 | `scripts/` | generators, checkers, fixers | no |
 
 ### Checks before pushing
 
-`scripts/check-docs.sh` runs the same documentation checks as CI (component standard en/de, component and frontend indexes, and `mkdocs build --strict` after `scripts/gen_decisions.py` when mkdocs is installed; otherwise that step is reported as skipped). Enable it as a pre-push hook once per clone (local setting only):
+`scripts/check-docs.sh` runs the same documentation checks as CI (component standard en/de, component and frontend indexes, and `mkdocs build --strict` when mkdocs is installed; otherwise that step is reported as skipped). Enable it as a pre-push hook once per clone (local setting only):
 
 ```
 git config core.hooksPath .githooks

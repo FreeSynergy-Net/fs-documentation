@@ -32,4 +32,4 @@ Our stack is Rust, with a pure-Rust interface toolkit (Blinc). Pick a program, r
 
 ## Improve this documentation
 
-Every page has an edit button. The source language is English (`docs/en/`); German is translated from it. Open a pull request in [fs-documentation](https://github.com/FreeSynergy/fs-documentation). The decisions behind all of this are public: [Decisions](../decisions/index.md).
+Every page has an edit button. The source language is English (`docs/en/`); German is translated from it. Open a pull request in [fs-documentation](https://github.com/FreeSynergy/fs-documentation). The decisions behind all of this are public: Decisions.

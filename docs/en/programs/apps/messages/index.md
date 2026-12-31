@@ -4,7 +4,7 @@
 
 FreeSynergy Messenger is one place for mail, chat and AI agents. It treats a message as a message, whichever network brought it. You read, answer, search and file in one place, and connectors do the talking to the outside world. A message is only sent if it can be sent encrypted.
 
-**Command:** `fs-messages`, one command per program with subcommands ([ADR 0063](../../../decisions/0063-ein-programm-ein-befehl.md); programs are switched over when they are next touched, so not every one is yet).
+**Command:** `fs-messages`, one command per program with subcommands (ADR 0063; programs are switched over when they are next touched, so not every one is yet).
 
 ## What is different here
 
@@ -22,7 +22,7 @@ Not there yet (planned): a window, a server, chat connectors (Matrix and others)
 
 ## Planned facets
 
-Facets are parts of a program that look like apps of their own ([ADR 0061](../../../decisions/0061-facetten.md)). Each gets its own command, a link to `fs-messages` ([ADR 0063](../../../decisions/0063-ein-programm-ein-befehl.md)).
+Facets are parts of a program that look like apps of their own (ADR 0061). Each gets its own command, a link to `fs-messages` (ADR 0063).
 
 Facets are parts of a program that look like apps of their own (see [Programs](../../index.md)). Proposed for `fs-messages`:
 

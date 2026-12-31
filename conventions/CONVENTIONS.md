@@ -253,7 +253,7 @@ Eintrag im gleichen Muster: `Aufgabe · Ebene · Dateien · Status`.
 - Nach jeder Änderung: **commit und push**. Push durch Agenten ist nur in der laufenden
   Umbauphase erlaubt (Stand 2026-11-05); danach fragt der Agent vor jedem Push.
 - **Keine eigenen Agenten anlegen.** Bei Bedarf legt der Nutzer etwas Neues an.
-- Beschlüsse als nummerierte ADRs in `conventions/decisions/` (Format: Kontext →
+- Beschlüsse als Zeile auf `conventions/product-decisions.md` oder auf der Kernseite, nie als neue ADR-Datei (die alten ADRs stehen nur noch in der Git-Historie; früheres Format: Kontext →
   Entscheidung → Folgen, mit Verweis auf betroffene Doku).
 
 ## 9. Sprach- und Link-Technik (wichtig fürs Umbauen)

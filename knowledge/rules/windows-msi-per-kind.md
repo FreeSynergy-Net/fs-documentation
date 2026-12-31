@@ -4,7 +4,7 @@ title: "Windows installers: one MSI per kind, machine-wide by default"
 description: "Each package kind has its own MSI; install is machine-wide into Program Files with one admin prompt, per-user only as the person's own choice with an honest weaker line and a digest check."
 status: draft
 sources:
-  - resource: "https://github.com/FreeSynergy-Net/fs-documentation/blob/main/conventions/decisions/0051-releases-nur-freie-wege.md"
+  - resource: "https://github.com/FreeSynergy-Net/fs-documentation/blob/main/conventions/product-decisions.md"
 x-adr: "0051"
 x-accepted: "2026-12-15"
 ---

@@ -44,7 +44,7 @@ For a person who takes over FreeSynergy without the people and the AI sessions t
 
 ## 6. Where decisions and rules are kept
 
-1. Decisions of lasting weight are the pages under `decisions/` of this site and the conventions in the `conventions/` folder of this repository.
+1. Decisions of lasting weight are the page `conventions/product-decisions.md`, the core page and the conventions in the `conventions/` folder of this repository.
 2. The coding rules the checks enforce are in `fs-tool-release` (`scripts/check_rust_rules.py`, the data lists in `data/`).
 3. The open work of each repository is its `CHECKLIST.md`.
 
